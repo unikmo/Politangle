@@ -3,7 +3,7 @@ import { NextResponse, type NextRequest } from 'next/server';
 const locales = new Set(['en', 'de', 'es', 'fr', 'pt-br']);
 const localizedPaths = new Set([
   '/', '/about', '/account', '/classify', '/contact', '/deep', '/faq', '/imprint', '/learn', '/method',
-  '/populism-quiz', '/practice', '/privacy', '/question-banks', '/quiz', '/quizzes', '/results',
+  '/politparadoxes', '/populism-quiz', '/practice', '/privacy', '/question-banks', '/quiz', '/quizzes', '/results',
   '/school', '/school/pilot', '/terms', '/understand', '/validation', '/countries',
 ]);
 
@@ -33,6 +33,11 @@ export function middleware(request: NextRequest) {
     const url = request.nextUrl.clone();
     url.pathname = '/' + parts.slice(1).join('/');
     return NextResponse.redirect(url);
+  }
+  if (pathLocale && parts[1] === 'politparadoxes' && parts.length === 2) {
+    const url = request.nextUrl.clone(); url.pathname = '/politparadoxes';
+    const headers = new Headers(request.headers); headers.set('x-politangle-locale', pathLocale);
+    return NextResponse.rewrite(url, {request:{headers}});
   }
   if (pathLocale) return nextWithLocale(request, pathLocale);
 
