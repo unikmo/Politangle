@@ -11,3 +11,39 @@ SPECIALIST; sequential passes. Research: web search of academic, UN, OECD, IEA, 
 
 ## Editorial clarity pass
 SPECIALIST, sequential Content, Engineering and QA passes. Content: 90 tailored questions, reader-facing context cleaned; no new factual claims. Engineering: expose thesis, searchable text and draft label; remove obsolete reviewed property access. QA: refetched data {"records":90,"theses":90,"uniqueTheses":90,"missing":0,"drafts":90}. Questions identify tensions, not necessarily empirically demonstrated contradictions. Full factual verification, depth, translations and build verification remain open. No production release.
+
+## Batch 2: 70 investigations for Argentina, India, South Africa, Hungary, Norway, Canada, Italy (2026-11-30)
+Scope: order from the handover of 30 Nov 2026. Branch `feature/politparadoxes-editorial` (draft PR #78), starting from `b165703`. Development branch only; nothing merged, deployed or released. Switzerland (10 more records, target 170) is a later step. ElectionWatch is out of scope.
+
+### Result
+- 70 new records added to `lib/politparadoxes.ts`, 10 for each of the seven countries; total 160 (90 existing preserved byte-for-byte, 70 new), all ids unique.
+- Every new record: `editorialStatus: 'research-draft'`, `confidenceCertification: null`. Nothing is marked verified or certified. No 95/100 editorial score has been assigned or claimed to any record; that assessment has not been done.
+- Each record separates "Documented" facts from allegations, projections and opinion, and carries a "Counterargument to weigh" and a "Limit" statement. Records that describe a policy tension rather than a demonstrated contradiction say so in the thesis ("A policy tension: ...").
+- Texts remain English drafts; no translations were produced.
+
+### Method and real verification evidence
+1. Web searches identified candidate tensions and real source URLs for each topic. Search-engine summaries were treated only as leads.
+2. Every cited URL was then fetched over HTTPS by script and each key figure, date or quotation used in the record was required to appear in the fetched page text (HTML stripped, case-folded). Result on the final run: 154 source checks across 151 unique URLs, 351 phrase checks, all passed (status 200, no missing phrases). Raw results: `docs/politparadoxes-batch2-source-checks.json`.
+3. Claims or sources that failed a fetch or a phrase check were removed or rewritten rather than kept. Examples: IMF, Government of Norway (regjeringen.no), OECD, Norwegian Offshore Directorate, CIHI, JURIST, The Citizen, Times of Israel, ThePrint, The Wire and several others refused automated fetches (HTTP 403/406), so they are not cited and nothing in the records depends on them. No attempt was made to bypass those blocks.
+4. Structural checks on the edited `lib/politparadoxes.ts` (script run with tsx): total 160; 15 country groups (7 new x 10, Universal 20, existing seven x 10); unique ids true; all required fields (id, country, topic, title, thesis, facts, context, sources, editorialStatus, confidenceCertification) present and non-empty (certification null); every source has a publisher and an https URL; the 90 existing records are identical to those at `b165703`; new records carry 154 source references across 151 unique URLs.
+5. `tsc --noEmit` on the project: exit code 0. `npm run verify:engine`: 362 tests, 361 pass, 1 fail ("footer navigation is for contact, trust and legal information instead of repeating primary routes", /guides duplicated in footer). The same single failure occurs on the unmodified baseline, so it is pre-existing and unrelated to this change; it was not fixed here.
+6. `next build` (run directly, skipping the `prebuild` hook because of the unrelated failing footer test below) completed with exit code 0.
+
+### Topics replaced because the evidence was weak or unfetchable
+- Argentina: federal autonomy / provincial transfers (the Congress outcome of the ATN veto was not confirmed); IMF waiver details (IMF pages not fetchable, so the IMF record rests on a think-tank analysis).
+- India: federalism, growth-versus-jobs (generic) and the farm-sector economics were not developed; the farm record documents only the reversal.
+- South Africa: electricity reliability (no fetched load-shedding statistic) is represented as an access-versus-planning-assumption tension only.
+- Hungary: the Pride-ban record was dropped (no fetchable corroborating source) and replaced by Ukraine-accession positions; "Christian values" was not developed.
+- Norway: agricultural protection (OECD pages blocked) and salmon-farming regulation (source blocked) were replaced by a gender-board-quota record; the EEA record rests on a single secondary source (see limits).
+- Canada: the housing-incentive angle (principal-residence exemption) was not retrieved; the housing record documents competing gap estimates only.
+- Italy: Mezzogiorno income-gap figures and tax amnesties were not retrieved; the autonomy and tax-gap records do not quantify them.
+
+### Known limits and unverified items
+- Records with a single fetched source (need a second independent source before any certification): ar-imf-reserves, za-inequality-gini, hu-cohesion-suspension, hu-russian-energy, hu-single-bid, no-eea-sovereignty, no-deep-sea-mining, ca-emissions-cap, ca-wait-times, it-youth-neet.
+- Records that rely partly on Wikipedia as a secondary source because primary pages were unavailable: no-eea-sovereignty, no-fiscal-rule, ca-seats-votes-2025 (figures to be replaced by Elections Canada / Norwegian government primary data).
+- Primary documents (judgments, decrees, IMF/OECD reports, Elections Canada results) were mostly not retrieved; many records cite news or think-tank reporting of them.
+- "Counterargument to weigh" statements are analytical framing, not quotations of named actors, unless a record attributes them to a named source. Individual actors' motives are not asserted.
+- Allegation records (ar-libra, za-phala-phala) are labelled as allegations or non-final findings; the responses of the people concerned are only partly captured and must be added before any publication.
+- Figures that sources report inconsistently (e.g. Hungary deficit revisions, Canadian housing-gap estimates, Italian tax-gap editions) are flagged in the relevant record's limit statement.
+- Page and UI code were not changed; the country filter already lists these countries via `plannedCountries`. Live-browser QA of the 160-record page was not run.
+- No production release. Not merged.

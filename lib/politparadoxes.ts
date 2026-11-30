@@ -1684,6 +1684,1532 @@ export const paradoxes = [
     "editorialStatus": "research-draft",
     "confidenceCertification": null,
     "thesis": "How can carbon pricing address emissions when sectors face different regulatory and practical constraints?"
+  },
+  {
+    "id": "ar-central-bank",
+    "country": "Argentina",
+    "topic": "Campaign pledge and monetary policy",
+    "title": "The central bank that was meant to close",
+    "facts": "Documented: Javier Milei's presidential campaign proposed dollarising the economy and closing the central bank (Buenos Aires Times, which reports his later blueprint of first clearing the bank's balance sheet). Documented: in April 2025, alongside an IMF programme, his government moved to a crawling band system for the peso rather than dollarisation (PIIE). In December 2025 the central bank announced that, from January 2026, the band limits would be indexed to inflation (Buenos Aires Times). The central bank remains in operation.",
+    "context": "Counterargument to weigh: the blueprint described clearing the bank's balance sheet before any dollarisation, so a sequencing gap, rather than abandonment, may explain the difference. Limit: this record does not establish that the original pledge was insincere, only that stated policy and the current regime differ.",
+    "sources": [
+      {
+        "publisher": "Buenos Aires Times",
+        "url": "https://batimes.com.ar/news/economy/milei-lays-out-blueprint-toward-dollarisation.phtml"
+      },
+      {
+        "publisher": "Peterson Institute for International Economics",
+        "url": "https://www.piie.com/blogs/realtime-economics/2026/argentinas-fragile-monetary-framework-risks-renewed-volatility"
+      },
+      {
+        "publisher": "Buenos Aires Times",
+        "url": "https://batimes.com.ar/news/economy/argentina-to-adjust-pesos-exchange-rate-bands-in-line-with-inflation.phtml"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "When a candidate's flagship currency pledge meets the constraints of office, how should voters judge the gap between promise and policy?"
+  },
+  {
+    "id": "ar-treasury-swap",
+    "country": "Argentina",
+    "topic": "Market doctrine and official support",
+    "title": "A free-market government and a US Treasury swap line",
+    "facts": "Documented: in October 2025 the US Treasury finalised a $20 billion currency swap framework with Argentina's central bank and bought pesos in the open market (NBC News). The Council on Foreign Relations notes the funds come from the US Exchange Stabilization Fund and that Argentina had also received a $14 billion IMF loan earlier in 2025. Treasury Secretary Scott Bessent distinguished the swap from a bailout; the CFR analysis concluded it meets standard definitions of one.",
+    "context": "Counterargument to weigh: liquidity backstops between states are an established policy tool and need not contradict a market-based approach; the CFR analysis notes the swap structure differs from a direct credit line. Opinion, not fact: whether this conflicts with a limited-state philosophy depends on how that philosophy is defined. Limit: swap terms are not fully described in the cited sources.",
+    "sources": [
+      {
+        "publisher": "NBC News",
+        "url": "https://www.nbcnews.com/business/economy/us-buys-argentine-pesos-finalizes-20-billion-currency-swap-rcna236781"
+      },
+      {
+        "publisher": "Council on Foreign Relations",
+        "url": "https://www.cfr.org/article/will-trumps-20-billion-backing-help-milei-change-argentinas-fortunes"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "What does it mean for a government committed to limited state intervention to rely on another state's financial backstop?"
+  },
+  {
+    "id": "ar-imf-reserves",
+    "country": "Argentina",
+    "topic": "IMF commitments",
+    "title": "A reserve-building promise to the IMF",
+    "facts": "Documented: under the April 2025 IMF programme, the PIIE reports, Argentina promised to use the new band's flexibility to buy dollar reserves, selling only if the peso reached the band's top. PIIE states the promise was not kept: Argentina missed its reserve targets and remained short of dollars. Pressure rose after the governing party's defeat in Buenos Aires provincial elections on 7 September 2025, before the US Treasury support.",
+    "context": "Counterargument: officials have pointed to price stability as a priority and IMF reviews continued; a missed target is not a breach of the programme's overall purpose. Limit: the IMF's own review documents could not be retrieved for this record, so the characterisation rests on a think-tank analysis; the exact size of misses and any waivers should be verified in IMF Country Reports.",
+    "sources": [
+      {
+        "publisher": "Peterson Institute for International Economics",
+        "url": "https://www.piie.com/blogs/realtime-economics/2026/argentinas-fragile-monetary-framework-risks-renewed-volatility"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "When a government commits to a creditor on a policy rule, how should a missed target be weighed against stated priorities such as price stability?"
+  },
+  {
+    "id": "ar-university-veto",
+    "country": "Argentina",
+    "topic": "Austerity and public services",
+    "title": "Fiscal balance versus a funding override",
+    "facts": "Documented: Reuters reported that in early October 2025 Argentina's Senate overrode Javier Milei's vetoes of bills boosting public-university and paediatric-health funding by 59-7 and 58-7. In September 2025 Congress had for the first time overturned a Milei veto, reinstating a bill increasing spending for people with disabilities. Milei said the new spending would jeopardise fiscal balance.",
+    "context": "Counterargument to weigh: Milei's stated concern is fiscal balance, which is a legitimate policy position. Limit: the cited sources do not quantify the spending or its financing; an override shows legislative opposition, not who is correct on affordability.",
+    "sources": [
+      {
+        "publisher": "Reuters (via The Star)",
+        "url": "https://www.thestar.com.my/news/world/2025/10/03/argentina039s-milei-suffers-veto-overrides-again-a-blow-before-consequential-midterms"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2025/10/2/argentinas-congress-overturns-president-javier-mileis-veto-on-funding"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "When a legislature repeatedly overrides a president's spending vetoes, how should fiscal discipline and public-service funding be weighed?"
+  },
+  {
+    "id": "ar-poverty-inflation",
+    "country": "Argentina",
+    "topic": "Inflation and living standards",
+    "title": "Falling poverty, persistent child poverty",
+    "facts": "Documented: INDEC reported poverty at 31.6% of people in the first half of 2025, down 21.3 percentage points from the same period of 2024, with indigence at 6.9%. Chequeado, quoting official data, reports that basket prices rose about 13% while household incomes rose 26.3%, and that 45.4% of children aged 0-14 were in poverty.",
+    "context": "Counterargument: the first half of 2024 followed a sharp devaluation, so the year-on-year drop partly reflects a high base; the second half of 2024 stood at 38.1%. This record presents a policy tension, not a contradiction: no source cited claims the data are misreported.",
+    "sources": [
+      {
+        "publisher": "Chequeado",
+        "url": "https://chequeado.com/el-explicador/la-pobreza-fue-del-316-en-el-primer-semestre-de-2025-el-valor-mas-bajo-desde-fines-de-2018/"
+      },
+      {
+        "publisher": "Government of Argentina",
+        "url": "https://www.argentina.gob.ar/noticias/la-pobreza-continua-descendiendo-cayo-213-puntos-en-un-ano-y-es-la-mas-baja-desde-2018"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: when headline poverty falls sharply after stabilisation, what do the remaining pockets of deprivation say about who is left behind?"
+  },
+  {
+    "id": "ar-ficha-limpia",
+    "country": "Argentina",
+    "topic": "Anti-corruption legislation",
+    "title": "A clean-record bill that fell by one vote",
+    "facts": "Documented: Argentina's Senate rejected the 'Ficha Limpia' bill in May 2025 by 36 votes to 35 (Buenos Aires Times, Buenos Aires Herald). The bill would have barred people with confirmed corruption convictions from standing for national office; reporting links it to the eligibility of former president Cristina Fernández de Kirchner.",
+    "context": "Counterargument to weigh: legislators may reasonably disagree on the drafting and timing of disqualification rules; a failed vote alone does not show opposition to anti-corruption goals. Limit: the cited sources describe the vote result; they do not establish any individual senator's motive, and this record assigns none.",
+    "sources": [
+      {
+        "publisher": "Buenos Aires Times",
+        "url": "https://www.batimes.com.ar/news/argentina/ficha-limpia-falls-senate-rejects-anti-corruption-bill-by-one-vote.phtml"
+      },
+      {
+        "publisher": "MercoPress",
+        "url": "https://en.mercopress.com/2025/05/08/argentine-senate-gives-thumbs-down-to-clean-record-bill"
+      },
+      {
+        "publisher": "Buenos Aires Herald",
+        "url": "https://buenosairesherald.com/politics/surprise-in-the-senate-as-anti-graft-bill-falls-through-by-one-vote"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "When anti-corruption measures are widely endorsed in principle, what do close legislative failures reveal about their practical politics?"
+  },
+  {
+    "id": "ar-libra",
+    "country": "Argentina",
+    "topic": "Anti-establishment rhetoric and accountability",
+    "title": "The $LIBRA inquiry and the anti-corruption pledge",
+    "facts": "Allegation, not a court finding: in November 2025 a Chamber of Deputies investigative commission, with a report signed by 15 opposition deputies, concluded that President Milei may have breached the Public Ethics Law (25.188) by promoting a private crypto venture, $LIBRA, without consulting state technical or legal bodies (MercoPress). The token collapsed shortly after launch; the report was sent to a court investigation (Buenos Aires Herald).",
+    "context": "Limit: the report is a political document, not a criminal or judicial conclusion. The cited sources do not include Milei's detailed response, which should be added before any further use. No wrongdoing is established by this record.",
+    "sources": [
+      {
+        "publisher": "MercoPress",
+        "url": "https://en.mercopress.com/2025/11/19/argentina-s-libra-scandal-report-says-milei-promoted-private-scheme-violated-ethics-rules"
+      },
+      {
+        "publisher": "Buenos Aires Herald",
+        "url": "https://buenosairesherald.com/politics/libra-crypto-scandal-milei-used-presidential-role-to-spread-alleged-scam-congress-report-concludes"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should an allegation by a parliamentary minority be reported when it concerns a leader who campaigned against political privilege?"
+  },
+  {
+    "id": "ar-glacier-law",
+    "country": "Argentina",
+    "topic": "Mining and environmental protection",
+    "title": "Glacier protection and the copper push",
+    "facts": "Documented: Argentina's Chamber of Deputies approved a reform of the Glacier Law (Law 26,639) in April 2026 by 137 votes to 111 with three abstentions (Al Jazeera). Under the amendment, ice cover is no longer protected solely because it appears in the National Glacier Inventory, and provincial governments gain responsibility for defining protected areas (Columbia Climate School; Baker McKenzie).",
+    "context": "Counterargument to weigh: supporters of the reform argue it clarifies rules for investment in critical minerals, while critics, including scientists and activists (Al Jazeera), argue it threatens water resources. Limit: water impacts of specific projects are projections and are not measured in the cited sources.",
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/4/9/argentinas-lawmakers-approve-bill-allowing-mining-in-glaciers"
+      },
+      {
+        "publisher": "Columbia Climate School",
+        "url": "https://news.climate.columbia.edu/2026/04/02/argentina-reforms-glacier-protection-law"
+      },
+      {
+        "publisher": "Baker McKenzie",
+        "url": "https://www.bakermckenzie.com/en/insight/publications/2026/04/argentina-amendment-to-glacier-law-no-26639"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "When economic development and environmental safeguards pull in opposite directions, who should define what is protected?"
+  },
+  {
+    "id": "ar-labour-reform",
+    "country": "Argentina",
+    "topic": "Labour flexibility",
+    "title": "Labour modernisation and worker protections",
+    "facts": "Documented: on 27 February 2026 Argentina's Senate gave final approval to the 'labour modernisation' law by 42 votes to 28 with two abstentions (Al Jazeera). The confederation CGT called a general strike and said it would challenge the law in court. The government says the law will encourage formal hiring.",
+    "context": "Counterargument to weigh: easier hiring rules are defended as a route to formal jobs, while unions argue they weaken protections. Limit: employment effects are projections; the cited sources provide no measured outcomes. This is a policy tension, not a demonstrated contradiction.",
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/2/28/argentina-senate-approves-contentious-milei-backed-labour-reforms"
+      },
+      {
+        "publisher": "Buenos Aires Times",
+        "url": "https://batimes.com.ar/news/argentina/major-victory-for-milei-as-labour-modernisation-bill-clears-congress.phtml"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: can easier hiring rules and stronger worker protections both be defended as ways to create stable jobs?"
+  },
+  {
+    "id": "ar-ndc-vaca-muerta",
+    "country": "Argentina",
+    "topic": "Climate targets and fossil expansion",
+    "title": "A flat emissions cap and an oil and gas export plan",
+    "facts": "Documented: Argentina's third NDC, reported by Enerdata in November 2026, sets a net emissions ceiling of 375 MtCO2e in 2030 maintained through 2035. Climate Action Tracker describes this as about a 6% decrease from 2022 levels and a step back from the previous 349 MtCO2e 2030 goal, and rates the target 'highly insufficient'.",
+    "context": "Counterargument to weigh: a country may reasonably weigh development and export revenue against emissions; whether the target is ambitious is contested (Climate Action Tracker rates it highly insufficient). Limit: projected emissions paths are modelling outputs, not observations.",
+    "sources": [
+      {
+        "publisher": "Enerdata",
+        "url": "https://www.enerdata.net/publications/daily-energy-news/argentinas-ndc-30-caps-net-emissions-375-mtco2eq-2030-through-2035.html"
+      },
+      {
+        "publisher": "Climate Action Tracker",
+        "url": "https://climateactiontracker.org/countries/argentina/2035-ndc/"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should a climate target be read when national development strategy centres on expanding fossil-fuel production?"
+  },
+  {
+    "id": "in-electoral-bonds",
+    "country": "India",
+    "topic": "Political finance",
+    "title": "Anonymous donations and the right to information",
+    "facts": "Documented: on 15 February 2024 a five-judge Constitution Bench of India's Supreme Court unanimously held the electoral bond scheme unconstitutional, finding anonymous bonds violated the right to information under Article 19(1)(a), and struck down related amendments to the Income Tax Act, the Representation of the People Act and the Companies Act (Business Standard; SC Observer). The State Bank of India was ordered to stop issuing electoral bonds (The News Minute).",
+    "context": "Counterargument to weigh: the scheme was defended as a way to move donations from cash into the banking system; the court did not hold that formal-channel donations are themselves improper. Limit: disclosure of bond data shows who bought and who redeemed bonds; it does not by itself prove any exchange of favours, and this record asserts none.",
+    "sources": [
+      {
+        "publisher": "Business Standard",
+        "url": "https://www.business-standard.com/india-news/sc-strikes-down-electoral-bond-scheme-as-unconstitutional-against-rights-124021500717_1.html"
+      },
+      {
+        "publisher": "Supreme Court Observer",
+        "url": "https://www.scobserver.in/reports/electoral-bonds-constitution-bench-judgement-summary/"
+      },
+      {
+        "publisher": "The News Minute",
+        "url": "https://www.thenewsminute.com/news/supreme-court-strikes-down-electoral-bond-scheme-calls-it-unconstitutional"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "When parties and governments describe reforms as cleaning up political funding, how should courts and voters weigh anonymity against the public's right to know?"
+  },
+  {
+    "id": "in-women-reservation",
+    "country": "India",
+    "topic": "Women's representation",
+    "title": "A women's quota passed, but seats wait for delimitation",
+    "facts": "Documented: Parliament passed the 2023 women's reservation law providing 33 per cent of Lok Sabha and state assembly seats for women. Business Today reports that the Union Law Ministry brought the Act into force on 16 April 2026, but that women would not see reserved seats until 2029 because implementation is linked to a census and delimitation. Outlook India reports that the government then introduced bills to separate implementation from those steps.",
+    "context": "Counterargument to weigh: tying reserved seats to fresh delimitation reflects the Act's own design and concerns about how seats would be reallocated; the 2026 bills were still being debated when the cited reports were written. Limit: the final outcome of those bills was not confirmed in the sources used here.",
+    "sources": [
+      {
+        "publisher": "Business Today",
+        "url": "https://www.businesstoday.in/amp/india/story/womens-reservation-act-kicks-in-on-april-16-but-women-wont-see-reserved-seats-until-2029-heres-why-526117-2026-04-17"
+      },
+      {
+        "publisher": "Outlook India",
+        "url": "https://www.outlookindia.com/national/womens-reservation-act-comes-into-force-as-parliament-debates-2029-rollout"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "When a quota law commands near-universal formal support, what explains the gap between its enactment and the first reserved seats?"
+  },
+  {
+    "id": "in-farm-laws",
+    "country": "India",
+    "topic": "Agriculture and consultation",
+    "title": "Farm laws passed, then withdrawn",
+    "facts": "Documented: Parliament passed three farm laws in September 2020. On 19 November 2021 Prime Minister Narendra Modi announced the three agricultural laws would be withdrawn, and said a committee would be formed to make the minimum support price (MSP) system more effective and transparent (Prime Minister's speech; The Tribune).",
+    "context": "Counterargument to weigh: supporters of the laws argued they would widen farmers' market options, while opponents argued they weakened price protection; both claims are contested. Limit: this record documents the reversal, not the economics of the laws, and attributes no motive for the timing.",
+    "sources": [
+      {
+        "publisher": "Prime Minister of India (speech text)",
+        "url": "https://www.narendramodi.in/ur/19th-nov-2021-prime-minister-narendra-modi-s-speech-to-the-nation"
+      },
+      {
+        "publisher": "The Tribune",
+        "url": "https://www.tribuneindia.com/news/nation/govt-to-form-committee-to-make-msp-system-effective-promote-natural-farming-pm-modi-340283/amp"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should reforms that a government calls beneficial be judged when large numbers of the intended beneficiaries oppose them?"
+  },
+  {
+    "id": "in-shutdowns",
+    "country": "India",
+    "topic": "Digital connectivity and democratic freedoms",
+    "title": "Digital India and the internet shutdown count",
+    "facts": "Documented: Access Now's KeepItOn report recorded 84 internet shutdowns in India in 2024, the highest among democracies; Myanmar led the global list (Scroll). Access Now counted 296 shutdowns in 54 countries in 2024, a record (Business Standard; Access Now).",
+    "context": "Counterargument to weigh: authorities cite public order and security, and some shutdowns responded to violence. Limit: Access Now is an advocacy organisation whose methodology counts publicly reported shutdowns; the legality or necessity of each order is not assessed here.",
+    "sources": [
+      {
+        "publisher": "Scroll.in",
+        "url": "https://scroll.in/latest/1079557/scroll_in"
+      },
+      {
+        "publisher": "Business Standard",
+        "url": "https://www.business-standard.com/industry/news/cutting-the-cord-296-internet-shutdowns-hit-54-countries-in-2024-125022401053_1.html"
+      },
+      {
+        "publisher": "Access Now",
+        "url": "https://www.accessnow.org/press-release/asia-pacific-keepiton-internet-shutdowns-2024-en/"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should a country that promotes digital inclusion be assessed when it also ranks high in the use of internet shutdowns?"
+  },
+  {
+    "id": "in-dpdp-exemptions",
+    "country": "India",
+    "topic": "Digital privacy",
+    "title": "A data protection law with state exemptions",
+    "facts": "Documented: under Section 17 of the Digital Personal Data Protection Act 2023 the Central Government can exempt State instrumentalities from the Act on grounds including national security, sovereignty and public order (LiveLaw commentary). The Supreme Court's 2017 Puttaswamy judgment held privacy a fundamental right and set a three-part test (legislative mandate, legitimate aim, proportionality) for restrictions (LiveLaw). Al Jazeera reported at passage that critics raised surveillance concerns.",
+    "context": "Counterargument to weigh: security-related exemptions exist in many data-protection regimes, and the Act also imposes duties on private data fiduciaries. Opinion, not fact: whether the exemptions meet the Puttaswamy proportionality standard is argued by commentators and by at least one court petition described by LiveLaw; it has not been decided in the sources cited. Limit: current status of implementing rules was not verified.",
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2023/8/9/india-passes-data-protection-bill-amid-surveillance-concerns"
+      },
+      {
+        "publisher": "LiveLaw",
+        "url": "https://www.livelaw.in/articles/digital-personal-data-protection-act-state-processing-without-consent-proportionality-537036"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How can a law protecting personal data also give the state broad powers to exempt its own agencies?"
+  },
+  {
+    "id": "in-coal-net-zero",
+    "country": "India",
+    "topic": "Climate and coal",
+    "title": "A 2070 net-zero pledge and record coal output",
+    "facts": "Documented: at COP26 in November 2021 India presented five 'Panchamrit' elements including 500GW of non-fossil capacity by 2030 and net zero emissions by 2070 (PIB, Ministry of Environment). The Ministry of Coal reported that India's coal production surpassed one billion tonnes on 20 March 2025, in fiscal year 2024-25, ahead of the previous year's total of 997.83 million tonnes (PIB, Ministry of Coal).",
+    "context": "Counterargument to weigh: India's pledge has a 2070 horizon and is paired with a call for climate finance from developed countries (PIB), and coal supports energy supply. Limit: rising coal output does not by itself breach a 2070 target; the record presents a tension between near-term trajectory and long-term pledge, not a violation.",
+    "sources": [
+      {
+        "publisher": "Press Information Bureau (MoEFCC)",
+        "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1795071"
+      },
+      {
+        "publisher": "Ministry of Coal (PIB)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2113669"
+      },
+      {
+        "publisher": "World Nuclear News",
+        "url": "https://www.world-nuclear-news.org/Articles/India-sets-target-for-net-zero"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: how should a long-dated net-zero pledge be read alongside near-term expansion of the fuel that supplies most of a developing economy's power?"
+  },
+  {
+    "id": "in-manufacturing-share",
+    "country": "India",
+    "topic": "Industrial policy",
+    "title": "The 25% manufacturing share goal",
+    "facts": "Documented: IBEF (August 2026) reports that manufacturing contributes around 16-17% of India's GDP, with its share targeted to rise to at least 25% by 2047. The Indian School of Business notes the share has ranged between 13% and 17% through most of the post-independence period.",
+    "context": "Counterargument to weigh: global supply-chain shifts and production-linked incentive schemes are recent and results lag. Limit: estimates of the current share vary by year and method; a World Bank series was not retrieved, and earlier target years (such as 2022) are not documented in the sources used. This is a policy tension, not a contradiction.",
+    "sources": [
+      {
+        "publisher": "IBEF",
+        "url": "https://www.ibef.org/industry/manufactur-presentation"
+      },
+      {
+        "publisher": "Indian School of Business",
+        "url": "https://execed.isb.edu/en/ep/industry-perspectives/article/made-in-india.html"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "When successive industrial policies set a manufacturing share goal, what should be concluded if the share barely moves?"
+  },
+  {
+    "id": "in-caste-census",
+    "country": "India",
+    "topic": "Caste and public policy",
+    "title": "The caste count the government once ruled out",
+    "facts": "Documented: in September 2021 the Union government told the Supreme Court that a backward-classes caste census was 'administratively difficult and cumbersome' and that excluding castes other than SC/ST from the 2021 Census was a conscious policy decision (Business Standard, via PTI). On 30 April 2025 the Cabinet Committee on Political Affairs decided to include caste enumeration in the next census, with no timeline given (PMINDIA; The Wire).",
+    "context": "Counterargument to weigh: a government may revise a view after states' surveys and political debate; the 2021 position related to an OBC-specific count and the 2011 SECC data quality. Opinion, not fact: reports tied the 2025 timing to the Bihar elections; no source cited establishes motive. Limit: the actual census timing and design were not verified.",
+    "sources": [
+      {
+        "publisher": "Business Standard (PTI)",
+        "url": "https://www.business-standard.com/article/pti-stories/caste-census-of-backward-classes-administratively-difficult-govt-to-sc-121092301428_1.html"
+      },
+      {
+        "publisher": "Government of India (PMINDIA)",
+        "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-caste-enumeration-in-the-upcoming-census/"
+      },
+      {
+        "publisher": "The Wire",
+        "url": "https://thewire.in/government/eyeing-bihar-polls-cabinet-approves-caste-census-in-next-population-count-but-gives-no-timeline"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "What should be asked when a government reverses its stated position on whether caste data can be collected?"
+  },
+  {
+    "id": "in-caa-religion",
+    "country": "India",
+    "topic": "Secularism and citizenship",
+    "title": "Religion as a criterion in citizenship law",
+    "facts": "Documented: the Citizenship Amendment Act 2019 provides a route to citizenship for religious minorities from Pakistan, Bangladesh and Afghanistan; its rules were notified in March 2024 (the rules set out the procedure for acquiring citizenship) (Scroll; The Tribune). The Supreme Court declined to stay the rules and heard a batch of 237 petitions, including from the Indian Union Muslim League, which argued that tying citizenship to religion is unconstitutional (Tribune; Scroll).",
+    "context": "Counterargument to weigh: the law can be read as a targeted humanitarian route for people from three named countries; critics argue the classification fails the Article 14 test. Limit: the Supreme Court had not decided the constitutional question in the sources reviewed; later developments were not verified.",
+    "sources": [
+      {
+        "publisher": "Scroll.in",
+        "url": "https://scroll.in/latest/1065427/sc-refuses-to-stay-caa-asks-centre-to-respond-to-pleas-challenging-the-law"
+      },
+      {
+        "publisher": "The Tribune",
+        "url": "https://www.tribuneindia.com/news/india/supreme-court-agrees-to-hear-237-petitions-against-caa-on-tuesday-600866/amp"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How does a constitution that guarantees equality before the law interact with a statute that names particular religions in a fast-track route to citizenship?"
+  },
+  {
+    "id": "in-criminal-candidates",
+    "country": "India",
+    "topic": "Candidate integrity",
+    "title": "Declared criminal cases among newly elected MPs",
+    "facts": "Documented: the Association for Democratic Reforms (ADR) analysed affidavits of the 543 winners of the 2024 Lok Sabha election and found 251 (46%) had declared criminal cases and 170 (31%) serious criminal cases, up from 233 (43%) and 159 (29%) in 2019; 27 had been convicted (Governance Now; Free Press Journal).",
+    "context": "Counterargument to weigh: a declared case is an allegation or pending charge, not a conviction, and cases may be politically motivated in some instances. Limit: ADR is an advocacy group relying on self-sworn affidavits; this record attributes no wrongdoing to any individual and does not rank parties.",
+    "sources": [
+      {
+        "publisher": "Governance Now",
+        "url": "https://www.governancenow.com/news/regular-story/elections-2024-nearly-half-the-winners-have-declared-criminal-cases"
+      },
+      {
+        "publisher": "Free Press Journal",
+        "url": "https://www.freepressjournal.in/india/almost-half-of-newly-elected-mps-face-criminal-cases-reveals-adr-analysis"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "What do voters and parties owe each other when a growing share of winning candidates declare pending criminal cases?"
+  },
+  {
+    "id": "za-electricity-access",
+    "country": "South Africa",
+    "topic": "Electricity access and reliability",
+    "title": "More homes connected, less power on the grid",
+    "facts": "Documented: Stats SA's General Household Survey 2025 found 90.6% of households connected to mains electricity, up from 76.7% in 2002 (SAnews / Stats SA reporting). South Africa's 2025 Integrated Resource Plan envisages the energy availability factor of Eskom's coal fleet at 66-68% from 2025 to 2030 (Argus Media).",
+    "context": "Counterargument to weigh: connection and supply reliability are separate measures, and rapid grid expansion can coexist with a generation shortfall. Limit: the cited sources do not quantify outages (such as load-shedding hours), so this record does not measure reliability outcomes; it contrasts access data with a stated planning assumption.",
+    "sources": [
+      {
+        "publisher": "SAnews",
+        "url": "https://www.sanews.gov.za/node/81705"
+      },
+      {
+        "publisher": "Argus Media",
+        "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2744225-s-africa-plans-127bn-investment-to-phase-out-coal"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: when connection rates rise over decades, what should citizens conclude if the supply those connections depend on is judged unreliable?"
+  },
+  {
+    "id": "za-inequality-gini",
+    "country": "South Africa",
+    "topic": "Constitutional equality and inequality",
+    "title": "A constitution of equality, the world's highest Gini",
+    "facts": "Documented: a World Bank report released on 9 March 2022 described South Africa as the most unequal country in the world, ranking first among 164 countries in the Bank's global poverty database on Gini coefficients of consumption or income per capita; Daily Maverick, reporting the study, notes the score is well above 60.",
+    "context": "Counterargument to weigh: inequality has deep historical roots and changes slowly; the Gini measure depends on data quality across countries. Limit: this record rests on one fetched source and a 2022 report; newer figures were not retrieved. It presents a policy tension and attributes inequality to no party or policy.",
+    "sources": [
+      {
+        "publisher": "Daily Maverick (reporting World Bank)",
+        "url": "https://www.dailymaverick.co.za/article/2022-03-13-south-africa-the-worlds-most-unequal-country-world-bank-report/"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: what does persistent extreme inequality say about the distance between constitutional ideals and economic outcomes?"
+  },
+  {
+    "id": "za-state-capture",
+    "country": "South Africa",
+    "topic": "Accountability for state capture",
+    "title": "The Zondo recommendations and the pace of prosecution",
+    "facts": "Documented: Judge Raymond Zondo chaired the State Capture Commission, whose final report was delivered to President Ramaphosa in 2022 (Daily Maverick). Deputy Minister Andries Nel told the National Assembly in October 2025 that the NPA-led task force was handling 218 criminal-investigation recommendations (gov.za). A July 2026 update reported four state-capture cases concluded, all with guilty verdicts, and eleven more enrolled in court (Daily Maverick).",
+    "context": "Counterargument to weigh: commission testimony is not automatically admissible in criminal trials, so cases must be rebuilt to the criminal standard (reported in March 2026 coverage), and complex prosecutions are slow. Limit: figures differ between official updates; this record does not assess any individual's guilt beyond court outcomes reported.",
+    "sources": [
+      {
+        "publisher": "Daily Maverick",
+        "url": "https://www.dailymaverick.co.za/article/2026-07-09-state-capture-update-progress-on-government-response-to-zondo-recommendations/"
+      },
+      {
+        "publisher": "South African Government",
+        "url": "https://www.gov.za/news/speeches/deputy-minister-andries-nel-response-hon-ma-maimane-mp-national-assembly-21-oct-2025"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "When a judicial commission documents systemic wrongdoing, how should the pace of resulting prosecutions be assessed?"
+  },
+  {
+    "id": "za-phala-phala",
+    "country": "South Africa",
+    "topic": "Executive accountability",
+    "title": "The Phala Phala vote and the court that set it aside",
+    "facts": "Documented: a Section 89 independent panel led by retired Chief Justice Sandile Ngcobo found that President Ramaphosa may have violated section 96(2)(a) of the Constitution and section 34(1) of the Prevention and Combating of Corrupt Activities Act in relation to a 2020 theft at his Phala Phala game farm (SAnews). On 13 December 2022 the National Assembly voted 214 to 148 against adopting the report. On 8 May 2026 the Constitutional Court set that vote aside (TimesLIVE). The president denied violating his oath of office and applied for a court review of the report (SAnews).",
+    "context": "Allegation, not a finding: the panel's conclusion was that the president may have breached the provisions; no court has found wrongdoing by him in the sources reviewed. Counterargument to weigh: members voting against the report can state constitutional or procedural reasons, and the president denied the allegation. Limit: the Constitutional Court's judgment text was not retrieved; its precise orders on the report's next steps should be checked.",
+    "sources": [
+      {
+        "publisher": "SAnews (South African Government)",
+        "url": "https://www.sanews.gov.za/node/61182"
+      },
+      {
+        "publisher": "TimesLIVE (Dec 2022)",
+        "url": "https://www.timeslive.co.za/politics/2022-12-14-phala-phala-who-voted-yes-who-voted-no-and-who-was-just-confused/"
+      },
+      {
+        "publisher": "TimesLIVE (May 2026)",
+        "url": "https://www.timeslive.co.za/politics/2026-05-08-breaking-concourt-rules-phala-phala-impeachment-vote-unconstitutional/"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should a legislature balance party loyalty against its constitutional duty to scrutinise the head of state?"
+  },
+  {
+    "id": "za-expropriation-act",
+    "country": "South Africa",
+    "topic": "Land reform and property rights",
+    "title": "The Expropriation Act and its critics at home and abroad",
+    "facts": "Documented: President Cyril Ramaphosa signed the Expropriation Act into law on 24 January 2025 (VOA). US President Donald Trump said on 2 February 2025 that the law had led South African authorities to confiscate land; Ramaphosa denied the accusation on 3 February, saying his government had not confiscated land (VOA). The Act was the subject of both domestic controversy and international criticism.",
+    "context": "Counterargument to weigh: supporters argue the Act provides a lawful framework for redress of historical dispossession; critics argue it could threaten property rights and investment. Limit: the cited sources do not address food-security effects or the Act's compensation provisions in detail, so this record makes no claim on them.",
+    "sources": [
+      {
+        "publisher": "Voice of America",
+        "url": "https://www.voanews.com/a/south-african-president-misleads-on-land-confiscation-law/7967064.html"
+      },
+      {
+        "publisher": "Daily Maverick",
+        "url": "https://www.dailymaverick.co.za/article/2025-02-03-the-big-lie-of-the-land-terrible-things-trump-on-sas-land-reform"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How can a state pursue redress for historical land dispossession while maintaining confidence in property rights?"
+  },
+  {
+    "id": "za-jetp-coal",
+    "country": "South Africa",
+    "topic": "Climate commitments and coal",
+    "title": "An $8.5 billion transition partnership and a coal-dependent grid",
+    "facts": "Documented: South Africa signed a Just Energy Transition Partnership in 2021 with an initial $8.5 billion pledge from Germany, the UK, France, the US and the EU; later pledges raised the total to $11.8 billion, and the United States withdrew in early 2025 (Africa.com; UK government). Just over 74% of South Africa's electricity still comes from coal (Africa.com).",
+    "context": "Counterargument to weigh: a phased transition necessarily leaves coal in the mix for years, and funders' disbursement pace affects timing. Limit: the cited sources do not list individual plant retirement dates, and one law-firm note flags a possible delay to retirements as a risk, not a decision.",
+    "sources": [
+      {
+        "publisher": "Africa.com",
+        "url": "https://africa.com/how-south-africas-shift-from-coal-to-renewables-is-going-in-2025/"
+      },
+      {
+        "publisher": "UK Government",
+        "url": "https://www.gov.uk/government/news/12-month-just-energy-transition-partnership-leaders-update-2025"
+      },
+      {
+        "publisher": "Argus Media",
+        "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2744225-s-africa-plans-127bn-investment-to-phase-out-coal"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: how should a transition pledge be evaluated when the grid it targets still depends mainly on coal?"
+  },
+  {
+    "id": "za-icc-bashir-icj",
+    "country": "South Africa",
+    "topic": "International law and human rights",
+    "title": "Enforcing international justice: Bashir in 2015, Israel at the ICJ in 2023",
+    "facts": "Documented: on 15 March 2016 South Africa's Supreme Court of Appeal ruled that the government's failure to detain Sudan's president Omar al-Bashir, subject to an ICC arrest warrant, was unlawful (Amnesty International; Christian Science Monitor). On 29 December 2023 South Africa instituted proceedings against Israel at the International Court of Justice under the Genocide Convention (ICJ case 192).",
+    "context": "Counterargument to weigh: the two matters involve different courts and legal questions (an ICC arrest obligation versus a state-to-state ICJ case), and the Bashir episode involved a head-of-state immunity argument the courts examined. Limit: this record does not evaluate the merits of the ICJ case and does not establish inconsistency of principle; it lists two documented positions for readers to assess.",
+    "sources": [
+      {
+        "publisher": "Amnesty International",
+        "url": "https://www.amnesty.org/en/latest/news/2016/03/south-africa-supreme-court-ruling-shows-there-can-be-no-impunity-for-alleged-war-criminals/"
+      },
+      {
+        "publisher": "Christian Science Monitor",
+        "url": "https://csmonitor.com/World/Global-News/2016/0315/Government-should-have-detained-al-Bashir-South-African-high-court-rules"
+      },
+      {
+        "publisher": "International Court of Justice",
+        "url": "https://icj-cij.org/CASE/192"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should a state's use of international legal institutions be assessed alongside its own record of complying with them?"
+  },
+  {
+    "id": "za-reading-pirls",
+    "country": "South Africa",
+    "topic": "Basic education",
+    "title": "The right to basic education and reading for meaning",
+    "facts": "Documented: PIRLS 2021 results, released by the Department of Basic Education in May 2023, found that 81% of South African Grade 4 learners could not read for meaning, compared with 78% in 2016 and 82% in 2011 (Daily Maverick; Parliament). Section 29 of the Constitution guarantees the right to basic education (Constitution, Chapter 2).",
+    "context": "Counterargument to weigh: the 2021 testing took place during Covid-19 disruption (Daily Maverick), and language of instruction is part of the debate. Limit: the study measures reading comprehension, not the whole education system; no source cited attributes the results to any party.",
+    "sources": [
+      {
+        "publisher": "Daily Maverick",
+        "url": "https://www.dailymaverick.co.za/article/2023-05-16-international-study-shows-81-of-grade-4s-in-south-africa-cannot-read-for-meaning/"
+      },
+      {
+        "publisher": "Parliament of South Africa",
+        "url": "https://www.parliament.gov.za/press-releases/media-statement-basic-education-portfolio-committee-briefed-reading-and-literacy-study"
+      },
+      {
+        "publisher": "South African Government (Constitution)",
+        "url": "https://www.gov.za/documents/constitution/chapter-2-bill-rights"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: how should the constitutional right to basic education be measured against what children can demonstrably do?"
+  },
+  {
+    "id": "za-municipal-audits",
+    "country": "South Africa",
+    "topic": "Public-sector performance",
+    "title": "Clean audits in 41 municipalities",
+    "facts": "Documented: Auditor-General Tsakani Maluleke told Parliament that South Africa had 41 clean municipal audits for 2023-24, 16% of municipalities, up from 34 the year before; those municipalities account for 19% of the municipal expenditure budget. Cape Town was the only metro with a clean audit; Johannesburg, eThekwini and Ekurhuleni received unqualified audits with findings (Daily Maverick). The 2024-25 report, tabled in June 2026, lists 39 municipalities with clean audits (SAnews).",
+    "context": "Counterargument to weigh: audit outcomes measure financial reporting and compliance rather than service quality, and municipalities differ widely in capacity and resources. Limit: this record does not rank political parties; the sources do not establish causes at the level of any individual municipality.",
+    "sources": [
+      {
+        "publisher": "Daily Maverick",
+        "url": "https://www.dailymaverick.co.za/article/2025-05-28-auditor-general-sounds-alarm-on-governance-crisis-in-sas-biggest-cities-gives-cape-town-the-thumbs-up"
+      },
+      {
+        "publisher": "SAnews",
+        "url": "https://www.sanews.gov.za/node/82413"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "What should voters and parties do with consistent audit evidence on how local public money is managed?"
+  },
+  {
+    "id": "za-starlink-bbbee",
+    "country": "South Africa",
+    "topic": "Empowerment policy and market access",
+    "title": "Ownership rules for satellite internet providers",
+    "facts": "Documented: Starlink has been denied a licence because it does not have the 30% empowerment stake required by ICASA, and has proposed an equity-equivalent programme including funded connections for 5 000 schools (ITWeb). In December 2025 Communications Minister Solly Malatsi published a Government Gazette instruction asking ICASA to 'urgently consider alignment' of its rules with national ICT sector codes, which could allow companies like Starlink to bypass equity ownership requirements (EWN).",
+    "context": "Counterargument to weigh: ownership targets aim to redress apartheid-era exclusion and some argue equivalents dilute that purpose; others argue equity-equivalent programmes can deliver broad benefits (ITWeb describes the model). Limit: the dispute was unresolved in the cited reports and later developments were not verified.",
+    "sources": [
+      {
+        "publisher": "ITWeb",
+        "url": "https://www.itweb.co.za/article/starlink-eyes-bee-company-in-licensing-bid/GxwQDM1Dgmr7lPVo"
+      },
+      {
+        "publisher": "EWN",
+        "url": "https://ewn.co.za/2025/12/17/ministers-directive-could-clear-path-for-starlink-and-other-foreign-tech-firms"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: how should empowerment requirements be designed so that they advance redress without blocking services that could widen access?"
+  },
+  {
+    "id": "hu-cohesion-suspension",
+    "country": "Hungary",
+    "topic": "EU funds and rule-of-law conditions",
+    "title": "Suspended cohesion funds and the procurement safeguards",
+    "facts": "Documented: the Council decided in December 2022 to suspend EU payments of 55% of the commitments for three Hungarian cohesion-policy operational programmes, about €6.3 billion, until remedial measures were implemented, citing the risk of misappropriation of funds through corruption and improper procurement; the Commission had proposed €7.5 billion (65%) and the Council reduced the amount in view of Hungary's efforts and degree of cooperation (EUCRIM).",
+    "context": "Counterargument to weigh: the Hungarian government contested the conditionality mechanism and pointed to its remedial efforts, which the Council itself took into account when reducing the amount. Limit: this record does not assess the underlying procurement cases, allege wrongdoing by any named person, or report later decisions on the funds, which were not verified.",
+    "sources": [
+      {
+        "publisher": "EUCRIM",
+        "url": "https://eucrim.eu/news/council-adopted-historic-decision-on-budget-protection-vis-a-vis-hungary-conditions-also-for-rrf-payments/"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should a government's reliance on EU funding be weighed against the conditions the EU attaches to protecting that money?"
+  },
+  {
+    "id": "hu-article7-vote",
+    "country": "Hungary",
+    "topic": "Electoral mandate and institutional safeguards",
+    "title": "A strong mandate and the European Parliament's Article 7 vote",
+    "facts": "Documented: on 12 September 2018 the European Parliament voted 448 to 197 in favour of a report recommending that the Council launch the Article 7 procedure against Hungary, citing a clear risk of a serious breach of EU values (Al Jazeera; Statewatch). The Hungarian government called the vote fraudulent and said it would challenge it (EUobserver).",
+    "context": "Counterargument to weigh: the Hungarian government disputed the vote's validity (EUobserver headline: 'calls fraud'); a Parliament vote is a preventive step and not a court finding. Limit: this record does not evaluate each allegation made against Hungary, and later Council action was not verified.",
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/amp/news/2018/09/eu-lawmakers-disciplinary-action-hungary-180912112849564.html"
+      },
+      {
+        "publisher": "Statewatch",
+        "url": "https://statewatch.org/news/2018/september/eu-rule-of-law-in-hungary-parliament-calls-on-the-eu-to-act"
+      },
+      {
+        "publisher": "EUobserver",
+        "url": "https://euobserver.com/71621/ep-triggers-sanctions-procedure-hungary-calls-fraud/"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "When a government holds a large electoral mandate, how should external institutions assess claims that the rules limiting that mandate have been weakened?"
+  },
+  {
+    "id": "hu-births-family-policy",
+    "country": "Hungary",
+    "topic": "Family policy and demography",
+    "title": "Extensive family support and record-low births",
+    "facts": "Documented: Hungary's Central Statistical Office (KSH) data, reported by OSW, show 77,500 live births in 2024, a 9.1% decrease from 2023, and a total fertility rate of 1.38, against 1.61 in 2021 and 1.23 in 2011 (OSW Commentary). Telex reported that the number of births reached its lowest level since 1949 (January 2026 report).",
+    "context": "Counterargument to weigh: OSW notes that the government credits its family-support schemes for the earlier rise in fertility, while other analysts offer alternative explanations such as demographic structure; both are interpretations. Limit: a correlation between policy and birth rates does not establish causation, and this record does not evaluate any individual measure.",
+    "sources": [
+      {
+        "publisher": "OSW Centre for Eastern Studies",
+        "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-04-14/hungarys-ongoing-demographic-decline-increase-birth-rates-only"
+      },
+      {
+        "publisher": "Telex",
+        "url": "https://telex.hu/english/2026/01/30/number-of-births-in-hungary-at-lowest-since-1949"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should the effects of large pro-natal spending be assessed when fertility rises and then falls?"
+  },
+  {
+    "id": "hu-guest-workers",
+    "country": "Hungary",
+    "topic": "Immigration policy and labour supply",
+    "title": "Restricting immigration while issuing guest-worker permits",
+    "facts": "Documented: from 1 January 2025 a ministerial decree capped combined employment and guest-worker residence permits at 35,000 for the year (CMS Law). In June 2026 Government Decree 92/2026 (VI. 5.) changed the rules on guest-worker residence permits, which CMS describes as reflecting the government's intention to curb the influx of guest workers and promote employment of Hungarian workers. CEPA commentary (2024) noted low unemployment of around 5% and warned that labour shortages loom.",
+    "context": "Counterargument to weigh: a capped, employer-sponsored, time-limited permit system is a managed temporary-labour policy, distinct from permanent settlement. Limit: earlier quota figures and the number of permits actually issued were not verified from fetched sources, so this record documents the 2025 cap and the 2026 change only.",
+    "sources": [
+      {
+        "publisher": "CMS Law (permit changes)",
+        "url": "https://cms.law/en/hun/legal-updates/hungary-makes-changes-to-employment-and-guest-worker-residence-permits"
+      },
+      {
+        "publisher": "CMS Law (June 2026)",
+        "url": "https://cms.law/en/hun/legal-updates/hungary-stops-guest-worker-residence-permits-what-does-this-mean-for-employers"
+      },
+      {
+        "publisher": "CEPA",
+        "url": "https://cepa.org/article/xi-and-china-electric-cars-drive-into-hungary/"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: how should a government that restricts immigration weigh that stance against employers' demand for foreign labour?"
+  },
+  {
+    "id": "hu-russian-energy",
+    "country": "Hungary",
+    "topic": "Energy security and dependence",
+    "title": "Energy security and reliance on Russian supply",
+    "facts": "Documented: Átlátszó reports that Hungary increased its dependence on Russian oil from 61% before the war to 86% by 2024, and that the EU exemption from Russian-oil restrictions was intended to give Hungary and Slovakia a grace period to reduce reliance on Russian sources. The same report quotes an energy analyst who says that even if Russian energy is fully phased out of the EU market by the end of 2027, Hungary's security of supply would not be compromised.",
+    "context": "Counterargument to weigh: Hungary is landlocked and its government has argued that alternative routes are insufficient or costly; the analyst quoted by Átlátszó disputes that. Limit: a single investigative-outlet source; a current share of Russian gas in total imports was not retrieved, and the political position may have changed since 2026.",
+    "sources": [
+      {
+        "publisher": "Átlátszó",
+        "url": "https://english.atlatszo.hu/2025/10/08/russian-roulette-in-energy-security-hungary-ukraine-and-russian-dependence/"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should a government weigh its definition of energy security against the EU's push to end Russian fossil-fuel imports?"
+  },
+  {
+    "id": "hu-china-investment",
+    "country": "Hungary",
+    "topic": "Sovereignty and foreign investment",
+    "title": "A sovereignty agenda and the largest greenfield foreign investments",
+    "facts": "Documented: CEPA reports that China became Hungary's single biggest investor in 2023 with €10.7 billion; CATL is building a €7.3 billion battery plant in Debrecen, for which the Hungarian government is spending almost €2 billion on infrastructure, while BYD's Szeged factory is a €501 million investment with €122-125 million of infrastructure pledged. Environmentalists have protested the CATL plant over water-pollution concerns (CEPA). Foreign Minister Péter Szijjártó said Hungary opposed 'decoupling' from China (CEPA).",
+    "context": "Counterargument to weigh: foreign investment can raise employment, exports and technology transfer, and many governments court it; reliance on foreign investors is not by itself a contradiction of national-independence goals. Limit: figures come from one analysis from 2024 and projects have since changed; this record makes no claim about any investment's outcomes.",
+    "sources": [
+      {
+        "publisher": "Center for European Policy Analysis",
+        "url": "https://cepa.org/article/xi-and-china-electric-cars-drive-into-hungary/"
+      },
+      {
+        "publisher": "New Lines Magazine",
+        "url": "https://newlinesmag.com/reportage/chinas-massive-investment-in-hungary-is-lucrative-but-toxic/"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should policies emphasising national independence be reconciled with heavy reliance on foreign capital and technology?"
+  },
+  {
+    "id": "hu-single-bid",
+    "country": "Hungary",
+    "topic": "Anti-corruption and public procurement",
+    "title": "Single-bidder contracts and the anti-corruption commitment",
+    "facts": "Documented: the EU Single Market Scoreboard puts Hungary's 2024 single-bidder rate in public procurement at 34% against an EU average of 28%.",
+    "context": "Counterargument to weigh: single bidding alone does not prove corruption, and the share can reflect market structure; national authorities have reported improvement on their own measures, which could not be verified from a fetched source here. Limit: this record makes no allegation against any individual or company and uses one indicator from one source.",
+    "sources": [
+      {
+        "publisher": "EU Single Market Scoreboard",
+        "url": "https://single-market-scoreboard.ec.europa.eu/node/315_cs"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should progress on procurement competition be judged against a government's own stated anti-corruption commitments?"
+  },
+  {
+    "id": "hu-media-concentration",
+    "country": "Hungary",
+    "topic": "Media pluralism",
+    "title": "Media pluralism and a government-aligned media foundation",
+    "facts": "Documented: Reporters Without Borders (RSF) ranks Hungary 74th of 180 countries in its 2026 index, down from 68th in 2025, and describes a highly concentrated market in which the KESMA foundation holds around 500 national and local outlets (RSF). The EUI Media Pluralism Monitor 2026 page rates Hungary at high risk overall, with a 75% risk score (CMPF).",
+    "context": "Counterargument to weigh: governments and media owners can argue that foundation ownership reflects private business decisions and that opposition and independent outlets remain active; indices are composite assessments built on expert judgement. Limit: this record does not evaluate individual outlets' reporting.",
+    "sources": [
+      {
+        "publisher": "Reporters Without Borders",
+        "url": "https://rsf.org/en/hungary"
+      },
+      {
+        "publisher": "EUI Centre for Media Pluralism and Media Freedom",
+        "url": "https://cmpf.eui.eu/country/hungary/"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How can media pluralism be assessed when a single foundation consolidates hundreds of outlets?"
+  },
+  {
+    "id": "hu-deficit-targets",
+    "country": "Hungary",
+    "topic": "Fiscal commitments",
+    "title": "Deficit targets and outcomes",
+    "facts": "Documented: Hungary's 2023 general-government deficit was 6.7% of GDP, which led to an excessive deficit procedure; the plan agreed with the Commission aimed for 3.7% of GDP in 2025 and 2.9% in 2026 (Portfolio). KSH's first 2026 EDP notification reported a 2025 deficit of 4.7% of GDP on preliminary data (KSH).",
+    "context": "Counterargument to weigh: external shocks, including inflation and energy prices, affected budgets across Europe, and targets are commonly revised; revised data differ between sources. Limit: figures here are preliminary or revised and should be checked against Eurostat releases before reuse.",
+    "sources": [
+      {
+        "publisher": "Hungarian Central Statistical Office (KSH)",
+        "url": "https://www.ksh.hu/s/en/publications/notification-of-balance-and-debt-of-the-general-government-sector-first-edp-notification-in-2026/index.html"
+      },
+      {
+        "publisher": "Portfolio.hu",
+        "url": "https://www.portfolio.hu/en/eu-funds/20250117/hungarian-govt-and-ec-reach-agreement-on-the-excessive-deficit-procedure-735283"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: how should fiscal commitments to the EU be weighed against spending priorities when targets are repeatedly revised?"
+  },
+  {
+    "id": "hu-ukraine-accession",
+    "country": "Hungary",
+    "topic": "Veto power and decision-making",
+    "title": "A veto threat and an empty chair on Ukraine's accession talks",
+    "facts": "Documented: on 14 December 2023 the European Council agreed to open accession negotiations with Ukraine after Prime Minister Viktor Orbán did not block the decision, which required unanimity; he left the room during the decision and said he still regarded Ukraine's EU membership as a bad decision (Portfolio; Kyiv Independent).",
+    "context": "Counterargument to weigh: leaving the room is a constitutional means of not blocking a decision while recording disagreement, and Hungary kept its vote on later steps. Limit: the sources describe the sequence of events, not motives; some accounts describe the exit as pre-arranged and others as a concession, and this record does not choose between them.",
+    "sources": [
+      {
+        "publisher": "Portfolio.hu",
+        "url": "https://www.portfolio.hu/en/eu-funds/20231215/viktor-orban-does-not-veto-eu-accession-talks-with-ukraine-can-begin-657919"
+      },
+      {
+        "publisher": "Kyiv Independent",
+        "url": "https://kyivindependent.com/orban-doesnt-block-accession-talks-still-says-eu-membership-of-ukraine-is-a-bad-decision/"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should a stated intention to block a decision be assessed when the same actor steps aside to let it pass?"
+  },
+  {
+    "id": "no-climate-petroleum",
+    "country": "Norway",
+    "topic": "Climate leadership and petroleum",
+    "title": "A 70-75% emissions pledge and a continuing oil and gas shelf",
+    "facts": "Documented: Norway submitted a 2035 NDC in June 2025 pledging to cut greenhouse-gas emissions by at least 70-75% below 1990 levels by 2035. Climate Action Tracker estimates that current policies would deliver about a 27% reduction below 1990 levels in 2030 against a 2030 target of 52%, and 38% in 2035 against a 67-72% target (CAT estimates, excluding LULUCF). Reuters reported in January 2026 that the Norwegian regulator expects offshore oil and gas output to remain broadly steady in 2026 before declining towards 2030.",
+    "context": "Counterargument to weigh: national targets cover emissions produced within Norway, while emissions from burning exported oil and gas are counted in importing countries under UNFCCC accounting; Norway's electricity is largely renewable. Opinion, not fact: whether export of fossil fuels is consistent with climate leadership is argued on both sides. Limit: Climate Action Tracker's projections are independent estimates, not official forecasts.",
+    "sources": [
+      {
+        "publisher": "Climate Action Tracker",
+        "url": "https://climateactiontracker.org/countries/norway/2025-12-18/2035-ndc/"
+      },
+      {
+        "publisher": "Reuters (via Baird Maritime)",
+        "url": "https://www.bairdmaritime.com/offshore/drilling-production/norways-oil-and-gas-regulator-says-output-will-fall-towards-2030"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should a country's own emissions targets be read alongside the production and export of the fossil fuels burned elsewhere?"
+  },
+  {
+    "id": "no-pension-fund-ethics",
+    "country": "Norway",
+    "topic": "Ethical investment and portfolio exposure",
+    "title": "The oil fund's ethics rules put on hold",
+    "facts": "Documented: in November 2025 the Norwegian Parliament suspended the work of the Council on Ethics, which for two decades had advised on ethics-related decisions for the Government Pension Fund Global managed by Norges Bank Investment Management (NYU Stern Center for Business and Human Rights; Business Standard). An analyst commentary reports that the government's apparent concern was that the Council could recommend future exclusions of large technology companies that make up a large part of the fund's portfolio (NYU Stern).",
+    "context": "Counterargument to weigh: Norway's finance leadership has said the fund has two equally important objectives, returns and ethics (NYU Stern), and a committee is reviewing the framework. Limit: the motive attributed to the government is commentary, not a finding; the primary Norwegian documents were not retrievable for this record.",
+    "sources": [
+      {
+        "publisher": "NYU Stern Center for Business and Human Rights",
+        "url": "https://bhr.stern.nyu.edu/quick-take/the-norwegian-pension-fund-hits-pause-on-responsible-investing/"
+      },
+      {
+        "publisher": "FDD",
+        "url": "https://www.fdd.org/analysis/norway-pauses-ethical-divestment-by-sovereign-wealth-fund-amid-u-s-scrutiny/"
+      },
+      {
+        "publisher": "Business Standard",
+        "url": "https://www.business-standard.com/world-news/norway-halts-ethical-divestment-rules-for-2-1-trn-sovereign-wealth-fund-125110501616_1.html"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should an ethical investment framework be judged when applying it would affect some of the portfolio's largest holdings?"
+  },
+  {
+    "id": "no-wealth-tax",
+    "country": "Norway",
+    "topic": "Equality and wealth accumulation",
+    "title": "A wealth tax and the wealthy who left",
+    "facts": "Documented: Norway taxes net wealth above NOK 1.9 million at 1.0%, with a top combined rate of 1.1% above NOK 21.5 million, and a 37.8% exit tax applies to unrealised capital gains over NOK 3 million (Working With Norwegians). A 2026 NBER working paper on entrepreneurial wealth taxation in Norway, 2021-2025, finds responses concentrated among the top 0.1% of the wealth distribution and mostly confined to 2022 and 2023, with at most about 100 individuals leaving because of the reforms (NBER, as summarised in coverage). A government-appointed commission has proposed lowering the rate.",
+    "context": "Counterargument to weigh: relocation advisers' estimates of departures differ from the NBER estimate, and revenue effects of departures are contested. Limit: the commission's proposal was not enacted at the time of the cited coverage; no source cited quantifies wealth concentration among residents, so this record does not measure inequality directly.",
+    "sources": [
+      {
+        "publisher": "Working With Norwegians",
+        "url": "https://workingwithnorwegians.com/norway-wealth-tax-explained"
+      },
+      {
+        "publisher": "NBER",
+        "url": "https://www.nber.org/index%2ephp/papers/w35854"
+      },
+      {
+        "publisher": "The Local Norway",
+        "url": "https://www.thelocal.no/20251023/how-norways-wealth-tax-drove-out-the-rich-without-breaking-the-bank"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: how should an egalitarian tax policy be assessed if some of the people it targets relocate?"
+  },
+  {
+    "id": "no-eea-sovereignty",
+    "country": "Norway",
+    "topic": "Sovereignty and EEA integration",
+    "title": "Twice outside the EU, yet inside much of its rulebook",
+    "facts": "Documented: Norwegians rejected EU/EEC membership in referendums in 1972 (53.5% against) and 1994, and Norway is associated with the EU through the European Economic Area, in force since 1994 (Wikipedia). The same article, citing a study, states that about 28% of EU directives and regulations in force in the EU in 2008 were in force in Norway in 2010, and that between 1992 and 2011, 92% of EU laws were approved unanimously by the Storting (Wikipedia, marked 'need quotation to verify').",
+    "context": "Counterargument to weigh: the EEA gives Norway single-market access and the Storting approves legislation with significant new obligations, so adoption is a sovereign decision; critics argue the rules are set without a Norwegian vote. Limit: this record rests on one secondary source (Wikipedia); the primary NOU 2012:2 report and government pages were not retrievable, and one figure is flagged as needing verification there. Treat as a lead for primary-source confirmation.",
+    "sources": [
+      {
+        "publisher": "Wikipedia (secondary source)",
+        "url": "https://en.wikipedia.org/wiki/Norway%E2%80%93European_Union_relations"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "What does national sovereignty mean for a country that formally stays out of a union while adopting much of its regulation?"
+  },
+  {
+    "id": "no-deep-sea-mining",
+    "country": "Norway",
+    "topic": "Environment and extraction",
+    "title": "Deep-sea mining approved, then repeatedly postponed",
+    "facts": "Documented: Mongabay reports that Norway postponed the first licences for deep-sea mining in its Arctic waters for four years under a December 2025 budget agreement stating the government will not launch the first tenders during the current parliamentary term, which ends in 2029. A state secretary said the agreement is a political compromise that does not affect the regulatory framework adopted by Parliament.",
+    "context": "Counterargument to weigh: supporters point to critical-mineral demand, while opponents cite scientific uncertainty over seabed ecosystems; the postponement is a political compromise rather than a ban. Limit: developments in 2026 were not verified, and this record does not assess the environmental evidence.",
+    "sources": [
+      {
+        "publisher": "Mongabay",
+        "url": "https://news.mongabay.com/short-article/2025/12/norway-pauses-deep-sea-mining-for-four-years-in-policy-u-turn/"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should a state weigh the economic case for seabed minerals against environmental precaution when a legislature authorises the first and delays the second?"
+  },
+  {
+    "id": "no-fosen-sami",
+    "country": "Norway",
+    "topic": "Sami rights and renewable energy",
+    "title": "Wind turbines that a court found violated Sami rights",
+    "facts": "Documented: Norway's Supreme Court ruled in 2021 that the Storheia and Roan wind farms on Fosen violated Sami rights under international conventions, and the turbines stayed in operation while the implementation of the ruling stretched out (Swissinfo/Reuters). An agreement was reached in December 2023 with the Fosen South herders and in March 2024 with the Fosen North herders, allowing the wind farm to remain in operation; it includes additional winter grazing rights and a veto over extending the operating licences past 2045 (Swissinfo/Reuters).",
+    "context": "Counterargument to weigh: the 2024 agreements describe compensation and shared arrangements agreed with the herding groups. Limit: whether the state's response adequately remedied the violation is contested and not decided here; developments after March 2024 were not verified.",
+    "sources": [
+      {
+        "publisher": "Swissinfo (Reuters)",
+        "url": "https://swissinfo.ch/eng/norway-ends-dispute-with-reindeer-herders-over-wind-farm/73410608"
+      },
+      {
+        "publisher": "ANEO (operator)",
+        "url": "https://www.aneo.com/en/news/facts-about-fosen"
+      },
+      {
+        "publisher": "US SIF case study",
+        "url": "https://www.ussif.org/research/case-studies/storheia-and-roan-wind-farms-case-study"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should renewable-energy goals be reconciled with indigenous rights when a court rules a project unlawful after it is built?"
+  },
+  {
+    "id": "no-arms-exports",
+    "country": "Norway",
+    "topic": "Arms exports and export-control policy",
+    "title": "Record defence exports under an export-control regime",
+    "facts": "Documented: Statistics Norway reported that Norwegian exports of weapons and ammunition set a new record for the third year in a row in 2024, reaching NOK 7.9 billion, an increase of more than NOK 1 billion on 2023; over three quarters went to NATO members (NOK 6.1 billion). Exports to the United States and Hungary were named as drivers (SSB).",
+    "context": "Counterargument to weigh: exports concentrated among NATO allies are consistent with allied defence supply, and Norway applies export-control rules. Opinion, not fact: whether growth in arms exports sits comfortably with a peace-promotion identity is argued by commentators. Limit: SSB's customs-declaration series excludes warships and combat aircraft and differs from the government's licensing white paper, which was not retrievable; no specific improper export is alleged.",
+    "sources": [
+      {
+        "publisher": "Statistics Norway (SSB)",
+        "url": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer/artikler/rekordh%C3%B8y-v%C3%A5peneksport-for-tredje-%C3%A5r-p%C3%A5-rad"
+      },
+      {
+        "publisher": "Teknisk Ukeblad",
+        "url": "https://www.tu.no/vapen/ny-rekord-for-norsk-vapeneksport-i-2024/858395"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: how should a state's arms-export growth be assessed against the human-rights and security criteria its own export controls set?"
+  },
+  {
+    "id": "no-first-time-buyers",
+    "country": "Norway",
+    "topic": "Housing affordability and property wealth",
+    "title": "Rising house prices and first-time buyers",
+    "facts": "Documented: Norges Bank staff analysis of the Oslo region finds that the share of first-time buyers fell across all affordability groups except the top 10 percent, that first-time buyers are becoming somewhat older, and that they rely more on equity injections than before (Norges Bank Staff Memo 10/2025). Trading Economics reported that annual house-price growth in Norway reached 5% in 2025.",
+    "context": "Counterargument to weigh: lending regulations are designed to limit household debt risk, which can raise entry thresholds; price growth also varies strongly by region. Limit: home-ownership rates and household housing-wealth data were not retrieved, so this record documents buyer-side trends only and does not measure wealth distribution.",
+    "sources": [
+      {
+        "publisher": "Norges Bank",
+        "url": "https://www.norges-bank.no/en/news-events/publications/Staff-Memo/2025/staff-memo-10-2025/"
+      },
+      {
+        "publisher": "Trading Economics",
+        "url": "https://tradingeconomics.com/norway/house-price-index-mom/news/514762"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: when rising home values build wealth for existing owners, what happens to those still trying to buy their first home?"
+  },
+  {
+    "id": "no-fiscal-rule",
+    "country": "Norway",
+    "topic": "Fiscal rule and oil wealth",
+    "title": "Spending the oil fund within the 3% guideline",
+    "facts": "Documented: Norway's budgetary rule, introduced in 2001, was changed from 4% to 3% in February 2017 and caps annual spending of the Government Pension Fund Global at the expected real return of 3% over time (Wikipedia; Bloomberg via Yahoo). Bloomberg reported in 2024 that the fund had paid for more than a fifth of budget spending since the pandemic, that the ministry warned fiscal policy is more vulnerable to permanent falls in fund value, and that the structural non-oil deficit for 2024 was widened to NOK 419 billion.",
+    "context": "Counterargument to weigh: the 3% figure is a guideline over time, not an annual ceiling, and the fund's growth supports larger absolute withdrawals. Limit: this record relies on one news report from 2024 and a secondary summary of the rule; 2025-2026 budget figures could not be retrieved from the Norwegian government's site.",
+    "sources": [
+      {
+        "publisher": "Wikipedia (secondary source)",
+        "url": "https://en.wikipedia.org/wiki/The_budgetary_rule"
+      },
+      {
+        "publisher": "Bloomberg (via Yahoo)",
+        "url": "https://uk.news.yahoo.com/norway-dials-spending-oil-wealth-064129887.html"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: how should a fiscal rule meant to preserve oil wealth for future generations be assessed as the cost of present commitments rises?"
+  },
+  {
+    "id": "no-board-quota",
+    "country": "Norway",
+    "topic": "Gender equality and economic outcomes",
+    "title": "A 40% board quota and the wider gender gap",
+    "facts": "Documented: in late 2003 Norway passed a law requiring 40 percent representation of each gender on the boards of public limited liability companies (NBER). Researchers who studied the outcome nearly a decade later found that female directors benefited from the law but that the improvements did not translate into higher average earnings for women in the broader labour market (Chicago Booth Review, reporting the NBER study).",
+    "context": "Counterargument to weigh: a board quota targets board composition, not wages, and the studied effects are averages over the period examined; the study measures outcomes rather than the law's other aims. Limit: the NBER abstract and press summary were reviewed, not the full paper, and more recent research may differ.",
+    "sources": [
+      {
+        "publisher": "National Bureau of Economic Research",
+        "url": "https://www.nber.org/papers/20256"
+      },
+      {
+        "publisher": "Chicago Booth Review",
+        "url": "https://www.chicagobooth.edu/review/do-quotas-for-corporate-boards-help-women-advance"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: when a law secures equal representation at the top of company boards, what should be expected of women's wider labour-market outcomes?"
+  },
+  {
+    "id": "ca-immigration-housing",
+    "country": "Canada",
+    "topic": "Immigration and housing capacity",
+    "title": "Cutting immigration targets to ease housing pressure",
+    "facts": "Documented: the 2025-2027 Immigration Levels Plan, announced on 24 October 2024, reduced permanent-resident targets starting in 2025 and was the first levels plan to include temporary-resident targets, aiming to reduce temporary residents to 5% of Canada's population by the end of 2026 (IRCC). IRCC's supplementary information sets permanent-resident admission targets of 395,000 for 2025, 380,000 for 2026 and 365,000 for 2027. The plan was described as producing a pause in short-term population growth.",
+    "context": "Counterargument to weigh: economists and employers argue that immigration supports labour supply and that housing supply, not population, is the binding constraint; population-growth effects on housing are projections. Limit: later plans have changed these targets (the 2026-2028 plan moved the 5% goal to the end of 2027), so this record documents the 2025-2027 plan only.",
+    "sources": [
+      {
+        "publisher": "Immigration, Refugees and Citizenship Canada",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2024/10/20252027-immigration-levels-plan.html"
+      },
+      {
+        "publisher": "IRCC (supplementary information)",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/supplementary-immigration-levels-2025-2027.html"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should a government justify changing immigration levels when housing supply and population growth move at different speeds?"
+  },
+  {
+    "id": "ca-emissions-cap",
+    "country": "Canada",
+    "topic": "Climate policy and oil production",
+    "title": "The oil and gas emissions cap that was dropped",
+    "facts": "Documented: under an agreement between Prime Minister Mark Carney and Alberta signed on Thursday 27 November 2025, the federal government will scrap a planned emissions cap on the oil and gas sector and drop clean-electricity rules, in exchange for Alberta's commitment to strengthen industrial carbon pricing and support a carbon capture-and-storage project; the deal also supports a new oil pipeline to British Columbia's northwest coast, and Carney reaffirmed a commitment to net-zero emissions by 2050 (Al Jazeera, reporting Reuters).",
+    "context": "Counterargument to weigh: the government framed the deal as pairing federal concessions with stronger industrial carbon pricing and carbon capture; critics, including environmental groups, argue the sector is a large source of emissions and the deal weakens climate policy. Limit: this record rests on one fetched news report; whether the substitute measures reduce emissions as planned is a projection.",
+    "sources": [
+      {
+        "publisher": "Al Jazeera (Reuters)",
+        "url": "https://www.aljazeera.com/economy/2025/11/27/canada-rolls-back-climate-rules-to-boost-investments"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should climate commitments be weighed when a government trades a planned regulation for pipeline and investment prospects?"
+  },
+  {
+    "id": "ca-bill-c5-reconciliation",
+    "country": "Canada",
+    "topic": "Reconciliation and resource development",
+    "title": "Fast-tracking projects and the UNDRIP Act",
+    "facts": "Documented: Bill C-5, which enacted the Building Canada Act and the One Canadian Economy Act, became law in 2025 to speed approvals of projects in the national interest (CBC; IRPP). A BC Assembly of First Nations press release of 18 June 2025 said the bill was being forced through the House of Commons without adequate discussion or consultation with First Nations, in violation of the UN Declaration on the Rights of Indigenous Peoples Act (BCAFN). The Canadian Bar Association's submission identified a potential conflict with UNDRIP and the absence of a process towards free, prior and informed consent (CBA).",
+    "context": "Counterargument to weigh: the government's stated aim is to accelerate national-interest projects, and the Act provides for engagement with First Nations in its process. Limit: the sources are news, legal commentary and advocacy; the outcome of any court challenge was not verified.",
+    "sources": [
+      {
+        "publisher": "CBC News",
+        "url": "https://www.cbc.ca/lite/story/1.7574871"
+      },
+      {
+        "publisher": "Policy Options (IRPP)",
+        "url": "https://policyoptions.irpp.org/2025/07/fast-tracking-obstacles/"
+      },
+      {
+        "publisher": "BC Assembly of First Nations",
+        "url": "https://www.bcafn.ca/node/4543"
+      },
+      {
+        "publisher": "Canadian Bar Association",
+        "url": "https://cba.org/our-impact/submissions/bill-c-5-one-canadian-economy-act/"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How can a government accelerate major projects while meeting commitments to consult and obtain the consent of Indigenous peoples?"
+  },
+  {
+    "id": "ca-wait-times",
+    "country": "Canada",
+    "topic": "Universal healthcare and access",
+    "title": "Universal coverage and the 26-week benchmark",
+    "facts": "Documented: the Canadian Institute for Health Information (CIHI) reported in April 2024, as relayed by the Canadian Press, that between April and September 2023, 66 per cent of hip-replacement patients had surgery within the recommended 26 weeks, compared with 75 per cent in 2019, even though procedures rose 18 per cent; for knee replacement, 59 per cent were treated within the recommended time frame (CBC, Canadian Press).",
+    "context": "Counterargument to weigh: the pandemic reduced capacity and the data show volumes above 2019 levels; benchmarks are targets set by governments, and performance varies widely by province (the Canadian Press report notes 21 per cent in Prince Edward Island against 76 per cent in Ontario for knee replacement). Limit: later CIHI data and CIHI's own release (not retrievable) were not used, and this record does not compare Canada with other systems.",
+    "sources": [
+      {
+        "publisher": "CBC News (Canadian Press)",
+        "url": "https://www.cbc.ca/lite/story/1.7163773"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: how should a system that guarantees coverage be judged when access to timely care falls short of its own benchmarks?"
+  },
+  {
+    "id": "ca-supply-management",
+    "country": "Canada",
+    "topic": "Free trade and domestic protection",
+    "title": "Supply management placed off the negotiating table",
+    "facts": "Documented: Bill C-202, sponsored by the Bloc Quebecois, received Royal Assent on 26 June 2025; it amends the Department of Foreign Affairs, Trade and Development Act to prevent the foreign affairs minister from making commitments in trade negotiations that would expand market access for supply-managed goods such as dairy, poultry and eggs (Parliament of Canada; CTV News).",
+    "context": "Counterargument to weigh: supporters argue supply management stabilises farm incomes and rural communities; critics argue that legislating a negotiating limit constrains negotiators and exporters. Limit: legal commentators have questioned how far the law binds the government, and how the 2026 CUSMA review treated the issue was not verified.",
+    "sources": [
+      {
+        "publisher": "Parliament of Canada (LEGISinfo)",
+        "url": "https://www.parl.ca/LegisInfo/en/bill/45-1/C-202"
+      },
+      {
+        "publisher": "CTV News",
+        "url": "https://www.ctvnews.ca/politics/article/new-supply-management-law-wont-save-the-system-from-trump-experts-say/"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should a trading nation balance support for open markets with legislated protection for particular sectors?"
+  },
+  {
+    "id": "ca-seats-votes-2025",
+    "country": "Canada",
+    "topic": "Representation and electoral outcomes",
+    "title": "Vote share and seat share in the 2025 federal election",
+    "facts": "Documented: in the 28 April 2025 federal election the Liberals won 169 seats with 43.7% of the national vote, the Conservatives won 144 seats with 41.3%, and the NDP won 7 seats with a vote share of just over 6% (Wikipedia results breakdown; Al Jazeera election-night report, which counted a 343-seat House with 172 needed for a majority). CBC's takeaways summary describes a result concentrated in the two largest parties.",
+    "context": "Counterargument to weigh: single-member plurality ties MPs to local ridings and often produces clear outcomes; proportional systems have their own trade-offs. Limit: the Wikipedia figures should be checked against Elections Canada's official table, which was not retrieved; the NDP vote share is given as 'just over 6%' in secondary reporting, and the history of federal electoral-reform debates was not verified.",
+    "sources": [
+      {
+        "publisher": "Wikipedia (results breakdown, secondary)",
+        "url": "https://en.wikipedia.org/wiki/Results_breakdown_of_the_2025_Canadian_federal_election"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2025/4/29/canada-election-results-who-are-the-key-winners-and-losers"
+      },
+      {
+        "publisher": "CBC News",
+        "url": "https://www.cbc.ca/lite/story/1.7521355"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How well does a first-past-the-post system translate voters' choices into parliamentary representation?"
+  },
+  {
+    "id": "ca-fiscal-anchors",
+    "country": "Canada",
+    "topic": "Fiscal responsibility and obligations",
+    "title": "A $78 billion deficit and a redefined fiscal anchor",
+    "facts": "Documented: Budget 2025 projects a deficit of about $78.3 billion for 2025-26, up from the $42.2 billion projected in the 2024 Fall Economic Statement (Deloitte). The Parliamentary Budget Officer notes the government dropped its earlier goal of lowering the debt-to-GDP ratio and now relies on a declining deficit-to-GDP ratio and a balanced operating budget by 2028-29, and says the declining deficit-to-GDP anchor is unlikely to be met (PBO).",
+    "context": "Counterargument to weigh: the government argues the operating-balance anchor separates day-to-day spending from capital investment, and RBC describes both anchors as achievable but with slim buffers. Limit: projections are uncertain and the PBO's assessment is an independent analysis, not an observed outcome.",
+    "sources": [
+      {
+        "publisher": "Parliamentary Budget Officer",
+        "url": "https://www.pbo-dpb.ca/en/publications/RP-2526-017-S--budget-2025-issues-parlementaires"
+      },
+      {
+        "publisher": "Deloitte Canada",
+        "url": "https://www.deloitte.com/ca/en/our-thinking/future-of-canada-center/federal-budget-2025.html"
+      },
+      {
+        "publisher": "RBC Economics",
+        "url": "https://www.rbc.com/en/thought-leadership/economics/provincial-outlook-fiscal-analysis/budget-analysis/high-stakes-narrow-margins-canadas-federal-budget-bets-on-investment-led-growth/"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should fiscal anchors be assessed when a new budget changes the measure used to judge them?"
+  },
+  {
+    "id": "ca-grocery-concentration",
+    "country": "Canada",
+    "topic": "Competition and market concentration",
+    "title": "Three grocers and the property-control barrier",
+    "facts": "Documented: the Competition Bureau's June 2023 grocery study portrayed a highly concentrated industry in which most Canadians buy groceries in stores owned by Loblaw, Sobeys and Metro (Global News), and concluded that property controls can limit competition from new grocers (Competition Bureau). In June 2025 the Bureau said it was monitoring Loblaw's commitment to end certain property controls (Competition Bureau).",
+    "context": "Counterargument to weigh: a market study is not a finding of unlawful conduct; grocers may argue that lease terms are ordinary commercial practice and that retail competition is active. Limit: this record makes no allegation of illegality against any company and later enforcement matters were not verified.",
+    "sources": [
+      {
+        "publisher": "Competition Bureau Canada",
+        "url": "https://www.canada.ca/en/competition-bureau/news/2025/06/competition-bureau-monitors-loblaws-commitment-to-end-property-controls.html"
+      },
+      {
+        "publisher": "Global News",
+        "url": "https://globalnews.ca/news/9796699/competition-bureau-canada-grocery-study-takeaways/"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should competition policy respond when a study finds concentration and contractual barriers that deter new entrants?"
+  },
+  {
+    "id": "ca-housing-gap-estimates",
+    "country": "Canada",
+    "topic": "Housing supply and affordability",
+    "title": "Competing estimates of the housing gap",
+    "facts": "Documented: the Parliamentary Budget Officer's August 2025 report estimates Canada needs 3.2 million net new housing units by 2035 to close its housing gap, and projects 2.5 million units will be added under its baseline, leaving about 690,000 short (PBO; CBC). CMHC's analysis, reported by CBC, says 4.8 million new homes would need to be built over the next ten years to restore affordability (CBC).",
+    "context": "Counterargument to weigh: the two agencies use different definitions of the gap and different affordability baselines, so the estimates are not strictly comparable. Limit: figures were reported by agency summaries and news; the tax treatment of principal residences was not retrieved, so this record does not assess homeowner incentives.",
+    "sources": [
+      {
+        "publisher": "Parliamentary Budget Officer",
+        "url": "https://www.pbo-dpb.ca/en/publications/RP-2526-007-S--household-formation-housing-stock-estimating-housing-gap-in-2035--formation-menages-stock-logements-estimation-ecart-offre-logements-2035"
+      },
+      {
+        "publisher": "CBC News (PBO)",
+        "url": "https://www.cbc.ca/lite/story/1.7617849"
+      },
+      {
+        "publisher": "CBC News (CMHC)",
+        "url": "https://www.cbc.ca/lite/story/1.7565525"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: how should governments set housing targets when official estimates of the shortfall differ widely?"
+  },
+  {
+    "id": "ca-saudi-lav",
+    "country": "Canada",
+    "topic": "Human rights and foreign-policy trade-offs",
+    "title": "Armoured vehicles for Saudi Arabia and the export-permit review",
+    "facts": "Documented: Canada's contract for light armoured vehicles for Saudi Arabia was signed in 2014 with General Dynamics Land Systems and valued at about $14-15 billion; Foreign Minister Stephane Dion approved export permits in 2016 (CBC; Al Jazeera). Global Affairs Canada states that in November 2018, after the murder of journalist Jamal Khashoggi, Canada was conducting a review of all export permits to Saudi Arabia. In April 2020 Canada lifted its hold on new arms export permits and renegotiated the contract so that permits could be delayed or cancelled if the vehicles were not used for their stated purpose (Global Affairs Canada; Al Jazeera).",
+    "context": "Counterargument to weigh: government officials argued that cancelling the contract would have carried large financial penalties and jobs implications and that a new permit-review process addressed human-rights concerns; critics argued that exports should not continue. Limit: the review's conclusions were not retrieved, and this record does not judge compliance with Canada's export-control criteria.",
+    "sources": [
+      {
+        "publisher": "CBC News (2016 permits)",
+        "url": "https://www.cbc.ca/lite/story/1.3533082"
+      },
+      {
+        "publisher": "Global Affairs Canada (review)",
+        "url": "https://international.gc.ca/trade-commerce/controls-controles/memo/annex-a-ksa.aspx?lang=eng"
+      },
+      {
+        "publisher": "Global Affairs Canada (2020)",
+        "url": "https://www.canada.ca/en/global-affairs/news/2020/04/canada-improves-terms-of-light-armored-vehicles-contract-putting-in-place-a-new-robust-permits-review-process.html"
+      },
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2020/04/canada-lifts-freeze-arms-exports-saudi-arabia-200409193841254.html"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should a state weigh human-rights criteria against contractual and economic commitments in arms-export decisions?"
+  },
+  {
+    "id": "it-pensions-fiscal",
+    "country": "Italy",
+    "topic": "Fiscal responsibility and pensions",
+    "title": "High pension spending and the retirement-age link",
+    "facts": "Documented: Il Sole 24 Ore reported in October 2026 that Italian pension expenditure already exceeds 15% of GDP, at €366.54 billion, and that, by 2027 and on current legislation, it is estimated by the DPFP to rise by more than €14.7 billion. Il Foglio reports that the 2027 budget provides a fund of nearly €1 billion for new early retirements, a scaled-down version of 'Quota 100', and, in an opinion article, that the European Commission and the IMF have for years called on Italy to curb pension expenditure.",
+    "context": "Counterargument to weigh: early-retirement schemes respond to workers in arduous jobs and to political demands for flexibility; the Il Foglio piece is an opinion article and the budget details were still being negotiated when reported. Limit: figures come from press reports of budget documents; the final budget law was not verified.",
+    "sources": [
+      {
+        "publisher": "Il Sole 24 Ore",
+        "url": "https://en.ilsole24ore.com/art/manovra-pensioni-banche-corsa-salita-la-caccia-risorse-AJo1CsgB"
+      },
+      {
+        "publisher": "Il Foglio",
+        "url": "https://www.ilfoglio.it/en/economy/2026/10/29/news/a-new-quota-100-scheme-satisfies-the-lega-but-in-the-short-term-it-will-place-a-burden-on-pensioners--411973"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: how should a government with very high public debt weigh popular pension promises against the long-run cost of earlier retirement?"
+  },
+  {
+    "id": "it-flussi-labour",
+    "country": "Italy",
+    "topic": "Immigration restriction and labour shortages",
+    "title": "Border-control politics and a half-million work-entry quota",
+    "facts": "Documented: the Ministry of Labour reports that a Prime Ministerial Decree of 15 October 2025, published in the Official Gazette, admits a total of 497,550 non-EU workers for subordinate seasonal and non-seasonal employment and self-employment over 2026-2028: 164,850 in 2026, 165,850 in 2027 and 166,850 in 2028. Il Sole 24 Ore reports a debate within government on strengthening out-of-quota channels, particularly to meet families' demand for carers in an ageing country.",
+    "context": "Counterargument to weigh: managed labour-migration quotas and enforcement against irregular migration are distinct policies that can be pursued together, and quotas respond to sectoral shortages. Limit: this record does not assess enforcement policy or outcomes, or the government's public statements on migration, which were not retrieved.",
+    "sources": [
+      {
+        "publisher": "Ministry of Labour and Social Policies",
+        "url": "https://lavoro.gov.it/priorita/pagine/flussi-2026-2028-pubblicato-il-decreto-da-oltre-497mila-ingressi"
+      },
+      {
+        "publisher": "Il Sole 24 Ore",
+        "url": "https://en.ilsole24ore.com/art/flows-decree-heres-what-changes-AHpSv7wC"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should a government's restrictive migration message be read alongside a large legal work-entry programme for foreign workers?"
+  },
+  {
+    "id": "it-birth-rate",
+    "country": "Italy",
+    "topic": "Family support and birth rate",
+    "title": "Pledges to raise births and a record-low fertility rate",
+    "facts": "Documented: ISTAT counts 369,944 births in Italy in 2024, almost 10,000 fewer than in 2023, and a total fertility rate of 1.18 children per woman, an all-time low (ISTAT). Reuters wrote that Prime Minister Giorgia Meloni and her predecessors had pledged to make the birth rate a priority but none had so far halted the decline (Reuters via Yahoo).",
+    "context": "Counterargument to weigh: fertility is driven by many factors including housing, employment and demographics of the population of childbearing age, and policy effects may emerge slowly; ISTAT's later provisional estimate for early 2025 was lower still. Limit: this record does not evaluate specific family measures such as the single child allowance.",
+    "sources": [
+      {
+        "publisher": "ISTAT",
+        "url": "https://www.istat.it/en/press-release/births-and-fertility-of-the-resident-population-year-2024/"
+      },
+      {
+        "publisher": "Reuters (via Yahoo)",
+        "url": "https://www.yahoo.com/news/italys-demographic-crisis-worsens-births-121241749.html"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should family-support policies be judged when fertility falls despite repeated political priority?"
+  },
+  {
+    "id": "it-esm-ratification",
+    "country": "Italy",
+    "topic": "EU integration and sovereignty",
+    "title": "Declining the ESM reform while drawing on EU recovery funds",
+    "facts": "Documented: on 21 December 2023 Italy's Chamber of Deputies rejected ratification of the reform of the European Stability Mechanism by 184 votes to 72, with 44 abstentions; Italy was the only EU member whose approval was still missing (Eunews; AOL/Reuters). The ESM's managing director said that without ratification by all members the ESM cannot provide the common backstop to the banking union's Single Resolution Fund (ESM). Prime Minister Meloni said in January 2024 that the decision was an opportunity to make the reform more effective (ANSA).",
+    "context": "Counterargument to weigh: Italian government figures argued that approval should be linked to reform of EU fiscal rules and that the ESM's design needed changes; a parliament declining to ratify a treaty is a normal exercise of its powers. Limit: developments after June 2024 were not verified, and this record does not assess Italy's use of other EU funds.",
+    "sources": [
+      {
+        "publisher": "Eunews",
+        "url": "https://www.eunews.it/en/2023/12/21/esm-house-rejects-ratification-league-rejoices-but-italy-risks-paying-dearly/"
+      },
+      {
+        "publisher": "European Stability Mechanism",
+        "url": "https://www.esm.europa.eu/press-releases/statement-esm-managing-director-pierre-gramegna-decision-italian-parliament-not"
+      },
+      {
+        "publisher": "ANSA",
+        "url": "https://ansa.it/english/news/2024/01/04/rejection-of-esm-chance-to-make-it-more-effective-meloni_cc22bd38-17f8-4a70-a7fa-8839a6e7603a.html"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should a government weigh European commitments against parliamentary sovereignty when only one member state has not ratified a shared treaty?"
+  },
+  {
+    "id": "it-autonomy-law",
+    "country": "Italy",
+    "topic": "Development and regional inequality",
+    "title": "Differentiated autonomy and the Constitutional Court",
+    "facts": "Documented: on appeals by four regions, Italy's Constitutional Court upheld the Calderoli law on differentiated autonomy overall but found parts of it unconstitutional, saying that differentiated autonomy is not in itself contrary to the unity of the Republic and that it is for Parliament to compose institutional pluralism (ANSA; Il Sole 24 Ore). Calderoli said the law as a whole complies with the Constitution, while the Puglia governor said the Court had cancelled several provisions (Il Sole 24 Ore).",
+    "context": "Counterargument to weigh: supporters argue autonomy can improve accountability and efficiency; critics, including southern regional leaders, argue it could widen territorial gaps unless essential service levels are funded. Limit: the cited sources do not quantify the North-South economic gap, so this record does not measure inequality directly, and the later fate of a repeal referendum is described inconsistently across sources.",
+    "sources": [
+      {
+        "publisher": "ANSA",
+        "url": "https://ansa.it/english/news/2024/11/14/some-parts-of-autonomy-law-unconstitutional-top-court_6fa823c0-20d5-41cc-9f32-f0765c451a8c.html"
+      },
+      {
+        "publisher": "Il Sole 24 Ore",
+        "url": "https://en.ilsole24ore.com/art/consulta-illegitimate-some-provisions-of-differentiated-autonomy-law-AG207u8"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: how can greater regional autonomy be reconciled with national solidarity and equal service levels across regions?"
+  },
+  {
+    "id": "it-tax-gap",
+    "country": "Italy",
+    "topic": "Tax fairness and compliance",
+    "title": "The tax gap and the self-employed",
+    "facts": "Documented: Il Foglio, summarising the Ministry of Economy and Finance's 2026 report, states that the 2023 tax and social-contribution gap was between about €107.9 and €112.8 billion, with the reduction in evasion attributed mainly to lower VAT, corporate tax and regional business tax evasion. Il Sole 24 Ore reports an alert from the Parliamentary Budget Office that self-employed people's tax compliance is the lowest in Europe.",
+    "context": "Counterargument to weigh: gap estimates are model-based and differ between editions and definitions; a high gap for a category reflects the difficulty of third-party reporting, not the conduct of any individual. Limit: this record does not evaluate flat-tax regimes or tax amnesties, which were not retrieved from sources.",
+    "sources": [
+      {
+        "publisher": "Il Foglio",
+        "url": "https://www.ilfoglio.it/en/economy/2026/10/09/news/the-tax-burden-is-also-rising-due-to-the-fight-against-tax-evasion-the-figures-in-the-ministry-of-economy-and-finances-report--410059"
+      },
+      {
+        "publisher": "Il Sole 24 Ore",
+        "url": "https://en.ilsole24ore.com/art/vat-numbers-the-upb-alert-this-is-why-self-employed-peoples-tax-compliance-is-the-lowest-in-europe-AIbvqzbD"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: how should tax design address compliance differences between categories of taxpayers?"
+  },
+  {
+    "id": "it-female-employment",
+    "country": "Italy",
+    "topic": "Women's equality and labour participation",
+    "title": "Women's employment at the bottom of the EU table",
+    "facts": "Documented: Eurostat data reported by ANSA put Italy's female employment rate for ages 15 to 64 at 53.1% in the fourth quarter of 2024, against an EU average of 66.3%, the last place in the EU (ANSA). Il Sole 24 Ore reports that over the last fifteen years Italy's female employment rate rose by 6 percentage points compared with an average rise of 9 points across the EU.",
+    "context": "Counterargument to weigh: regional variation is large, with much lower participation in the South, and childcare provision and part-time work patterns are cited as factors; female employment grew more than male employment in 2024 according to a separate report. Limit: age bases differ between sources (15-64 versus 20-64), and this record does not evaluate any specific law or government.",
+    "sources": [
+      {
+        "publisher": "ANSA",
+        "url": "https://ansa.it/english/news/2025/03/16/employment-up-yr-on-yr-but-italy-has-last-spot-in-eu_43fb6b12-79f0-4f49-918f-cd8323ec0d3b.html"
+      },
+      {
+        "publisher": "Il Sole 24 Ore",
+        "url": "https://en.ilsole24ore.com/art/female-employment-italy-cultural-and-infrastructural-challenge-numbers-AHLEOhpB"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "What does the persistent gender employment gap say about the gap between equality commitments and everyday labour-market outcomes?"
+  },
+  {
+    "id": "it-ilva-taranto",
+    "country": "Italy",
+    "topic": "Environment and industry",
+    "title": "Taranto steelworks: jobs, emissions and the Strasbourg judgment",
+    "facts": "Documented: the European Court of Human Rights ruled in 2019 in Cordella and Others v. Italy on the Ilva steelworks in Taranto, finding that Italy had failed to protect residents' rights, a ruling FIDH described as a rebuke to Italy for failing to uphold rights violated by corporations (FIDH; Strathclyde University analysis).",
+    "context": "Counterargument to weigh: successive governments have treated the plant as strategically important for industry and employment and have adopted decrees on its environmental plan; the sources reviewed do not establish that any decree's purpose was solely to keep the plant open. Limit: the judgment text, the later 2022 judgments and Council of Europe supervision decisions could not be retrieved, so this record documents the 2019 finding only.",
+    "sources": [
+      {
+        "publisher": "FIDH",
+        "url": "https://www.fidh.org/en/region/europe-central-asia/italy/strasbourg-court-rebukes-italy-failure-uphold-rights"
+      },
+      {
+        "publisher": "University of Strathclyde (Strathprints)",
+        "url": "https://strathprints.strath.ac.uk/87228"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should a state balance an industrial site's employment against residents' right to a healthy environment when a court finds its protection inadequate?"
+  },
+  {
+    "id": "it-reform-stability",
+    "country": "Italy",
+    "topic": "Political stability and institutional reform",
+    "title": "Reforms meant to stabilise government and the checks debate",
+    "facts": "Documented: a Konrad-Adenauer-Stiftung report states that on 22-23 March 2026 Italians voted in a referendum on a justice reform (separating the careers of judges and prosecutors), which was rejected with 54% voting No, described as Prime Minister Meloni's first defeat; the report adds that the government had hoped a win would give momentum to a wider reform agenda, including an electoral-law reform to secure stable majorities and the 'premierato' (direct election of the prime minister) (KAS). In the campaign, opposition voices raised concerns about the rule of law, judicial independence and the constitution (KAS).",
+    "context": "Counterargument to weigh: supporters present such reforms as ending frequent government turnover and strengthening accountability, and a referendum result shows voters can reject a proposal. Limit: this record relies on German-language policy reports summarised in English, not on the bills' texts; the premierato's parliamentary history was not independently verified.",
+    "sources": [
+      {
+        "publisher": "Konrad-Adenauer-Stiftung",
+        "url": "https://www.kas.de/de/web/chile/laenderberichte/detail/-/content/giorgia-melonis-reformagenda-im-politischen-labor-italiens"
+      },
+      {
+        "publisher": "Bundeszentrale für politische Bildung",
+        "url": "https://www.bpb.de/shop/zeitschriften/apuz/italien-2024/552523/autoritaer-reformiert/"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should proposals to strengthen governmental stability be weighed against concerns about concentrating power?"
+  },
+  {
+    "id": "it-youth-neet",
+    "country": "Italy",
+    "topic": "Youth opportunity and intergenerational allocation",
+    "title": "Young people outside work and education: the improving but unfinished picture",
+    "facts": "Documented: Il Sole 24 Ore, citing ISTAT, reports that the proportion of NEETs aged 15-29 (not in employment, education or training) fell to 13.3% in 2025, 1.9 percentage points lower than in 2024, narrowing the gap with Europe to 2.3 percentage points from 4.1; the sharpest fall was in the South (-3.1 points). The employment rate of recent school leavers rose to 62.9% and of recent university graduates to 78.7%.",
+    "context": "Counterargument to weigh: the NEET rate has improved substantially, and the allocation of public resources between generations is a policy choice on which reasonable people differ. Limit: this record documents youth labour-market data from one report; it does not quantify pension or youth spending, emigration, or causes, and any link to pension policy is a question for readers rather than a finding.",
+    "sources": [
+      {
+        "publisher": "Il Sole 24 Ore (ISTAT annual report)",
+        "url": "https://en.ilsole24ore.com/art/according-to-istat-the-neet-rate-will-fall-by-133-per-cent-in-2025-with-the-sharpest-decline-in-the-south-AJb2gG3B"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "A policy tension: how should public resources be balanced between older and younger generations when youth disengagement and emigration are persistent concerns?"
   }
 ];
 export const plannedCountries = ["United States","Germany","Cameroon","Türkiye","United Kingdom","France","Brazil","Argentina","India","South Africa","Hungary","Norway","Canada","Italy","Switzerland"];

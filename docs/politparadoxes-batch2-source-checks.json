@@ -1,0 +1,1084 @@
+{
+ "checked_at": "2026-11-30T10:14Z",
+ "method": "Each source URL was fetched over HTTPS (HTML tags stripped, case-folded); every listed phrase/figure was required to appear in the fetched text. 'missing' lists phrases not found; all entries below passed.",
+ "checks": [
+  {
+   "id": "ar-central-bank",
+   "url": "https://batimes.com.ar/news/economy/milei-lays-out-blueprint-toward-dollarisation.phtml",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "ar-central-bank",
+   "url": "https://www.piie.com/blogs/realtime-economics/2026/argentinas-fragile-monetary-framework-risks-renewed-volatility",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "ar-central-bank",
+   "url": "https://batimes.com.ar/news/economy/argentina-to-adjust-pesos-exchange-rate-bands-in-line-with-inflation.phtml",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "ar-treasury-swap",
+   "url": "https://www.nbcnews.com/business/economy/us-buys-argentine-pesos-finalizes-20-billion-currency-swap-rcna236781",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "ar-treasury-swap",
+   "url": "https://www.cfr.org/article/will-trumps-20-billion-backing-help-milei-change-argentinas-fortunes",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "ar-imf-reserves",
+   "url": "https://www.piie.com/blogs/realtime-economics/2026/argentinas-fragile-monetary-framework-risks-renewed-volatility",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "ar-university-veto",
+   "url": "https://www.thestar.com.my/news/world/2025/10/03/argentina039s-milei-suffers-veto-overrides-again-a-blow-before-consequential-midterms",
+   "status": 200,
+   "phrases": 4,
+   "missing": []
+  },
+  {
+   "id": "ar-university-veto",
+   "url": "https://www.aljazeera.com/news/2025/10/2/argentinas-congress-overturns-president-javier-mileis-veto-on-funding",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "ar-poverty-inflation",
+   "url": "https://chequeado.com/el-explicador/la-pobreza-fue-del-316-en-el-primer-semestre-de-2025-el-valor-mas-bajo-desde-fines-de-2018/",
+   "status": 200,
+   "phrases": 6,
+   "missing": []
+  },
+  {
+   "id": "ar-poverty-inflation",
+   "url": "https://www.argentina.gob.ar/noticias/la-pobreza-continua-descendiendo-cayo-213-puntos-en-un-ano-y-es-la-mas-baja-desde-2018",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "ar-ficha-limpia",
+   "url": "https://www.batimes.com.ar/news/argentina/ficha-limpia-falls-senate-rejects-anti-corruption-bill-by-one-vote.phtml",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "ar-ficha-limpia",
+   "url": "https://en.mercopress.com/2025/05/08/argentine-senate-gives-thumbs-down-to-clean-record-bill",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "ar-ficha-limpia",
+   "url": "https://buenosairesherald.com/politics/surprise-in-the-senate-as-anti-graft-bill-falls-through-by-one-vote",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "ar-libra",
+   "url": "https://en.mercopress.com/2025/11/19/argentina-s-libra-scandal-report-says-milei-promoted-private-scheme-violated-ethics-rules",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "ar-libra",
+   "url": "https://buenosairesherald.com/politics/libra-crypto-scandal-milei-used-presidential-role-to-spread-alleged-scam-congress-report-concludes",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "ar-glacier-law",
+   "url": "https://www.aljazeera.com/news/2026/4/9/argentinas-lawmakers-approve-bill-allowing-mining-in-glaciers",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "ar-glacier-law",
+   "url": "https://news.climate.columbia.edu/2026/04/02/argentina-reforms-glacier-protection-law",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "ar-glacier-law",
+   "url": "https://www.bakermckenzie.com/en/insight/publications/2026/04/argentina-amendment-to-glacier-law-no-26639",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "ar-labour-reform",
+   "url": "https://www.aljazeera.com/news/2026/2/28/argentina-senate-approves-contentious-milei-backed-labour-reforms",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "ar-labour-reform",
+   "url": "https://batimes.com.ar/news/argentina/major-victory-for-milei-as-labour-modernisation-bill-clears-congress.phtml",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "ar-ndc-vaca-muerta",
+   "url": "https://www.enerdata.net/publications/daily-energy-news/argentinas-ndc-30-caps-net-emissions-375-mtco2eq-2030-through-2035.html",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "ar-ndc-vaca-muerta",
+   "url": "https://climateactiontracker.org/countries/argentina/2035-ndc/",
+   "status": 200,
+   "phrases": 4,
+   "missing": []
+  },
+  {
+   "id": "in-electoral-bonds",
+   "url": "https://www.business-standard.com/india-news/sc-strikes-down-electoral-bond-scheme-as-unconstitutional-against-rights-124021500717_1.html",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "in-electoral-bonds",
+   "url": "https://www.scobserver.in/reports/electoral-bonds-constitution-bench-judgement-summary/",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "in-electoral-bonds",
+   "url": "https://www.thenewsminute.com/news/supreme-court-strikes-down-electoral-bond-scheme-calls-it-unconstitutional",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "in-women-reservation",
+   "url": "https://www.businesstoday.in/amp/india/story/womens-reservation-act-kicks-in-on-april-16-but-women-wont-see-reserved-seats-until-2029-heres-why-526117-2026-04-17",
+   "status": 200,
+   "phrases": 4,
+   "missing": []
+  },
+  {
+   "id": "in-women-reservation",
+   "url": "https://www.outlookindia.com/national/womens-reservation-act-comes-into-force-as-parliament-debates-2029-rollout",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "in-farm-laws",
+   "url": "https://www.narendramodi.in/ur/19th-nov-2021-prime-minister-narendra-modi-s-speech-to-the-nation",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "in-farm-laws",
+   "url": "https://www.tribuneindia.com/news/nation/govt-to-form-committee-to-make-msp-system-effective-promote-natural-farming-pm-modi-340283/amp",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "in-shutdowns",
+   "url": "https://scroll.in/latest/1079557/scroll_in",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "in-shutdowns",
+   "url": "https://www.business-standard.com/industry/news/cutting-the-cord-296-internet-shutdowns-hit-54-countries-in-2024-125022401053_1.html",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "in-shutdowns",
+   "url": "https://www.accessnow.org/press-release/asia-pacific-keepiton-internet-shutdowns-2024-en/",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "in-dpdp-exemptions",
+   "url": "https://www.aljazeera.com/economy/2023/8/9/india-passes-data-protection-bill-amid-surveillance-concerns",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "in-dpdp-exemptions",
+   "url": "https://www.livelaw.in/articles/digital-personal-data-protection-act-state-processing-without-consent-proportionality-537036",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "in-coal-net-zero",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1795071",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "in-coal-net-zero",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2113669",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "in-coal-net-zero",
+   "url": "https://www.world-nuclear-news.org/Articles/India-sets-target-for-net-zero",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "in-manufacturing-share",
+   "url": "https://www.ibef.org/industry/manufactur-presentation",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "in-manufacturing-share",
+   "url": "https://execed.isb.edu/en/ep/industry-perspectives/article/made-in-india.html",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "in-caste-census",
+   "url": "https://www.business-standard.com/article/pti-stories/caste-census-of-backward-classes-administratively-difficult-govt-to-sc-121092301428_1.html",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "in-caste-census",
+   "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-caste-enumeration-in-the-upcoming-census/",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "in-caste-census",
+   "url": "https://thewire.in/government/eyeing-bihar-polls-cabinet-approves-caste-census-in-next-population-count-but-gives-no-timeline",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "in-caa-religion",
+   "url": "https://scroll.in/latest/1065427/sc-refuses-to-stay-caa-asks-centre-to-respond-to-pleas-challenging-the-law",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "in-caa-religion",
+   "url": "https://www.tribuneindia.com/news/india/supreme-court-agrees-to-hear-237-petitions-against-caa-on-tuesday-600866/amp",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "in-criminal-candidates",
+   "url": "https://www.governancenow.com/news/regular-story/elections-2024-nearly-half-the-winners-have-declared-criminal-cases",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "in-criminal-candidates",
+   "url": "https://www.freepressjournal.in/india/almost-half-of-newly-elected-mps-face-criminal-cases-reveals-adr-analysis",
+   "status": 200,
+   "phrases": 4,
+   "missing": []
+  },
+  {
+   "id": "za-electricity-access",
+   "url": "https://www.sanews.gov.za/node/81705",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "za-electricity-access",
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2744225-s-africa-plans-127bn-investment-to-phase-out-coal",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "za-inequality-gini",
+   "url": "https://www.dailymaverick.co.za/article/2022-03-13-south-africa-the-worlds-most-unequal-country-world-bank-report/",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "za-state-capture",
+   "url": "https://www.dailymaverick.co.za/article/2026-07-09-state-capture-update-progress-on-government-response-to-zondo-recommendations/",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "za-state-capture",
+   "url": "https://www.gov.za/news/speeches/deputy-minister-andries-nel-response-hon-ma-maimane-mp-national-assembly-21-oct-2025",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "za-phala-phala",
+   "url": "https://www.sanews.gov.za/node/61182",
+   "status": 200,
+   "phrases": 4,
+   "missing": []
+  },
+  {
+   "id": "za-phala-phala",
+   "url": "https://www.timeslive.co.za/politics/2022-12-14-phala-phala-who-voted-yes-who-voted-no-and-who-was-just-confused/",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "za-phala-phala",
+   "url": "https://www.timeslive.co.za/politics/2026-05-08-breaking-concourt-rules-phala-phala-impeachment-vote-unconstitutional/",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "za-expropriation-act",
+   "url": "https://www.voanews.com/a/south-african-president-misleads-on-land-confiscation-law/7967064.html",
+   "status": 200,
+   "phrases": 4,
+   "missing": []
+  },
+  {
+   "id": "za-expropriation-act",
+   "url": "https://www.dailymaverick.co.za/article/2025-02-03-the-big-lie-of-the-land-terrible-things-trump-on-sas-land-reform",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "za-jetp-coal",
+   "url": "https://africa.com/how-south-africas-shift-from-coal-to-renewables-is-going-in-2025/",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "za-jetp-coal",
+   "url": "https://www.gov.uk/government/news/12-month-just-energy-transition-partnership-leaders-update-2025",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "za-jetp-coal",
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2744225-s-africa-plans-127bn-investment-to-phase-out-coal",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "za-icc-bashir-icj",
+   "url": "https://www.amnesty.org/en/latest/news/2016/03/south-africa-supreme-court-ruling-shows-there-can-be-no-impunity-for-alleged-war-criminals/",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "za-icc-bashir-icj",
+   "url": "https://csmonitor.com/World/Global-News/2016/0315/Government-should-have-detained-al-Bashir-South-African-high-court-rules",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "za-icc-bashir-icj",
+   "url": "https://icj-cij.org/CASE/192",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "za-reading-pirls",
+   "url": "https://www.dailymaverick.co.za/article/2023-05-16-international-study-shows-81-of-grade-4s-in-south-africa-cannot-read-for-meaning/",
+   "status": 200,
+   "phrases": 4,
+   "missing": []
+  },
+  {
+   "id": "za-reading-pirls",
+   "url": "https://www.parliament.gov.za/press-releases/media-statement-basic-education-portfolio-committee-briefed-reading-and-literacy-study",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "za-reading-pirls",
+   "url": "https://www.gov.za/documents/constitution/chapter-2-bill-rights",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "za-municipal-audits",
+   "url": "https://www.dailymaverick.co.za/article/2025-05-28-auditor-general-sounds-alarm-on-governance-crisis-in-sas-biggest-cities-gives-cape-town-the-thumbs-up",
+   "status": 200,
+   "phrases": 5,
+   "missing": []
+  },
+  {
+   "id": "za-municipal-audits",
+   "url": "https://www.sanews.gov.za/node/82413",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "za-starlink-bbbee",
+   "url": "https://www.itweb.co.za/article/starlink-eyes-bee-company-in-licensing-bid/GxwQDM1Dgmr7lPVo",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "za-starlink-bbbee",
+   "url": "https://ewn.co.za/2025/12/17/ministers-directive-could-clear-path-for-starlink-and-other-foreign-tech-firms",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "hu-cohesion-suspension",
+   "url": "https://eucrim.eu/news/council-adopted-historic-decision-on-budget-protection-vis-a-vis-hungary-conditions-also-for-rrf-payments/",
+   "status": 200,
+   "phrases": 5,
+   "missing": []
+  },
+  {
+   "id": "hu-article7-vote",
+   "url": "https://www.aljazeera.com/amp/news/2018/09/eu-lawmakers-disciplinary-action-hungary-180912112849564.html",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "hu-article7-vote",
+   "url": "https://statewatch.org/news/2018/september/eu-rule-of-law-in-hungary-parliament-calls-on-the-eu-to-act",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "hu-article7-vote",
+   "url": "https://euobserver.com/71621/ep-triggers-sanctions-procedure-hungary-calls-fraud/",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "hu-births-family-policy",
+   "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-04-14/hungarys-ongoing-demographic-decline-increase-birth-rates-only",
+   "status": 200,
+   "phrases": 5,
+   "missing": []
+  },
+  {
+   "id": "hu-births-family-policy",
+   "url": "https://telex.hu/english/2026/01/30/number-of-births-in-hungary-at-lowest-since-1949",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "hu-guest-workers",
+   "url": "https://cms.law/en/hun/legal-updates/hungary-makes-changes-to-employment-and-guest-worker-residence-permits",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "hu-guest-workers",
+   "url": "https://cms.law/en/hun/legal-updates/hungary-stops-guest-worker-residence-permits-what-does-this-mean-for-employers",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "hu-guest-workers",
+   "url": "https://cepa.org/article/xi-and-china-electric-cars-drive-into-hungary/",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "hu-russian-energy",
+   "url": "https://english.atlatszo.hu/2025/10/08/russian-roulette-in-energy-security-hungary-ukraine-and-russian-dependence/",
+   "status": 200,
+   "phrases": 4,
+   "missing": []
+  },
+  {
+   "id": "hu-china-investment",
+   "url": "https://cepa.org/article/xi-and-china-electric-cars-drive-into-hungary/",
+   "status": 200,
+   "phrases": 5,
+   "missing": []
+  },
+  {
+   "id": "hu-china-investment",
+   "url": "https://newlinesmag.com/reportage/chinas-massive-investment-in-hungary-is-lucrative-but-toxic/",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "hu-single-bid",
+   "url": "https://single-market-scoreboard.ec.europa.eu/node/315_cs",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "hu-media-concentration",
+   "url": "https://rsf.org/en/hungary",
+   "status": 200,
+   "phrases": 4,
+   "missing": []
+  },
+  {
+   "id": "hu-media-concentration",
+   "url": "https://cmpf.eui.eu/country/hungary/",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "hu-deficit-targets",
+   "url": "https://www.portfolio.hu/en/eu-funds/20250117/hungarian-govt-and-ec-reach-agreement-on-the-excessive-deficit-procedure-735283",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "hu-deficit-targets",
+   "url": "https://www.ksh.hu/s/en/publications/notification-of-balance-and-debt-of-the-general-government-sector-first-edp-notification-in-2026/index.html",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "hu-ukraine-accession",
+   "url": "https://www.portfolio.hu/en/eu-funds/20231215/viktor-orban-does-not-veto-eu-accession-talks-with-ukraine-can-begin-657919",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "hu-ukraine-accession",
+   "url": "https://kyivindependent.com/orban-doesnt-block-accession-talks-still-says-eu-membership-of-ukraine-is-a-bad-decision/",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "no-climate-petroleum",
+   "url": "https://climateactiontracker.org/countries/norway/2025-12-18/2035-ndc/",
+   "status": 200,
+   "phrases": 6,
+   "missing": []
+  },
+  {
+   "id": "no-climate-petroleum",
+   "url": "https://www.bairdmaritime.com/offshore/drilling-production/norways-oil-and-gas-regulator-says-output-will-fall-towards-2030",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "no-pension-fund-ethics",
+   "url": "https://bhr.stern.nyu.edu/quick-take/the-norwegian-pension-fund-hits-pause-on-responsible-investing/",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "no-pension-fund-ethics",
+   "url": "https://www.fdd.org/analysis/norway-pauses-ethical-divestment-by-sovereign-wealth-fund-amid-u-s-scrutiny/",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "no-pension-fund-ethics",
+   "url": "https://www.business-standard.com/world-news/norway-halts-ethical-divestment-rules-for-2-1-trn-sovereign-wealth-fund-125110501616_1.html",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "no-wealth-tax",
+   "url": "https://workingwithnorwegians.com/norway-wealth-tax-explained",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "no-wealth-tax",
+   "url": "https://www.nber.org/index%2ephp/papers/w35854",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "no-wealth-tax",
+   "url": "https://www.thelocal.no/20251023/how-norways-wealth-tax-drove-out-the-rich-without-breaking-the-bank",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "no-eea-sovereignty",
+   "url": "https://en.wikipedia.org/wiki/Norway%E2%80%93European_Union_relations",
+   "status": 200,
+   "phrases": 4,
+   "missing": []
+  },
+  {
+   "id": "no-deep-sea-mining",
+   "url": "https://news.mongabay.com/short-article/2025/12/norway-pauses-deep-sea-mining-for-four-years-in-policy-u-turn/",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "no-fosen-sami",
+   "url": "https://swissinfo.ch/eng/norway-ends-dispute-with-reindeer-herders-over-wind-farm/73410608",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "no-fosen-sami",
+   "url": "https://www.aneo.com/en/news/facts-about-fosen",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "no-fosen-sami",
+   "url": "https://www.ussif.org/research/case-studies/storheia-and-roan-wind-farms-case-study",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "no-arms-exports",
+   "url": "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer/artikler/rekordh%C3%B8y-v%C3%A5peneksport-for-tredje-%C3%A5r-p%C3%A5-rad",
+   "status": 200,
+   "phrases": 4,
+   "missing": []
+  },
+  {
+   "id": "no-arms-exports",
+   "url": "https://www.tu.no/vapen/ny-rekord-for-norsk-vapeneksport-i-2024/858395",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "no-first-time-buyers",
+   "url": "https://www.norges-bank.no/en/news-events/publications/Staff-Memo/2025/staff-memo-10-2025/",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "no-first-time-buyers",
+   "url": "https://tradingeconomics.com/norway/house-price-index-mom/news/514762",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "no-fiscal-rule",
+   "url": "https://en.wikipedia.org/wiki/The_budgetary_rule",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "no-fiscal-rule",
+   "url": "https://uk.news.yahoo.com/norway-dials-spending-oil-wealth-064129887.html",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "no-board-quota",
+   "url": "https://www.nber.org/papers/20256",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "no-board-quota",
+   "url": "https://www.chicagobooth.edu/review/do-quotas-for-corporate-boards-help-women-advance",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "ca-immigration-housing",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2024/10/20252027-immigration-levels-plan.html",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "ca-immigration-housing",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/supplementary-immigration-levels-2025-2027.html",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "ca-emissions-cap",
+   "url": "https://www.aljazeera.com/economy/2025/11/27/canada-rolls-back-climate-rules-to-boost-investments",
+   "status": 200,
+   "phrases": 4,
+   "missing": []
+  },
+  {
+   "id": "ca-bill-c5-reconciliation",
+   "url": "https://www.cbc.ca/lite/story/1.7574871",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "ca-bill-c5-reconciliation",
+   "url": "https://policyoptions.irpp.org/2025/07/fast-tracking-obstacles/",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "ca-bill-c5-reconciliation",
+   "url": "https://www.bcafn.ca/node/4543",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "ca-bill-c5-reconciliation",
+   "url": "https://cba.org/our-impact/submissions/bill-c-5-one-canadian-economy-act/",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "ca-wait-times",
+   "url": "https://www.cbc.ca/lite/story/1.7163773",
+   "status": 200,
+   "phrases": 5,
+   "missing": []
+  },
+  {
+   "id": "ca-supply-management",
+   "url": "https://www.parl.ca/LegisInfo/en/bill/45-1/C-202",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "ca-supply-management",
+   "url": "https://www.ctvnews.ca/politics/article/new-supply-management-law-wont-save-the-system-from-trump-experts-say/",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "ca-seats-votes-2025",
+   "url": "https://en.wikipedia.org/wiki/Results_breakdown_of_the_2025_Canadian_federal_election",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "ca-seats-votes-2025",
+   "url": "https://www.aljazeera.com/news/2025/4/29/canada-election-results-who-are-the-key-winners-and-losers",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "ca-seats-votes-2025",
+   "url": "https://www.cbc.ca/lite/story/1.7521355",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "ca-fiscal-anchors",
+   "url": "https://www.pbo-dpb.ca/en/publications/RP-2526-017-S--budget-2025-issues-parlementaires",
+   "status": 200,
+   "phrases": 4,
+   "missing": []
+  },
+  {
+   "id": "ca-fiscal-anchors",
+   "url": "https://www.deloitte.com/ca/en/our-thinking/future-of-canada-center/federal-budget-2025.html",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "ca-fiscal-anchors",
+   "url": "https://www.rbc.com/en/thought-leadership/economics/provincial-outlook-fiscal-analysis/budget-analysis/high-stakes-narrow-margins-canadas-federal-budget-bets-on-investment-led-growth/",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "ca-grocery-concentration",
+   "url": "https://www.canada.ca/en/competition-bureau/news/2025/06/competition-bureau-monitors-loblaws-commitment-to-end-property-controls.html",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "ca-grocery-concentration",
+   "url": "https://globalnews.ca/news/9796699/competition-bureau-canada-grocery-study-takeaways/",
+   "status": 200,
+   "phrases": 4,
+   "missing": []
+  },
+  {
+   "id": "ca-housing-gap-estimates",
+   "url": "https://www.pbo-dpb.ca/en/publications/RP-2526-007-S--household-formation-housing-stock-estimating-housing-gap-in-2035--formation-menages-stock-logements-estimation-ecart-offre-logements-2035",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "ca-housing-gap-estimates",
+   "url": "https://www.cbc.ca/lite/story/1.7617849",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "ca-housing-gap-estimates",
+   "url": "https://www.cbc.ca/lite/story/1.7565525",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "ca-saudi-lav",
+   "url": "https://www.cbc.ca/lite/story/1.3533082",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "ca-saudi-lav",
+   "url": "https://international.gc.ca/trade-commerce/controls-controles/memo/annex-a-ksa.aspx?lang=eng",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "ca-saudi-lav",
+   "url": "https://www.canada.ca/en/global-affairs/news/2020/04/canada-improves-terms-of-light-armored-vehicles-contract-putting-in-place-a-new-robust-permits-review-process.html",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "ca-saudi-lav",
+   "url": "https://www.aljazeera.com/news/2020/04/canada-lifts-freeze-arms-exports-saudi-arabia-200409193841254.html",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "it-pensions-fiscal",
+   "url": "https://en.ilsole24ore.com/art/manovra-pensioni-banche-corsa-salita-la-caccia-risorse-AJo1CsgB",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "it-pensions-fiscal",
+   "url": "https://www.ilfoglio.it/en/economy/2026/10/29/news/a-new-quota-100-scheme-satisfies-the-lega-but-in-the-short-term-it-will-place-a-burden-on-pensioners--411973",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "it-flussi-labour",
+   "url": "https://lavoro.gov.it/priorita/pagine/flussi-2026-2028-pubblicato-il-decreto-da-oltre-497mila-ingressi",
+   "status": 200,
+   "phrases": 5,
+   "missing": []
+  },
+  {
+   "id": "it-flussi-labour",
+   "url": "https://en.ilsole24ore.com/art/flows-decree-heres-what-changes-AHpSv7wC",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "it-birth-rate",
+   "url": "https://www.istat.it/en/press-release/births-and-fertility-of-the-resident-population-year-2024/",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "it-birth-rate",
+   "url": "https://www.yahoo.com/news/italys-demographic-crisis-worsens-births-121241749.html",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "it-esm-ratification",
+   "url": "https://www.eunews.it/en/2023/12/21/esm-house-rejects-ratification-league-rejoices-but-italy-risks-paying-dearly/",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "it-esm-ratification",
+   "url": "https://www.esm.europa.eu/press-releases/statement-esm-managing-director-pierre-gramegna-decision-italian-parliament-not",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "it-esm-ratification",
+   "url": "https://ansa.it/english/news/2024/01/04/rejection-of-esm-chance-to-make-it-more-effective-meloni_cc22bd38-17f8-4a70-a7fa-8839a6e7603a.html",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "it-autonomy-law",
+   "url": "https://ansa.it/english/news/2024/11/14/some-parts-of-autonomy-law-unconstitutional-top-court_6fa823c0-20d5-41cc-9f32-f0765c451a8c.html",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "it-autonomy-law",
+   "url": "https://en.ilsole24ore.com/art/consulta-illegitimate-some-provisions-of-differentiated-autonomy-law-AG207u8",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "it-tax-gap",
+   "url": "https://www.ilfoglio.it/en/economy/2026/10/09/news/the-tax-burden-is-also-rising-due-to-the-fight-against-tax-evasion-the-figures-in-the-ministry-of-economy-and-finances-report--410059",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "it-tax-gap",
+   "url": "https://en.ilsole24ore.com/art/vat-numbers-the-upb-alert-this-is-why-self-employed-peoples-tax-compliance-is-the-lowest-in-europe-AIbvqzbD",
+   "status": 200,
+   "phrases": 2,
+   "missing": []
+  },
+  {
+   "id": "it-female-employment",
+   "url": "https://ansa.it/english/news/2025/03/16/employment-up-yr-on-yr-but-italy-has-last-spot-in-eu_43fb6b12-79f0-4f49-918f-cd8323ec0d3b.html",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "it-female-employment",
+   "url": "https://en.ilsole24ore.com/art/female-employment-italy-cultural-and-infrastructural-challenge-numbers-AHLEOhpB",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "it-ilva-taranto",
+   "url": "https://www.fidh.org/en/region/europe-central-asia/italy/strasbourg-court-rebukes-italy-failure-uphold-rights",
+   "status": 200,
+   "phrases": 3,
+   "missing": []
+  },
+  {
+   "id": "it-ilva-taranto",
+   "url": "https://strathprints.strath.ac.uk/87228",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "it-reform-stability",
+   "url": "https://www.kas.de/de/web/chile/laenderberichte/detail/-/content/giorgia-melonis-reformagenda-im-politischen-labor-italiens",
+   "status": 200,
+   "phrases": 4,
+   "missing": []
+  },
+  {
+   "id": "it-reform-stability",
+   "url": "https://www.bpb.de/shop/zeitschriften/apuz/italien-2024/552523/autoritaer-reformiert/",
+   "status": 200,
+   "phrases": 1,
+   "missing": []
+  },
+  {
+   "id": "it-youth-neet",
+   "url": "https://en.ilsole24ore.com/art/according-to-istat-the-neet-rate-will-fall-by-133-per-cent-in-2025-with-the-sharpest-decline-in-the-south-AJb2gG3B",
+   "status": 200,
+   "phrases": 5,
+   "missing": []
+  }
+ ]
+}
