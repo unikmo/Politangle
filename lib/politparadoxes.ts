@@ -17,7 +17,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How should a country balance the tax burden on work with relief for large transfers of business wealth?"
   },
   {
     "id": "us-income",
@@ -33,7 +34,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "When economic policies affect income groups differently, how do voters weigh financial interests against other priorities?"
   },
   {
     "id": "fr-wealth",
@@ -53,7 +55,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How should public services be financed when taxing large fortunes may also affect investment and capital mobility?"
   },
   {
     "id": "cm-representation",
@@ -69,7 +72,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Does appointing members of a minority community guarantee that its grievances will be addressed?"
   },
   {
     "id": "tr-freedom",
@@ -85,7 +89,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Can voters have meaningful electoral choices even when candidates compete under unequal conditions?"
   },
   {
     "id": "gb-sovereignty",
@@ -105,7 +110,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "What economic costs might a country accept in exchange for greater control over its own rules?"
   },
   {
     "id": "un-self",
@@ -121,7 +127,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "When should territorial integrity take precedence over a claim to self-determination, and do we apply that principle consistently?"
   },
   {
     "id": "un-income",
@@ -141,7 +148,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Why might a voter knowingly prefer a policy that offers another income group greater financial benefits?"
   },
   {
     "id": "un-literacy",
@@ -161,7 +169,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Can people meaningfully agree or disagree about an ideology if they use the same word to mean different things?"
   },
   {
     "id": "un-environment",
@@ -181,7 +190,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can governments pursue climate goals while keeping fossil energy affordable?"
   },
   {
     "id": "un-equality",
@@ -197,7 +207,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Why can commitments to equal rights coexist with unequal legal protections and weak enforcement?"
   },
   {
     "id": "un-taxation",
@@ -217,7 +228,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can governments promise both lower taxes and improved services without identifying alternative financing?"
   },
   {
     "id": "un-wealth",
@@ -237,7 +249,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Does personal wealth make a politician more independent, or tell us anything reliable about their redistributive policies?"
   },
   {
     "id": "un-loyalty",
@@ -257,7 +270,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Do voters choose leaders whose policies they share, or sometimes change their views to match a trusted leader?"
   },
   {
     "id": "un-representation",
@@ -277,7 +291,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "When does sharing a community's identity translate into acting on its interests?"
   },
   {
     "id": "un-freedom",
@@ -297,7 +312,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Do people distinguish between protecting speech in principle and protecting speech they find objectionable?"
   },
   {
     "id": "un-religion",
@@ -317,7 +333,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How consistently is freedom of belief protected when religious communities disagree?"
   },
   {
     "id": "un-democracy",
@@ -337,7 +354,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How do voters weigh democratic safeguards against preferred political outcomes?"
   },
   {
     "id": "un-diaspora",
@@ -357,7 +375,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How do political preferences formed abroad relate to democratic freedoms in the country of origin?"
   },
   {
     "id": "un-corruption",
@@ -377,7 +396,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Does party affiliation change how people evaluate the same alleged misconduct?"
   },
   {
     "id": "un-market",
@@ -393,7 +413,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "When does government protection of producers conflict with the goal of open competition?"
   },
   {
     "id": "un-sovereignty",
@@ -413,7 +434,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How much policy autonomy is possible when essential resources depend on other countries?"
   },
   {
     "id": "un-workers",
@@ -429,7 +451,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How do labour-market flexibility and workers' bargaining power affect the distribution of wages?"
   },
   {
     "id": "un-fiscal",
@@ -445,7 +468,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Why can promises of fiscal restraint coexist with greater borrowing around elections?"
   },
   {
     "id": "un-peace",
@@ -469,7 +493,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can an institution charged with collective security act when its permanent members disagree?"
   },
   {
     "id": "un-abortion",
@@ -493,7 +518,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How should public policy reconcile conflicting moral convictions with autonomy and health?"
   },
   {
     "id": "de-income",
@@ -513,7 +539,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Why might low-income and high-income voters prefer tax programmes that offer their own group less direct relief?"
   },
   {
     "id": "de-inheritance",
@@ -521,7 +548,7 @@ export const paradoxes = [
     "topic": "Inherited wealth",
     "title": "When large transfers qualify for tax relief",
     "facts": "Section 28a of the inheritance and gift tax law permits conditional relief for qualifying business assets exceeding €26 million. In November 2026 media reports described Mathias Döpfner's 2020 gift of business wealth as largely tax-exempt; Springer stated that the transfer complied with tax law and a binding tax-office ruling. The Greens submitted a motion on 23 November seeking abolition of the mechanism; the Bundestag had rejected an earlier motion in October.",
-    "context": "A lawful exemption is distinct from tax evasion. The publicly reported individual tax treatment is not an independently obtained tax assessment. Business continuity and liquidity are the policy rationale. Cross-reference the Social Justice flagship rather than counting the same transaction twice as separate evidence.",
+    "context": "A lawful exemption is distinct from tax evasion. The publicly reported individual tax treatment is not an independently obtained tax assessment. Business continuity and liquidity are the policy rationale.",
     "sources": [
       {
         "publisher": "German statute",
@@ -541,7 +568,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How should tax law balance equal treatment of wealth transfers with continuity of family businesses?"
   },
   {
     "id": "us-market",
@@ -557,7 +585,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Can protecting domestic producers also increase the costs paid by domestic buyers?"
   },
   {
     "id": "us-literacy",
@@ -573,7 +602,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "What does opposition to or support for socialism mean when Americans define the term differently?"
   },
   {
     "id": "us-health",
@@ -581,7 +611,7 @@ export const paradoxes = [
     "topic": "Healthcare",
     "title": "Tax relief and the cost of health coverage",
     "facts": "The Congressional Budget Office's 2026 outlook estimates that changes in the 2025 reconciliation act signed by President Trump will reduce Medicaid enrolment by 12.9 million in 2034 and increase the uninsured population by 7.5 million. The same act's major tax provisions increase after-tax income for most households.",
-    "context": "These are modelled changes relative to baseline, not actual observed losses. Some enrolment changes involve duplicate records or continued eligibility in another state. Tax relief, programme integrity and coverage are distinct policy objectives. This case focuses on insurance coverage rather than duplicating the income-distribution record.",
+    "context": "These are modelled changes relative to baseline, not actual observed losses. Some enrolment changes involve duplicate records or continued eligibility in another state. Tax relief, programme integrity and coverage are distinct policy objectives.",
     "sources": [
       {
         "publisher": "CBO 2026 outlook",
@@ -589,7 +619,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How should tax reductions be weighed against projected changes in access to health insurance?"
   },
   {
     "id": "fr-education",
@@ -613,7 +644,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can a commitment to equal opportunity coexist with persistent differences in learning outcomes?"
   },
   {
     "id": "fr-tax-vote",
@@ -637,7 +669,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "What did legislators actually decide about the proposed minimum tax on very large fortunes?"
   },
   {
     "id": "cm-growth",
@@ -653,7 +686,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Why might an expanding economy fail to generate enough productive jobs?"
   },
   {
     "id": "cm-debt",
@@ -669,7 +703,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Can a government remain within a debt ceiling while struggling to meet its financing needs?"
   },
   {
     "id": "cm-fuel",
@@ -685,7 +720,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How should affordable fuel be balanced against the cost of subsidies to public finances?"
   },
   {
     "id": "cm-oil",
@@ -701,7 +737,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can public resource revenue be made accountable when spending occurs outside ordinary treasury channels?"
   },
   {
     "id": "cm-forest",
@@ -717,7 +754,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Can natural wealth support development without eroding the ecosystems on which it depends?"
   },
   {
     "id": "cm-textbooks",
@@ -733,7 +771,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Can improvements in classroom resources coexist with barriers to attending school?"
   },
   {
     "id": "cm-work",
@@ -749,7 +788,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Does a shift away from agriculture necessarily create more productive jobs?"
   },
   {
     "id": "cm-exports",
@@ -765,7 +805,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Does a change in the composition of exports demonstrate lasting economic diversification?"
   },
   {
     "id": "cm-arrears",
@@ -773,7 +814,7 @@ export const paradoxes = [
     "topic": "Public contracts",
     "title": "Public investment and unpaid obligations",
     "facts": "The IMF review records a proposed CFAF 233 billion net reduction in payment arrears for 2025 as part of a three-year clearance plan.",
-    "context": "A proposed clearance is not actual payment; verify execution and creditor impacts separately.",
+    "context": "A proposed clearance is not actual payment; the actual payments and effects on creditors would need separate evidence.",
     "sources": [
       {
         "publisher": "IMF 2025 review",
@@ -781,7 +822,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can public investment be sustained when government payment obligations accumulate?"
   },
   {
     "id": "fr-pension",
@@ -797,7 +839,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can pension adequacy be protected while financing an ageing population?"
   },
   {
     "id": "fr-spending",
@@ -813,7 +856,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Does spending more on public programmes necessarily deliver better services?"
   },
   {
     "id": "fr-climate",
@@ -829,7 +873,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How do changes in policy design affect the credibility of long-term climate commitments?"
   },
   {
     "id": "fr-employment",
@@ -845,7 +890,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Can employment improve without catching up with comparable economies?"
   },
   {
     "id": "fr-industry",
@@ -861,7 +907,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How should public support for industry be judged against the economic benefits it produces?"
   },
   {
     "id": "fr-debt",
@@ -877,7 +924,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can fiscal commitments be implemented when legislators disagree about who should bear the adjustment?"
   },
   {
     "id": "fr-housing",
@@ -893,7 +941,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can households gain access to housing finance without taking on excessive debt?"
   },
   {
     "id": "tr-inflation",
@@ -909,7 +958,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Why might households still experience rising prices when inflation has fallen?"
   },
   {
     "id": "tr-credit",
@@ -925,7 +975,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can policymakers reduce inflation without making borrowing prohibitively expensive?"
   },
   {
     "id": "tr-deposits",
@@ -941,7 +992,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "What happens when currency stabilization measures create special financial guarantees?"
   },
   {
     "id": "tr-reconstruction",
@@ -957,7 +1009,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can a government restrain spending while meeting urgent reconstruction needs?"
   },
   {
     "id": "gb-pensions",
@@ -973,7 +1026,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can pension incomes be protected without creating unsustainable future obligations?"
   },
   {
     "id": "gb-housing",
@@ -989,7 +1043,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can retirement income protection be effective when housing costs remain high?"
   },
   {
     "id": "gb-fuel",
@@ -1005,7 +1060,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "What is the budgetary cost of protecting motorists from fuel-tax increases?"
   },
   {
     "id": "gb-climate",
@@ -1021,7 +1077,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How should the near-term costs of climate action be weighed against future damage?"
   },
   {
     "id": "us-immigration",
@@ -1037,7 +1094,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How important is immigration to voters, and what can issue salience actually tell us about their preferences?"
   },
   {
     "id": "us-abortion",
@@ -1053,7 +1111,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How much variation in abortion views exists within broad political or religious categories?"
   },
   {
     "id": "de-pensions",
@@ -1069,7 +1128,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Why might equal formal pension rules produce different retirement incomes?"
   },
   {
     "id": "de-retirement",
@@ -1085,7 +1145,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can retirement rules encourage continued employment while limiting new pension entitlements?"
   },
   {
     "id": "br-growth",
@@ -1101,7 +1162,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Why can economic growth coexist with financial pressure on households?"
   },
   {
     "id": "br-trade",
@@ -1117,7 +1179,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How should domestic industrial protection be balanced against opportunities from international competition?"
   },
   {
     "id": "br-tax",
@@ -1133,7 +1196,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can simpler tax rules improve productivity while creating adjustment costs?"
   },
   {
     "id": "us-religion",
@@ -1149,7 +1213,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How do voters distinguish religious influence on public values from government establishment of religion?"
   },
   {
     "id": "us-voting",
@@ -1165,7 +1230,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How should equal voting access be protected while respecting constitutional limits on federal oversight?"
   },
   {
     "id": "us-fiscal",
@@ -1181,7 +1247,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How do mounting interest payments affect the ability to finance other public priorities?"
   },
   {
     "id": "us-maternal",
@@ -1201,7 +1268,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How should policies concerning fetal life and maternal health be evaluated against distinct health outcomes?"
   },
   {
     "id": "de-debt",
@@ -1217,7 +1285,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "When is exceptional borrowing compatible with a commitment to fiscal discipline?"
   },
   {
     "id": "de-housing",
@@ -1233,7 +1302,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "What does the burden of rent reveal about the gap between housing affordability goals and household budgets?"
   },
   {
     "id": "de-migration",
@@ -1253,7 +1323,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can restrictions on some kinds of migration coexist with efforts to recruit skilled workers?"
   },
   {
     "id": "de-pay",
@@ -1273,7 +1344,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Why can formal equality coexist with differences in average hourly earnings?"
   },
   {
     "id": "de-emissions",
@@ -1289,7 +1361,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Can major reductions in one sector coexist with continuing emissions challenges elsewhere?"
   },
   {
     "id": "tr-diaspora",
@@ -1309,7 +1382,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How do Turkish overseas voting patterns differ, and what can they tell us about political preferences abroad?"
   },
   {
     "id": "tr-women",
@@ -1329,7 +1403,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "What does leaving an international protection treaty change when domestic protections remain in place?"
   },
   {
     "id": "tr-justice",
@@ -1345,7 +1420,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can membership of an international rights system coexist with disputes over implementing its judgments?"
   },
   {
     "id": "tr-employment",
@@ -1361,7 +1437,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How do unpaid care responsibilities interact with goals of higher women's employment?"
   },
   {
     "id": "tr-refugees",
@@ -1377,7 +1454,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can a country host a large refugee population while managing long-term integration and migration?"
   },
   {
     "id": "gb-rwanda",
@@ -1397,7 +1475,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How should a proposed deterrence policy be evaluated when its expected impact is uncertain?"
   },
   {
     "id": "gb-migration",
@@ -1413,7 +1492,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can a country attract international students and workers while pursuing lower migration?"
   },
   {
     "id": "gb-nhs",
@@ -1429,7 +1509,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can a commitment to universal healthcare coexist with lengthy waits for treatment?"
   },
   {
     "id": "gb-water",
@@ -1449,7 +1530,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How should private utility operators be held accountable for public environmental obligations?"
   },
   {
     "id": "gb-aviation",
@@ -1465,7 +1547,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can expanding air travel be reconciled with commitments to reduce aviation emissions?"
   },
   {
     "id": "br-oil",
@@ -1485,7 +1568,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can forest conservation coexist with plans to develop additional fossil fuel resources?"
   },
   {
     "id": "br-electricity",
@@ -1501,7 +1585,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Why does a largely renewable electricity supply not guarantee low-carbon transport?"
   },
   {
     "id": "br-poverty",
@@ -1521,7 +1606,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How should immediate poverty relief through transfers be distinguished from durable improvements in earning opportunities?"
   },
   {
     "id": "br-quotas",
@@ -1537,7 +1623,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can universal equal opportunity be pursued through targeted admissions rules?"
   },
   {
     "id": "br-sanitation",
@@ -1553,7 +1640,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "Why does widespread access to household bathrooms not guarantee access to collective sanitation networks?"
   },
   {
     "id": "br-women",
@@ -1573,7 +1661,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can equal political rights coexist with unequal representation in parliament?"
   },
   {
     "id": "br-carbon",
@@ -1593,7 +1682,8 @@ export const paradoxes = [
       }
     ],
     "editorialStatus": "research-draft",
-    "confidenceCertification": null
+    "confidenceCertification": null,
+    "thesis": "How can carbon pricing address emissions when sectors face different regulatory and practical constraints?"
   }
 ];
 export const plannedCountries = ["United States","Germany","Cameroon","Türkiye","United Kingdom","France","Brazil","Argentina","India","South Africa","Hungary","Norway","Canada","Italy","Switzerland"];
