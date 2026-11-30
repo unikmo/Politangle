@@ -62,3 +62,20 @@ Scope: order from the handover of 30 Nov 2026. Branch `feature/politparadoxes-ed
 - Sources the reviewers or my script could not fetch were removed rather than cited, so these records now have a single fetched source (second source needed before any certification): in-farm-laws, za-electricity-access, za-inequality-gini, hu-china-investment, hu-single-bid, no-eea-sovereignty, no-first-time-buyers, no-fiscal-rule, ca-wait-times.
 - Still weak and flagged in each record's limit statement as candidates for replacement: ar-university-veto, ar-poverty-inflation, ar-ficha-limpia, ar-glacier-law, ar-labour-reform, in-manufacturing-share, in-criminal-candidates, hu-single-bid, no-eea-sovereignty, no-first-time-buyers, no-fiscal-rule, ca-supply-management, it-tax-gap, it-youth-neet, za-expropriation-act, za-icc-bashir-icj. These are policy tensions or statistics rather than documented promise-versus-outcome paradoxes.
 - NOT done: the 90 existing records are unchanged and still carry the reviewers' findings (46 recommended for replacement, including `cm-exports`, whose claim the World Bank source contradicts, stray sentences from deleted drafts in fr-wealth, fr-education, us-literacy and un-self, and duplicate pairs). No record is verified or certified; all remain `research-draft`.
+
+
+## Replacement of weak batch 2 records (2026-11-30)
+
+Five new-batch records that reviewers rated as not genuine paradoxes were replaced with documented promise-versus-outcome or rule-versus-conduct cases. Every cited URL was fetched and phrase-checked (11 source checks, 0 failures; `docs/politparadoxes-replacements-source-checks.json`). Still `research-draft`; none verified or certified.
+
+| Replaced id | New id | Subject |
+|---|---|---|
+| ar-poverty-inflation | ar-macri-zero-poverty | 2015 "zero poverty" pledge vs INDEC/Cedlas poverty data (Chequeado, Wilson Center) |
+| ar-ficha-limpia | ar-olivos-party | Birthday party hosted after the president banned gatherings (Al Jazeera/Reuters, Buenos Aires Times) |
+| ar-university-veto | ar-vip-vaccine | Early vaccination of allies; minister resigned (Buenos Aires Times, Al Jazeera) |
+| ca-supply-management | ca-electoral-reform | 2015 pledge that it would be the last first-past-the-post election, dropped in 2017 (CBC, Global News) |
+| it-tax-gap | it-fuel-excise | End of the temporary fuel-excise discount vs opposition claims about earlier stance (Pagella Politica, 9Colonne, Il Post) |
+
+Counts remain 160 records, 10 per new country, unique ids, 90 originals unchanged; `tsc --noEmit` passes.
+
+Not replaced (no stronger, multi-source candidate was found): ar-glacier-law, ar-labour-reform, hu-single-bid, in-manufacturing-share, in-criminal-candidates, it-youth-neet, no-eea-sovereignty, no-first-time-buyers, no-fiscal-rule. Candidates dropped for lack of a second fetchable source or a sourced pledge: India farm-income doubling target, Italy-Albania centres, Norway Centre Party exit. The 46 flagged existing records are untouched.

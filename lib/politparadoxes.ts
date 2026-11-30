@@ -1753,71 +1753,67 @@ export const paradoxes = [
     "thesis": "When a government commits to a creditor on a policy rule, how should a missed target be weighed against stated priorities such as price stability?"
   },
   {
-    "id": "ar-university-veto",
+    "id": "ar-vip-vaccine",
     "country": "Argentina",
-    "topic": "Austerity and public services",
-    "title": "Fiscal balance versus a funding override",
-    "facts": "Documented: Reuters reported that in early October 2025 Argentina's Senate overrode Javier Milei's vetoes of bills boosting public-university and paediatric-health funding by 59-7 and 58-7. In September 2025 Congress had for the first time overturned a Milei veto, reinstating a bill increasing spending for people with disabilities. Milei said the new spending would jeopardise fiscal balance.",
-    "context": "Counterargument to weigh: Milei's stated concern is fiscal balance, a legitimate policy position. Limit: this is an executive-legislature disagreement, not a documented contradiction by either side; the cited sources do not quantify the spending or its financing, so they cannot show who is right on affordability.",
-    "sources": [
-      {
-        "publisher": "Reuters (via The Star)",
-        "url": "https://www.thestar.com.my/news/world/2025/10/03/argentina039s-milei-suffers-veto-overrides-again-a-blow-before-consequential-midterms"
-      },
-      {
-        "publisher": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2025/10/2/argentinas-congress-overturns-president-javier-mileis-veto-on-funding"
-      }
-    ],
-    "editorialStatus": "research-draft",
-    "confidenceCertification": null,
-    "thesis": "A policy tension: when a legislature repeatedly overrides a president's spending vetoes, how should fiscal discipline and public-service funding be weighed?"
-  },
-  {
-    "id": "ar-poverty-inflation",
-    "country": "Argentina",
-    "topic": "Inflation and living standards",
-    "title": "Poverty fell sharply after stabilisation, then the trend changed",
-    "facts": "Documented: INDEC reported poverty at 31.6% of people in the first half of 2025, down 21.3 percentage points from the same period of 2024, with indigence at 6.9%; child poverty (ages 0-14) was 45.4%, a fall of 20.7 points in a year (Chequeado). Chequeado, quoting official data, reports basket prices rose about 13% while household incomes rose 26.3%. A later Chequeado headline on the same page reports that poverty rose to 32.3% in the first half of 2026.",
-    "context": "Counterargument to weigh: the first half of 2024 followed a sharp devaluation, so the year-on-year drop partly reflects a high base (the second half of 2024 stood at 38.1%). Limit: this is a policy tension, not a contradiction; no cited source claims the data are misreported, and the 2026 figure is taken from a headline on the page, not from INDEC's release.",
-    "sources": [
-      {
-        "publisher": "Chequeado",
-        "url": "https://chequeado.com/el-explicador/la-pobreza-fue-del-316-en-el-primer-semestre-de-2025-el-valor-mas-bajo-desde-fines-de-2018/"
-      },
-      {
-        "publisher": "Government of Argentina",
-        "url": "https://www.argentina.gob.ar/noticias/la-pobreza-continua-descendiendo-cayo-213-puntos-en-un-ano-y-es-la-mas-baja-desde-2018"
-      }
-    ],
-    "editorialStatus": "research-draft",
-    "confidenceCertification": null,
-    "thesis": "A policy tension: how should a sharp fall in headline poverty after price stabilisation be read when later data move the other way?"
-  },
-  {
-    "id": "ar-ficha-limpia",
-    "country": "Argentina",
-    "topic": "Anti-corruption legislation",
-    "title": "A clean-record bill that fell by one vote",
-    "facts": "Documented: Argentina's Senate rejected the 'Ficha Limpia' bill in May 2025 by 36 votes to 35, one short of the majority needed (Buenos Aires Times; Buenos Aires Herald). The bill would have barred people with confirmed corruption convictions from standing for national office; reporting links it to the eligibility of former president Cristina Fernandez de Kirchner. Reporting notes that Misiones senators were among those voting against (Buenos Aires Times; MercoPress).",
-    "context": "Counterargument to weigh: Peronist opponents described the bill as 'lawfare' (Buenos Aires Times), a view disputed by its backers. Limit: the vote shows how senators voted, not their motives; this record assigns none, and later developments in Kirchner's legal status were not verified.",
+    "topic": "Early vaccine access",
+    "title": "'VIP vaccination': early access for allies while priority groups waited",
+    "facts": "Documented: Argentine journalist Horacio Verbitsky said on radio that, owing to his long friendship with Health Minister Gines Gonzalez Garcia, he had been vaccinated at the ministry ahead of the general population (Buenos Aires Times). Gonzalez Garcia resigned on 19 February 2021 at the president's request, and President Alberto Fernandez called his conduct 'unforgivable' and said he had refused invitations to skip the queue (Buenos Aires Times; Al Jazeera). Local media reported that prosecutors opened an investigation. The ministry's successor, Carla Vizzotti, said there was no VIP immunisation programme and that it involved a small number of people.",
+    "context": "Counterargument to weigh: the ministry said it was not a policy of reserving vaccines for the privileged; the scale of out-of-turn vaccination was disputed at the time. Limit: the sources do not report the outcome of the investigation; no wrongdoing by any named person other than what the sources attribute is asserted here.",
     "sources": [
       {
         "publisher": "Buenos Aires Times",
-        "url": "https://www.batimes.com.ar/news/argentina/ficha-limpia-falls-senate-rejects-anti-corruption-bill-by-one-vote.phtml"
+        "url": "https://www.batimes.com.ar/news/amp/argentina/fernandez-slams-unforgivable-vaccine-line-jump-scandal.phtml"
       },
       {
-        "publisher": "MercoPress",
-        "url": "https://en.mercopress.com/2025/05/08/argentine-senate-gives-thumbs-down-to-clean-record-bill"
-      },
-      {
-        "publisher": "Buenos Aires Herald",
-        "url": "https://buenosairesherald.com/politics/surprise-in-the-senate-as-anti-graft-bill-falls-through-by-one-vote"
+        "publisher": "Al Jazeera (AFP)",
+        "url": "https://www.aljazeera.com/news/2021/2/21/argentina-president-decries-unforgivable-vaccine-scandal"
       }
     ],
     "editorialStatus": "research-draft",
     "confidenceCertification": null,
-    "thesis": "A policy tension: when a government publicly backs an anti-corruption bill and it still fails by one vote, what does the vote show about the bill's politics?"
+    "thesis": "How should a vaccination priority order be protected from informal exceptions?"
+  },
+  {
+    "id": "ar-macri-zero-poverty",
+    "country": "Argentina",
+    "topic": "Poverty and a campaign pledge",
+    "title": "'Zero poverty': a 2015 pledge and the poverty data that followed",
+    "facts": "Documented: in the 2015 presidential debate Mauricio Macri said 'Tenemos como objetivo economico lograr una Argentina con pobreza cero' ('our economic objective is an Argentina with zero poverty'), one of three axes of his platform (Chequeado). The Wilson Center notes he gave no clear strategy or timeline. Chequeado reports INDEC's first reliable figure of 32.2% (second quarter of 2016, one quarter only) and 35.4% for the first half of 2019, and rates the promise 'incumplida' (unfulfilled). Cedlas, a university research centre, reconstructed the series as 30.1% in the first half of 2015 and 35.4% in the first half of 2019, a rise of 4.3 points (Chequeado). A researcher quoted by Chequeado says poverty and indigence fell from mid-2016 to late 2017 and that the gains disappeared after the mid-2018 exchange-rate spike.",
+    "context": "Counterargument to weigh: the pledge named no date, so some observers read it as a long-term aim; Chequeado also notes that INDEC data from 2007 to 2015 was published with reservations after the statistics office was intervened, which limits comparison with the pre-2015 baseline. Limit: the figures are for the first half of 2019 and are not later data; Chequeado's own rating is an editorial judgment and this record does not assign blame between policies, the 2018 currency crisis or the global environment.",
+    "sources": [
+      {
+        "publisher": "Chequeado",
+        "url": "https://chequeado.com/ultimas-noticias/macri-tenemos-como-objetivo-lograr-una-argentina-con-pobreza-cero-2019/"
+      },
+      {
+        "publisher": "Wilson Center",
+        "url": "https://www.wilsoncenter.org/article/pobreza-cero-dream-deferred"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should a headline goal with no timetable be judged against the poverty data recorded during the term?"
+  },
+  {
+    "id": "ar-olivos-party",
+    "country": "Argentina",
+    "topic": "Public-health rules and officials' own conduct",
+    "title": "A birthday party during the lockdown the president had ordered",
+    "facts": "Documented: Reuters, via Al Jazeera, reports that in July 2020 President Alberto Fernandez banned all social gatherings and then hosted one for the birthday of his partner Fabiola Yanez; prosecutors charged him in August 2021 with allegedly breaking the mandatory quarantine, and he attended a hearing and offered to pay a fine to settle the case (Al Jazeera). The Buenos Aires Times describes a clandestine party at the Olivos presidential residence during the strict lockdown, and reports that he appeared before a federal judge and offered to donate two months of his salary. The two sources differ on the month (July vs June).",
+    "context": "Counterargument to weigh: the Buenos Aires Times judged a criminal conviction unlikely, and the case concerned a quarantine-rule breach rather than corruption or misuse of funds. Limit: the final outcome of the legal case and the number of attendees were not verified; the record concerns consistency between a rule and conduct, not the merits of the lockdown policy.",
+    "sources": [
+      {
+        "publisher": "Al Jazeera (Reuters)",
+        "url": "https://www.aljazeera.com/news/2021/8/28/argentinas-president-charged-with-allegedly-breaking-quarantine"
+      },
+      {
+        "publisher": "Buenos Aires Times",
+        "url": "https://www.batimes.com.ar/news/argentina/president-offers-to-donate-two-months-of-his-salary-after-party-scandal.phtml"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "What does it show when officials are found to have broken the rules they announced?"
   },
   {
     "id": "ar-libra",
@@ -2828,29 +2824,25 @@ export const paradoxes = [
     "thesis": "A policy tension: how should a system that guarantees coverage be judged when access to timely care falls short of its own benchmarks?"
   },
   {
-    "id": "ca-supply-management",
+    "id": "ca-electoral-reform",
     "country": "Canada",
-    "topic": "Free trade and domestic protection",
-    "title": "Supply management placed off the negotiating table",
-    "facts": "Documented: Bill C-202, sponsored by the Bloc Quebecois, received Royal Assent on 26 June 2025 (Parliament of Canada LEGISinfo). Global News and CBC report that it prevents the foreign affairs minister from making commitments in trade negotiations that would expand market access for supply-managed goods such as dairy, poultry and eggs.",
-    "context": "Counterargument to weigh: supporters argue supply management stabilises farm incomes and rural communities; critics argue that legislating a negotiating limit constrains negotiators and exporters. Limit: the bill text itself was not retrieved, how far the law binds the government is contested by commentators in reporting not summarised here, and how the 2026 CUSMA review treated the issue was not verified; no stated principle is set against conduct, so this is a candidate for replacement.",
+    "topic": "Electoral reform pledge",
+    "title": "'2015 will be the last election under first-past-the-post': the pledge dropped in 2017",
+    "facts": "Documented: the 2015 Liberal platform said 'We are committed to ensuring that 2015 will be the last federal election conducted under the first-past-the-post voting system' and promised legislation within 18 months (Global News quoting the platform); the first throne speech repeated the commitment (CBC). On 1 February 2017 the new Minister of Democratic Institutions, Karina Gould, said the broad support needed for a change of that magnitude 'does not exist' and a mandate letter said changing the electoral system was not in her mandate (CBC). Opposition MPs called the decision a cynical betrayal (CBC).",
+    "context": "Counterargument to weigh: the government said major electoral reform should not proceed without broad public support and pointed to a special House of Commons committee and public engagement (CBC); the committee's own recommendation was not summarised here. Limit: this record documents the shift in position, not a judgment on which voting system is better; the prime minister's later remarks were not retrieved from a fetched source.",
     "sources": [
       {
-        "publisher": "Parliament of Canada (LEGISinfo)",
-        "url": "https://www.parl.ca/LegisInfo/en/bill/45-1/C-202"
+        "publisher": "CBC News",
+        "url": "https://www.cbc.ca/lite/story/1.3961736"
       },
       {
         "publisher": "Global News",
-        "url": "https://globalnews.ca/news/11272104/supply-management-bloc-law-trump-tariffs-trade-talks/"
-      },
-      {
-        "publisher": "CBC News",
-        "url": "https://www.cbc.ca/lite/story/1.7575972"
+        "url": "https://globalnews.ca/news/3220253/justin-trudeau-electoral-reform-broken-promise-backlash-criticism/amp/"
       }
     ],
     "editorialStatus": "research-draft",
     "confidenceCertification": null,
-    "thesis": "How should a trading nation balance support for open markets with legislated protection for particular sectors?"
+    "thesis": "What does it show about a campaign pledge when its sponsor later concludes that the conditions for keeping it do not exist?"
   },
   {
     "id": "ca-seats-votes-2025",
@@ -3083,25 +3075,29 @@ export const paradoxes = [
     "thesis": "A policy tension: how can greater regional autonomy be reconciled with national solidarity and equal service levels across regions?"
   },
   {
-    "id": "it-tax-gap",
+    "id": "it-fuel-excise",
     "country": "Italy",
-    "topic": "Tax fairness and compliance",
-    "title": "Tax-gap estimates and the compliance of self-employed taxpayers",
-    "facts": "Documented: Il Foglio, summarising the Ministry of Economy and Finance's 2026 report, states that the 2023 tax and social-contribution gap was between about 107.9 and 112.8 billion euro, with the reduction in evasion attributed mainly to lower evasion of VAT, IRES (corporate income tax) and IRAP (regional business tax). Il Sole 24 Ore reports an alert from the Parliamentary Budget Office that self-employed compliance is among the lowest in the EU.",
-    "context": "Counterargument to weigh: gap estimates are model-based and differ across editions; a high gap for a category reflects the difficulty of third-party reporting, not the conduct of any individual. Limit: no stated anti-evasion aim is set against specific measures (flat-tax regimes and amnesties were not retrieved), so this is not a paradox, and the PBO claim was not checked against its primary document; candidate for replacement.",
+    "topic": "Fuel taxes and an opposition-era pledge",
+    "title": "Fuel excise: criticism of a past stance when the temporary discount ended",
+    "facts": "Documented: from 1 January 2023 fuel prices at the pump rose by about 18 cents for diesel and petrol after the temporary excise discount introduced by the Draghi government in March 2022 ended (Pagella Politica). Opposition figures Stefano Bonaccini and Luigi Marattin criticised the government, with Marattin claiming that Salvini and Meloni had promised from opposition to abolish excise duties (their claims, reported by Pagella Politica). Prime Minister Meloni said she was 'still persuaded, as in 2019' that cutting excise would be a good idea, that she had not guaranteed a cut, and that the government had not raised the tax but let the temporary measure lapse; she put the annual cost at 10 billion, to be found by cutting other measures (9Colonne; Il Post).",
+    "context": "Counterargument to weigh: the government said extending the discount would have meant cutting other programmes, and that a structural reduction might be possible later. Limit: Pagella Politica fact-checks the terminology (excise is a single duty, not several) and treats the political judgment as separate; this record does not independently verify the content of past campaign videos, and the figure of 10 billion is Meloni's statement.",
     "sources": [
       {
-        "publisher": "Il Foglio",
-        "url": "https://www.ilfoglio.it/en/economy/2026/10/09/news/the-tax-burden-is-also-rising-due-to-the-fight-against-tax-evasion-the-figures-in-the-ministry-of-economy-and-finances-report--410059"
+        "publisher": "Pagella Politica",
+        "url": "https://pagellapolitica.it/articoli/aumento-benzina-gennaio-2023"
       },
       {
-        "publisher": "Il Sole 24 Ore",
-        "url": "https://en.ilsole24ore.com/art/vat-numbers-the-upb-alert-this-is-why-self-employed-peoples-tax-compliance-is-the-lowest-in-europe-AIbvqzbD"
+        "publisher": "9Colonne",
+        "url": "https://www.9colonne.it/394719/meloni-fuel-duty-cut-we-must-face-reality"
+      },
+      {
+        "publisher": "Il Post",
+        "url": "https://www.ilpost.it/2023/01/11/giorgia-meloni-taglio-accise-video/"
       }
     ],
     "editorialStatus": "research-draft",
     "confidenceCertification": null,
-    "thesis": "A policy tension: how should tax design address differences in compliance between categories of taxpayers without attributing evasion to individuals?"
+    "thesis": "How should a politician's earlier support for a tax cut be weighed against the budget constraints met in office?"
   },
   {
     "id": "it-female-employment",
