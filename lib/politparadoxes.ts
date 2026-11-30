@@ -597,6 +597,471 @@ export const paradoxes = [
       }
     ],
     "reviewed": "2026-11-30"
+  },
+  {
+    "id": "cm-growth",
+    "country": "Cameroon",
+    "topic": "Growth and jobs",
+    "title": "Growth without sufficient employment",
+    "facts": "The World Bank's 2026 update estimates 3.4% growth in 2025, insufficient for substantial poverty reduction and enough quality jobs.",
+    "context": "Growth and distribution are different measures; population growth and job quality matter.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "World Bank 2026 development update",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/11/19/cameroon-economic-update-2026-fiscal-and-debt-management-financing-for-development"
+      }
+    ]
+  },
+  {
+    "id": "cm-debt",
+    "country": "Cameroon",
+    "topic": "Debt management",
+    "title": "Below the debt ceiling, yet fiscally constrained",
+    "facts": "The 2026 update reports debt below the regional ceiling alongside refinancing pressure, rising interest and arrears that restrict development spending.",
+    "context": "A debt ratio does not measure near-term liquidity; maturity and interest costs matter.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "World Bank 2026 development update",
+        "url": "https://www.worldbank.org/en/news/press-release/2026/11/19/cameroon-economic-update-2026-fiscal-and-debt-management-financing-for-development"
+      }
+    ]
+  },
+  {
+    "id": "cm-fuel",
+    "country": "Cameroon",
+    "topic": "Energy affordability",
+    "title": "Cheap fuel and constrained budgets",
+    "facts": "The IMF's 2025 review records fuel subsidies of 3.4% of GDP in 2022 and subsequent pump-price adjustments.",
+    "context": "Subsidies cushion price shocks; compensation and distributional effects require assessment.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "IMF 2025 review",
+        "url": "https://www.elibrary.imf.org/abstract/journals/002/2025/222/article-A001-en.xml"
+      }
+    ]
+  },
+  {
+    "id": "cm-oil",
+    "country": "Cameroon",
+    "topic": "Resource transparency",
+    "title": "Oil receipts and treasury accountability",
+    "facts": "The IMF 2025 review describes a commitment to transfer hydrocarbon receipts from SNH to the treasury after production costs and disclose expenditure formerly financed through direct interventions.",
+    "context": "This is a reform commitment, not proof of theft or completed implementation.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "IMF 2025 review",
+        "url": "https://www.elibrary.imf.org/abstract/journals/002/2025/222/article-A001-en.xml"
+      }
+    ]
+  },
+  {
+    "id": "cm-forest",
+    "country": "Cameroon",
+    "topic": "Environment",
+    "title": "Forest wealth and development",
+    "facts": "The World Bank's 2025 forest-focused update proposes preserving vulnerable ecosystems while developing forest services and ecotourism.",
+    "context": "Conservation can impose local opportunity costs; community rights and benefit sharing matter.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "World Bank forest update",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/07/15/cameroon-economic-update-harnessing-forests-and-natural-wealth-for-sustainable-growth"
+      }
+    ]
+  },
+  {
+    "id": "cm-textbooks",
+    "country": "Cameroon",
+    "topic": "Education",
+    "title": "School access and learning resources",
+    "facts": "The World Bank reports the education support project reduced the textbook shortage from one textbook per 17 pupils before 2017 to a package for two pupils in 2022.",
+    "context": "This is a project output, not proof that all schools achieved the same improvement or that learning outcomes rose.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "World Bank country overview",
+        "url": "https://www.worldbank.org/ext/en/country/cameroon"
+      }
+    ]
+  },
+  {
+    "id": "cm-work",
+    "country": "Cameroon",
+    "topic": "Structural transformation",
+    "title": "Leaving farming without higher productivity",
+    "facts": "The World Bank describes labour moving out of agriculture into low-productivity urban services.",
+    "context": "Urban employment can still improve opportunities; sector changes alone do not measure household welfare.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "World Bank country overview",
+        "url": "https://www.worldbank.org/ext/en/country/cameroon"
+      }
+    ]
+  },
+  {
+    "id": "cm-exports",
+    "country": "Cameroon",
+    "topic": "Economic diversification",
+    "title": "Agricultural exports and oil exposure",
+    "facts": "The World Bank overview reports stronger agricultural exports and weaker oil production in 2024, alongside a narrowing current-account deficit.",
+    "context": "One year's trade change does not establish durable diversification.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "World Bank",
+        "url": "https://www.worldbank.org/en/counTry/cameroon/overview"
+      }
+    ]
+  },
+  {
+    "id": "cm-arrears",
+    "country": "Cameroon",
+    "topic": "Public contracts",
+    "title": "Public investment and unpaid obligations",
+    "facts": "The IMF review records a proposed CFAF 233 billion net reduction in payment arrears for 2025 as part of a three-year clearance plan.",
+    "context": "A proposed clearance is not actual payment; verify execution and creditor impacts separately.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "IMF 2025 review",
+        "url": "https://www.elibrary.imf.org/abstract/journals/002/2025/222/article-A001-en.xml"
+      }
+    ]
+  },
+  {
+    "id": "fr-pension",
+    "country": "France",
+    "topic": "Pensions",
+    "title": "Retirement protection and fiscal pressure",
+    "facts": "The OECD 2026 survey notes postponement of pension reform and recommends resuming implementation to address ageing pressures.",
+    "context": "Retirement age changes have unequal effects by occupation and health.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "OECD France 2026",
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-france-2026_e88a1716-en/full-report/executive-summary_54991856.html"
+      }
+    ]
+  },
+  {
+    "id": "fr-spending",
+    "country": "France",
+    "topic": "Public expenditure",
+    "title": "High spending and service efficiency",
+    "facts": "The OECD reports public spending reached 57.2% of GDP in 2025, 7.4 percentage points above the euro-area average.",
+    "context": "Spending levels alone do not establish service quality or waste.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "OECD public finances",
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-france-2026_e88a1716-en/full-report/putting-public-finances-on-a-sustainable-path-while-boosting-long-term-growth_a7381159.html"
+      }
+    ]
+  },
+  {
+    "id": "fr-climate",
+    "country": "France",
+    "topic": "Climate policy",
+    "title": "Climate targets and policy uncertainty",
+    "facts": "The OECD 2026 survey reports delays and repeated design changes in energy and climate strategy.",
+    "context": "Policy revisions can reflect changing circumstances; measure actual emissions separately.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "OECD France 2026",
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-france-2026_e88a1716-en/full-report/executive-summary_54991856.html"
+      }
+    ]
+  },
+  {
+    "id": "fr-employment",
+    "country": "France",
+    "topic": "Employment",
+    "title": "Improving employment without closing the gap",
+    "facts": "The OECD reports 69.4% employment among people aged 15–64 in 2025 versus 70.4% across the OECD.",
+    "context": "Employment rates depend on education, demographics and institutions.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "OECD France 2026",
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-france-2026_e88a1716-en/full-report/executive-summary_54991856.html"
+      }
+    ]
+  },
+  {
+    "id": "fr-industry",
+    "country": "France",
+    "topic": "Industrial policy",
+    "title": "Competitiveness and the cost of support",
+    "facts": "The OECD recommends improving the cost-efficiency of competitiveness measures and returns on innovation policy.",
+    "context": "This is an institutional recommendation rather than proof that a named programme failed.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "OECD France 2026",
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-france-2026_e88a1716-en/full-report/executive-summary_54991856.html"
+      }
+    ]
+  },
+  {
+    "id": "fr-debt",
+    "country": "France",
+    "topic": "Fiscal responsibility",
+    "title": "Fiscal consolidation and coalition constraints",
+    "facts": "The OECD describes political uncertainty since 2024 and difficulty building agreement on fiscal measures in a hung parliament.",
+    "context": "Parliamentary disagreement is legitimate; fiscal choices involve distribution and timing.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "OECD public finances",
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-france-2026_e88a1716-en/full-report/putting-public-finances-on-a-sustainable-path-while-boosting-long-term-growth_a7381159.html"
+      }
+    ]
+  },
+  {
+    "id": "fr-housing",
+    "country": "France",
+    "topic": "Housing finance",
+    "title": "Access to credit and financial resilience",
+    "facts": "The OECD discusses broadening prudential rules to account for renovation and other loans in housing debt-to-income assessments.",
+    "context": "Tighter credit assessment can protect borrowers but restrict financing; the recommendation is not enacted law.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "OECD public finances",
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-france-2026_e88a1716-en/full-report/putting-public-finances-on-a-sustainable-path-while-boosting-long-term-growth_a7381159.html"
+      }
+    ]
+  },
+  {
+    "id": "tr-inflation",
+    "country": "Türkiye",
+    "topic": "Inflation",
+    "title": "Price stability and tight policy",
+    "facts": "The IMF reports annual inflation fell from 49.4% in September 2024 to 30.9% in December 2025 under tighter policy.",
+    "context": "Falling inflation does not mean falling prices; distributional outcomes differ.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "IMF Türkiye 2025 consultation",
+        "url": "https://www.imf.org/en/news/articles/2026/02/13/pr-26047-turkiye-imf-executive-board-concludes-2025-article-iv-consultation"
+      }
+    ]
+  },
+  {
+    "id": "tr-credit",
+    "country": "Türkiye",
+    "topic": "Monetary policy",
+    "title": "Affordable borrowing and disinflation",
+    "facts": "The IMF staff report describes high interest rates weighing on the financial sector while inflation remained persistent.",
+    "context": "Tight policy can reduce inflation over time but raises current financing costs.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "IMF staff report",
+        "url": "https://www.elibrary.imf.org/view/journals/002/2026/043/article-A001-en.xml"
+      }
+    ]
+  },
+  {
+    "id": "tr-deposits",
+    "country": "Türkiye",
+    "topic": "Currency protection",
+    "title": "Currency stabilization and special guarantees",
+    "facts": "The IMF records termination of new and renewed FX-protected deposit accounts for individuals in August 2025 except YUVAM accounts for eligible citizens abroad.",
+    "context": "Different deposit schemes have different purposes; assess fiscal exposure and exchange risk.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "IMF staff report",
+        "url": "https://www.elibrary.imf.org/view/journals/002/2026/043/article-A001-en.xml"
+      }
+    ]
+  },
+  {
+    "id": "tr-reconstruction",
+    "country": "Türkiye",
+    "topic": "Fiscal policy",
+    "title": "Fiscal tightening and earthquake recovery",
+    "facts": "The IMF staff report recommends additional fiscal savings while protecting earthquake reconstruction spending.",
+    "context": "This is an IMF recommendation, not an implemented budget; reconstruction is an essential competing priority.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "IMF staff report",
+        "url": "https://www.elibrary.imf.org/view/journals/002/2026/043/article-A001-en.xml"
+      }
+    ]
+  },
+  {
+    "id": "gb-pensions",
+    "country": "United Kingdom",
+    "topic": "Pensions",
+    "title": "Pension security and fiscal sustainability",
+    "facts": "The OBR 2025 fiscal-risk report identifies the triple lock and population ageing as major drivers of projected pension expenditure.",
+    "context": "Projections depend on assumptions; pension adequacy is a separate objective.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "OBR fiscal risks 2025",
+        "url": "https://obr.uk/frs/fiscal-risks-and-sustainability-july-2025/"
+      }
+    ]
+  },
+  {
+    "id": "gb-housing",
+    "country": "United Kingdom",
+    "topic": "Housing",
+    "title": "Housing costs and future pensioner support",
+    "facts": "The OBR identifies high housing costs relative to pensioner incomes as a risk for housing-benefit spending.",
+    "context": "Housing tenure and regional rents vary; projections are conditional.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "OBR fiscal risks 2025",
+        "url": "https://obr.uk/frs/fiscal-risks-and-sustainability-july-2025/"
+      }
+    ]
+  },
+  {
+    "id": "gb-fuel",
+    "country": "United Kingdom",
+    "topic": "Motoring taxes",
+    "title": "Affordable motoring and public revenue",
+    "facts": "The OBR outlook estimates continued fuel-duty freezes through 2029–30 would increase borrowing by £4.3 billion.",
+    "context": "This is a scenario against a forecast baseline, not a realized cost.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "OBR economic outlooks",
+        "url": "https://obr.uk/economic-and-fiscal-outlooks/"
+      }
+    ]
+  },
+  {
+    "id": "gb-climate",
+    "country": "United Kingdom",
+    "topic": "Climate",
+    "title": "Climate commitments and fiscal costs",
+    "facts": "The OBR 2025 report examines long-run fiscal costs from climate damage and mitigation.",
+    "context": "Mitigation spending may avoid future damage; timing and uncertainty matter.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "OBR fiscal risks 2025",
+        "url": "https://obr.uk/frs/fiscal-risks-and-sustainability-july-2025/"
+      }
+    ]
+  },
+  {
+    "id": "us-immigration",
+    "country": "United States",
+    "topic": "Immigration",
+    "title": "Immigration as an electoral priority",
+    "facts": "Pew's September 2024 survey found 82% of Trump supporters called immigration very important to their vote, up 21 points from 2020.",
+    "context": "The survey measures issue salience, not immigration histories or support for every specific policy.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Pew election issues 2024",
+        "url": "https://www.pewresearch.org/politics/2024/09/09/issues-and-the-2024-election/"
+      }
+    ]
+  },
+  {
+    "id": "us-abortion",
+    "country": "United States",
+    "topic": "Abortion",
+    "title": "Party loyalty and moral diversity",
+    "facts": "Pew's abortion survey reports variation in abortion views across religious affiliations and states.",
+    "context": "Group averages do not identify an individual's moral position or voting decision.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Pew abortion survey",
+        "url": "https://www.pewresearch.org/religion/fact-sheet/public-opinion-on-abortion/"
+      }
+    ]
+  },
+  {
+    "id": "de-pensions",
+    "country": "Germany",
+    "topic": "Gender and pensions",
+    "title": "Equal rights and unequal retirement income",
+    "facts": "The OECD reports women's average pensions were 26% below men's in 2024, with a larger gap in western Germany.",
+    "context": "Lifetime earnings, care breaks and pension rules all contribute; the statistic is not a causal estimate.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "OECD pensions Germany 2025",
+        "url": "https://www.oecd.org/en/publications/pensions-at-a-glance-2025-country-notes_8a53ef12-en/germany_c480c8fa-en.html"
+      }
+    ]
+  },
+  {
+    "id": "de-retirement",
+    "country": "Germany",
+    "topic": "Retirement incentives",
+    "title": "Working longer without additional pension rights",
+    "facts": "The OECD notes that after normal retirement age, employees are exempt from pension contributions while employers contribute without additional pension entitlements.",
+    "context": "Rules differ by employment situation; employer contributions support system financing.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "OECD pensions Germany 2025",
+        "url": "https://www.oecd.org/en/publications/pensions-at-a-glance-2025-country-notes_8a53ef12-en/germany_c480c8fa-en.html"
+      }
+    ]
+  },
+  {
+    "id": "br-growth",
+    "country": "Brazil",
+    "topic": "Growth",
+    "title": "Economic expansion and household pressure",
+    "facts": "The World Bank estimates 2.3% real GDP growth in 2025 alongside rising household debt and slower private consumption.",
+    "context": "Aggregate growth and household financial resilience differ; forecasts are not outcomes.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "World Bank Brazil overview",
+        "url": "https://www.worldbank.org/ext/en/country/brazil"
+      }
+    ]
+  },
+  {
+    "id": "br-trade",
+    "country": "Brazil",
+    "topic": "Trade",
+    "title": "Domestic industry and openness",
+    "facts": "The World Bank identifies gradual trade openness and business-environment improvements as potential growth priorities.",
+    "context": "This is policy advice, not evidence that every protection measure is harmful.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "World Bank Brazil overview",
+        "url": "https://www.worldbank.org/ext/en/country/brazil"
+      }
+    ]
+  },
+  {
+    "id": "br-tax",
+    "country": "Brazil",
+    "topic": "Tax reform",
+    "title": "Simplification and transition costs",
+    "facts": "The World Bank expects indirect-tax reform to support medium-term productivity.",
+    "context": "Expected gains are forecasts; transition and distributional impacts need assessment.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "World Bank Brazil overview",
+        "url": "https://www.worldbank.org/ext/en/country/brazil"
+      }
+    ]
   }
 ];
 export const plannedCountries = ["United States","Germany","Cameroon","Türkiye","United Kingdom","France","Brazil","Argentina","India","South Africa","Hungary","Norway","Canada","Italy","Switzerland"];
