@@ -460,6 +460,143 @@ export const paradoxes = [
         "url": "https://research.europarl.europa.eu/EPRS_BRI%282026%29791508?locale=EN"
       }
     ]
+  },
+  {
+    "id": "de-income",
+    "country": "Germany",
+    "topic": "Income",
+    "title": "When tax preferences cross income brackets",
+    "facts": "ZEW's January 2025 modelling of federal election programmes found that proposed FDP, CDU/CSU and AfD tax changes particularly benefited higher earners, while SPD, Greens, Die Linke and BSW proposals concentrated relief on lower and middle incomes. This creates a potential trade-off both for a low-income FDP supporter and a high-income SPD supporter.",
+    "context": "These are illustrative voter situations, not documented individual voting decisions. The modelling concerns proposals, not enacted policy. Public services, fiscal sustainability and growth expectations may matter more than immediate disposable income.",
+    "sources": [
+      {
+        "publisher": "ZEW",
+        "url": "https://www.zew.de/en/press/latest-press-releases/who-would-benefit-from-the-parties-relief-plans"
+      },
+      {
+        "publisher": "ZEW fiscal analysis",
+        "url": "https://www.zew.de/en/press/latest-press-releases/fiscal-effects-of-federal-election-manifestos"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "de-inheritance",
+    "country": "Germany",
+    "topic": "Inherited wealth",
+    "title": "When large transfers qualify for tax relief",
+    "facts": "Section 28a of the inheritance and gift tax law permits conditional relief for qualifying business assets exceeding €26 million. In November 2026 media reports described Mathias Döpfner's 2020 gift of business wealth as largely tax-exempt; Springer stated that the transfer complied with tax law and a binding tax-office ruling. The Greens submitted a motion on 23 November seeking abolition of the mechanism; the Bundestag had rejected an earlier motion in October.",
+    "context": "A lawful exemption is distinct from tax evasion. The publicly reported individual tax treatment is not an independently obtained tax assessment. Business continuity and liquidity are the policy rationale. Cross-reference the Social Justice flagship rather than counting the same transaction twice as separate evidence.",
+    "sources": [
+      {
+        "publisher": "German statute",
+        "url": "https://www.gesetze-im-internet.de/erbstg_1974/__28a.html"
+      },
+      {
+        "publisher": "Bundestag October vote",
+        "url": "https://www.bundestag.de/parlament/plenum/abstimmung/abstimmung?id=1026"
+      },
+      {
+        "publisher": "Bundestag November motion summary",
+        "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1238176"
+      },
+      {
+        "publisher": "Tagesschau",
+        "url": "https://www.tagesschau.de/inland/innenpolitik/doepfner-erbschaftssteuer-100.html"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "us-market",
+    "country": "United States",
+    "topic": "Free market",
+    "title": "Protection at the border, costs at home",
+    "facts": "The US International Trade Commission's 2023 retrospective study of Section 232 and Section 301 tariffs imposed during Donald Trump's first administration found that US importers bore almost the entire tariff cost over the studied period. The tariffs reduced affected imports and increased domestic production and prices in several industries.",
+    "context": "Importers' costs are not identical to final consumer-price increases. Protecting strategic production and domestic employment may justify accepting some costs. The study does not estimate every economy-wide effect or the effect of later tariffs.",
+    "sources": [
+      {
+        "publisher": "USITC",
+        "url": "https://www.usitc.gov/press_room/news_release/2023/er0315_63679.htm"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "us-literacy",
+    "country": "United States",
+    "topic": "Political literacy",
+    "title": "One word, several meanings: socialism",
+    "facts": "Gallup's September 2018 open-ended survey found that 17% of American adults defined socialism in terms of government ownership of productive assets. Other responses invoked equality, benefits, communism or restrictions on freedom. Public debate around Bernie Sanders and Alexandria Ocasio-Cortez illustrates the renewed political prominence of the term.",
+    "context": "The 17% figure is not a literacy-test pass rate. Socialism has multiple traditions, and disagreement about its definition is not itself ignorance. This survey does not establish that Trump voters in particular misunderstand the term.",
+    "sources": [
+      {
+        "publisher": "Gallup",
+        "url": "https://news.gallup.com/opinion/polling-matters/243362/meaning-socialism-americans-today.aspx"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "us-health",
+    "country": "United States",
+    "topic": "Healthcare",
+    "title": "Tax relief and the cost of health coverage",
+    "facts": "The Congressional Budget Office's 2026 outlook estimates that changes in the 2025 reconciliation act signed by President Trump will reduce Medicaid enrolment by 12.9 million in 2034 and increase the uninsured population by 7.5 million. The same act's major tax provisions increase after-tax income for most households.",
+    "context": "These are modelled changes relative to baseline, not actual observed losses. Some enrolment changes involve duplicate records or continued eligibility in another state. Tax relief, programme integrity and coverage are distinct policy objectives. This case focuses on insurance coverage rather than duplicating the income-distribution record.",
+    "sources": [
+      {
+        "publisher": "CBO 2026 outlook",
+        "url": "https://www.cbo.gov/publication/62105/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "fr-education",
+    "country": "France",
+    "topic": "Education and equality",
+    "title": "Equal opportunity and unequal learning outcomes",
+    "facts": "France's 2022 PISA mathematics scores reveal a substantial socioeconomic gap: INSEE reports 422 points among the most disadvantaged quarter and 535 among the most advantaged quarter. The European Commission's 2025 education monitor estimates that 29% of 15-year-olds lack basic mathematics proficiency, rising to 49% among disadvantaged students.",
+    "context": "Educational outcomes reflect multiple influences, including family circumstances, school allocation and prior learning. The socioeconomic gap does not prove that any particular tax decision caused educational decline. The OECD notes that average French spending per pupil is relatively high and the gap remained stable over 2012–2022.",
+    "sources": [
+      {
+        "publisher": "INSEE",
+        "url": "https://www.insee.fr/fr/statistiques/8612522"
+      },
+      {
+        "publisher": "European Commission",
+        "url": "https://op.europa.eu/webpub/eac/education-and-training-monitor/en/country-reports/france.html"
+      },
+      {
+        "publisher": "OECD",
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-france-2024_bd96e2ed-en/full-report/component-8.html"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "fr-tax-vote",
+    "country": "France",
+    "topic": "Taxation and public services",
+    "title": "A wealth-tax proposal and competing fiscal priorities",
+    "facts": "The French Senate rejected the proposed Zucman minimum wealth tax on 12 June 2025 by 188 votes to 129. The proposal targeted fortunes exceeding €100 million with a minimum 2% rate after accounting for qualifying taxes. In Senate debate rapporteur Emmanuel Capus opposed the proposal and discussed the risk of taxpayer relocation.",
+    "context": "This was a legislative proposal, not an enacted tax. Revenue projections and behavioural effects are uncertain. This parliamentary evidence complements the existing French wealth record, but should be consolidated with that flagship before publication rather than treated as independent proof of school underfunding.",
+    "sources": [
+      {
+        "publisher": "Senate debate",
+        "url": "https://www.senat.fr/seances/s202506/s20250612/s20250612009.html"
+      },
+      {
+        "publisher": "Senate vote",
+        "url": "https://www.senat.fr/seances/s202506/s20250612/s20250612014.html"
+      },
+      {
+        "publisher": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/economie/taxe-zucman-le-senat-rejette-la-creation-dun-nouvel-impot-sur-les-ultra-riches"
+      }
+    ],
+    "reviewed": "2026-11-30"
   }
 ];
 export const plannedCountries = ["United States","Germany","Cameroon","Türkiye","United Kingdom","France","Brazil","Argentina","India","South Africa","Hungary","Norway","Canada","Italy","Switzerland"];
