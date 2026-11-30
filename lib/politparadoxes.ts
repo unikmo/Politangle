@@ -107,6 +107,97 @@ export const paradoxes = [
         "url": "https://mandates.un.org/mandate/A/RES/ES-11/4"
       }
     ]
+  },
+  {
+    "id": "un-income",
+    "country": "Universal",
+    "topic": "Income",
+    "title": "Income versus policy preferences",
+    "facts": "OECD research compares how taxes and cash transfers reduce market-income inequality across countries. Its 2025 Government at a Glance report finds redistribution reduces inequality in every OECD country with available data. The US 2025 reconciliation law provides a separate example of distributional effects that vary by income.",
+    "context": "These findings concern household resources, not voter motives. A person can knowingly prioritize other objectives.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "OECD",
+        "url": "https://www.oecd.org/en/publications/government-at-a-glance-2025_0efd0bcd-en/full-report/poverty-and-inequality_5f7b56a0.html"
+      },
+      {
+        "publisher": "OECD",
+        "url": "https://www.oecd.org/en/publications/income-redistribution-through-taxes-and-transfers-across-oecd-countries_bc7569c6-en.html"
+      }
+    ]
+  },
+  {
+    "id": "un-literacy",
+    "country": "Universal",
+    "topic": "Political literacy",
+    "title": "Same label, different meaning",
+    "facts": "Pew Research Center’s 2019 open-ended US survey found that respondents associated socialism with different ideas, including public programs, equality and dependence on government. Its separate survey found a quarter viewed both socialism and capitalism positively.",
+    "context": "This demonstrates variation in meanings, not ignorance or contradiction by any particular political group. Public services alone do not define socialism.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Pew",
+        "url": "https://www.pewresearch.org/politics/2019/10/07/in-their-own-words-behind-americans-views-of-socialism-and-capitalism/"
+      },
+      {
+        "publisher": "Pew",
+        "url": "https://www.pewresearch.org/short-reads/2019/06/25/stark-partisan-divisions-in-americans-views-of-socialism-capitalism/"
+      }
+    ]
+  },
+  {
+    "id": "un-environment",
+    "country": "Universal",
+    "topic": "Environment",
+    "title": "Climate goals and energy prices",
+    "facts": "The IMF estimates global fossil fuel subsidies, including implicit subsidies, at $7.4 trillion in 2024. The IPCC identifies substantial reductions in fossil fuel use as a feature of net-zero energy systems.",
+    "context": "Most of the IMF total represents unpriced social costs, not direct government payments. Affordable energy and transition costs are competing concerns.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "IMF",
+        "url": "https://www.imf.org/en/publications/wp/issues/2025/12/20/underpriced-and-overused-fossil-fuel-subsidies-data-2025-update-572729"
+      },
+      {
+        "publisher": "IPCC",
+        "url": "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/"
+      }
+    ]
+  },
+  {
+    "id": "un-equality",
+    "country": "Universal",
+    "topic": "Equality",
+    "title": "Legal equality versus everyday opportunity",
+    "facts": "The World Bank’s Women, Business and the Law 2024 report assessed 190 economies and found that legal protections for women were substantially below those for men, with implementation mechanisms lagging further behind.",
+    "context": "Legal indices measure institutional conditions, not every woman's experience or the motivations of female politicians. Representation and enforcement are distinct.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "World Bank",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/03/04/new-data-show-massive-wider-than-expected-global-gender-gap"
+      }
+    ]
+  },
+  {
+    "id": "un-taxation",
+    "country": "Universal",
+    "topic": "Taxation",
+    "title": "Lower taxes, better public services",
+    "facts": "OECD research distinguishes the revenue and distributional effects of different tax sources and identifies potential long-term income gains from infrastructure and education spending. Reductions in revenue without offsetting changes constrain funding.",
+    "context": "Tax cuts can alter behaviour and growth; financing can also change through other revenues, borrowing or spending priorities. No single outcome follows from every tax reduction.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "OECD",
+        "url": "https://www.oecd.org/en/publications/public-finance-economic-growth-and-inequality_094bdaa5-en.html"
+      },
+      {
+        "publisher": "OECD",
+        "url": "https://www.oecd.org/en/publications/the-effects-of-the-tax-mix-on-inequality-and-growth_c57eaa14-en.html"
+      }
+    ]
   }
 ];
 export const plannedCountries = ["United States","Germany","Cameroon","Türkiye","United Kingdom","France","Brazil","Argentina","India","South Africa","Hungary","Norway","Canada","Italy","Switzerland"];
