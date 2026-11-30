@@ -47,3 +47,7 @@ Scope: order from the handover of 30 Nov 2026. Branch `feature/politparadoxes-ed
 - Figures that sources report inconsistently (e.g. Hungary deficit revisions, Canadian housing-gap estimates, Italian tax-gap editions) are flagged in the relevant record's limit statement.
 - Page and UI code were not changed; the country filter already lists these countries via `plannedCountries`. Live-browser QA of the 160-record page was not run.
 - No production release. Not merged.
+
+### Commit receipt and post-commit check
+- Commit `a64ad1e` pushed to `origin/feature/politparadoxes-editorial` (parent `b165703`).
+- After the push the database file was refetched from the remote branch: git blob `ce772a7c85e50b0e625ba6bb2180116adedf38fe`, identical to the local file. Re-running the structural check on that refetched copy against `b165703` gave: 160 records, 70 new (10 for each of the seven countries), 90 baseline records identical, unique ids true, no field problems.
