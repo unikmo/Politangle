@@ -1062,6 +1062,436 @@ export const paradoxes = [
         "url": "https://www.worldbank.org/ext/en/country/brazil"
       }
     ]
+  },
+  {
+    "id": "us-religion",
+    "country": "United States",
+    "topic": "Religion",
+    "title": "Religious values and government neutrality",
+    "facts": "Pew's April 2024 survey found 56% of Trump supporters preferred separating religion from government policy, while 59% supported promoting Christian moral values without establishing Christianity as the official religion.",
+    "context": "These questions measure different aspects of church-state relations. Aggregate shares do not reveal which individuals gave both answers; promoting values is not necessarily establishing religion.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Pew",
+        "url": "https://www.pewresearch.org/politics/2024/06/06/religious-values-and-the-2024-election/"
+      }
+    ]
+  },
+  {
+    "id": "us-voting",
+    "country": "United States",
+    "topic": "Voting rights",
+    "title": "Equal participation and federal oversight",
+    "facts": "In Shelby County v. Holder in 2013, the Supreme Court invalidated the Voting Rights Act's coverage formula, ending automatic preclearance for jurisdictions formerly covered by it. The Department of Justice notes that separate court orders can still impose preclearance.",
+    "context": "The Court's constitutional reasoning and the continuing role of other voting-rights protections must be distinguished from the effects of individual state election laws.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "DOJ",
+        "url": "https://www.justice.gov/crt/about-section-5-voting-rights-act"
+      }
+    ]
+  },
+  {
+    "id": "us-fiscal",
+    "country": "United States",
+    "topic": "Fiscal responsibility",
+    "title": "Fiscal priorities and mounting interest costs",
+    "facts": "GAO's 2026 fiscal health report finds that federal net interest spending exceeded national defense spending in fiscal 2025. Publicly held debt reached $31.3 trillion in April 2026.",
+    "context": "Debt reflects decisions spanning administrations, economic shocks and interest rates; the aggregate cannot be assigned to a single president or party.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "GAO",
+        "url": "https://www.gao.gov/products/gao-26-108610"
+      }
+    ]
+  },
+  {
+    "id": "us-maternal",
+    "country": "United States",
+    "topic": "Maternal health",
+    "title": "Protecting life and unequal maternal outcomes",
+    "facts": "The Supreme Court's 2022 Dobbs decision overturned the constitutional abortion right established under Roe and Casey. CDC's 2024 maternal mortality report records substantial differences in mortality across demographic groups.",
+    "context": "Maternal mortality data alone cannot establish the effect of Dobbs or specific abortion restrictions. The legal and ethical interests involved differ; state-level causal research is needed.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Supreme Court opinion via Cornell",
+        "url": "https://www.law.cornell.edu/supremecourt/text/19-1392"
+      },
+      {
+        "publisher": "CDC",
+        "url": "https://www.cdc.gov/nchs/data/hestat/hestat113.htm"
+      }
+    ]
+  },
+  {
+    "id": "de-debt",
+    "country": "Germany",
+    "topic": "Fiscal discipline",
+    "title": "Debt limits and exceptional borrowing",
+    "facts": "On 18 March 2025 the outgoing Bundestag approved a constitutional amendment introduced by SPD and CDU/CSU, with 512 votes in favour and 206 against. It enabled a €500 billion infrastructure and climate fund outside ordinary debt-brake limits.",
+    "context": "Investment borrowing can be reconciled with debt discipline under a revised rule. The vote itself does not establish that promised investments have been delivered.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Bundestag",
+        "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw12-de-sondersitzung-1056916"
+      }
+    ]
+  },
+  {
+    "id": "de-housing",
+    "country": "Germany",
+    "topic": "Housing",
+    "title": "Affordable housing and household budgets",
+    "facts": "Destatis reports that in 2022 main tenant households devoted an average 27.8% of income to rent excluding heating. Around 3.1 million households faced a burden of at least 40%.",
+    "context": "Rent regulation, construction incentives and income support can affect tenants and supply differently. The statistics alone do not attribute affordability problems to a party.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Destatis",
+        "url": "https://www.destatis.de/EN/Press/2023/03/PE23_129_12_63.html"
+      }
+    ]
+  },
+  {
+    "id": "de-migration",
+    "country": "Germany",
+    "topic": "Immigration and labour",
+    "title": "Restricting immigration while recruiting workers",
+    "facts": "The OECD's 2026 migration outlook describes the expanded Skilled Immigration Act as central to Germany's response to workforce shortages. The Federal Employment Agency identified continuing shortages in care, health and skilled trades in 2025.",
+    "context": "Skilled migration, asylum and irregular migration are distinct legal categories. Supporting restrictions in one category can coexist with recruitment in another.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "OECD",
+        "url": "https://www.oecd.org/en/publications/international-migration-outlook-2026_a9eab36b-en/full-report/germany_2268e3e8.html"
+      },
+      {
+        "publisher": "Federal Employment Agency",
+        "url": "https://www.arbeitsagentur.de/en/press/2026-32-specialists-remain-in-short-supply-immigration-continues-to-grow-in-importance"
+      }
+    ]
+  },
+  {
+    "id": "de-pay",
+    "country": "Germany",
+    "topic": "Gender equality",
+    "title": "Equal opportunity and unequal hourly earnings",
+    "facts": "Destatis reports an unadjusted hourly gender pay gap of 16% in 2025, compared with 5% in eastern Germany and 17% in western Germany.",
+    "context": "Unadjusted gaps combine occupations, seniority and other factors; they are not direct estimates of unequal pay for identical work. This case concerns current wages rather than pension entitlements.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Destatis",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/12/PD25_453_621.html"
+      }
+    ]
+  },
+  {
+    "id": "de-emissions",
+    "country": "Germany",
+    "topic": "Environment",
+    "title": "Climate progress and uneven sectoral results",
+    "facts": "European Commission climate data show that Germany's energy-sector emissions fell 53% between 2005 and 2024 while transport still accounted for one fifth of national greenhouse gas emissions in 2024.",
+    "context": "Sector shares are not sectoral target violations. Changes in electricity, transport and industrial demand must be assessed separately.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "European Commission",
+        "url": "https://climate.ec.europa.eu/document/download/994aa301-59ec-4237-b5d2-981c27fc8704_en?filename=de_2025_factsheet_en.pdf"
+      }
+    ]
+  },
+  {
+    "id": "tr-diaspora",
+    "country": "Türkiye",
+    "topic": "Diaspora",
+    "title": "Political preferences across borders",
+    "facts": "Reported 2023 runoff returns show Erdoğan received 67.36% of votes cast in Germany, while Kılıçdaroğlu received over 80% in the US and Canada. The OSCE documented unequal campaign conditions.",
+    "context": "These results represent participating eligible voters, not all diaspora residents. They cannot establish personal attitudes towards freedom of speech.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2023/5/29/how-did-turks-living-abroad-vote-in-turkeys-run-off-election"
+      },
+      {
+        "publisher": "OSCE",
+        "url": "https://odihr.osce.org/odihr/elections/turkiye/544723"
+      }
+    ]
+  },
+  {
+    "id": "tr-women",
+    "country": "Türkiye",
+    "topic": "Women's protection",
+    "title": "Domestic protection and international commitments",
+    "facts": "Türkiye's withdrawal from the Istanbul Convention took effect in July 2021. Domestic protection legislation remained in force; the European Commission's 2026 report describes continuing gaps in access to specialized services.",
+    "context": "Withdrawal from a treaty is distinct from repeal of all national protections. Assess implementation of Law 6284 and the government's stated rationale separately.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "European Parliament",
+        "url": "https://www.europarl.europa.eu/thinktank/en/academic/EPRS_BRI%282025%29767209"
+      },
+      {
+        "publisher": "European Commission",
+        "url": "https://publications.europa.eu/resource/cellar/4394204a-d86a-11f1-8501-01aa75ed71a1.0001.03/DOC_1"
+      }
+    ]
+  },
+  {
+    "id": "tr-justice",
+    "country": "Türkiye",
+    "topic": "Judicial independence",
+    "title": "Treaty membership and execution of judgments",
+    "facts": "The Council of Europe's execution record for Kavala documents findings of structural judicial problems and continuing demands for implementation of European Court of Human Rights judgments.",
+    "context": "The record concerns specific judicial decisions and institutional obligations, not the motives of all judges or Turkish citizens.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Council of Europe",
+        "url": "https://hudoc.exec.coe.int/?i=004-55161"
+      }
+    ]
+  },
+  {
+    "id": "tr-employment",
+    "country": "Türkiye",
+    "topic": "Women's employment",
+    "title": "Economic participation and unpaid care",
+    "facts": "The OECD's 2025 survey finds women's labour participation remains below other OECD countries. TurkStat data cited by the OECD indicate 30% of inactive women identified housework as their main reason for inactivity.",
+    "context": "Care preferences, childcare access and employment opportunities interact. A survey response does not imply coercion or opposition to women's employment.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "OECD",
+        "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-turkiye-2025_d01c660f-en/full-report/removing-the-barriers-to-female-labour-market-participation_e6095292.html"
+      }
+    ]
+  },
+  {
+    "id": "tr-refugees",
+    "country": "Türkiye",
+    "topic": "Migration",
+    "title": "Hosting refugees and managing long-term integration",
+    "facts": "UNHCR records 2.5 million refugees in Türkiye at the end of 2025, including 2.3 million Syrians under temporary protection. The protection framework combines national migration law and temporary-protection regulations.",
+    "context": "Hosting refugees and regulating future migration are distinct policy questions; costs, rights, voluntary return and labour integration must be evaluated separately.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "UNHCR",
+        "url": "https://www.unhcr.org/countries/republic-tuerkiye"
+      }
+    ]
+  },
+  {
+    "id": "gb-rwanda",
+    "country": "United Kingdom",
+    "topic": "Asylum and accountability",
+    "title": "Deterrence ambitions and uncertain value for money",
+    "facts": "The Conservative government's 2022 Rwanda partnership faced an adverse Supreme Court ruling in 2023. Parliament's Public Accounts Committee documented that the accounting officer had been unable to establish sufficient evidence of deterrence to justify value for money.",
+    "context": "The government's subsequent treaty and legislation sought to address the court's concerns. Deterrence effects cannot be isolated from other border policies; the scheme was subsequently discontinued.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "UK Parliament",
+        "url": "https://publications.parliament.uk/pa/cm5804/cmselect/cmpubacc/639/report.html"
+      },
+      {
+        "publisher": "UK legislation",
+        "url": "https://www.legislation.gov.uk/ukpga/2025/31/notes/division/3/index.htm"
+      }
+    ]
+  },
+  {
+    "id": "gb-migration",
+    "country": "United Kingdom",
+    "topic": "Migration and education",
+    "title": "International recruitment and migration targets",
+    "facts": "ONS provisional estimates for the year ending June 2026 classify 47% of non-EU+ arrivals as study-related and 25% as work-related. Rule changes in 2024 and 2025 preceded falls in work and study arrivals.",
+    "context": "Arrivals are not net migration, and international students can later change visa category. Education exports and migration controls can involve competing objectives.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "ONS",
+        "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingjune2026"
+      }
+    ]
+  },
+  {
+    "id": "gb-nhs",
+    "country": "United Kingdom",
+    "topic": "Healthcare",
+    "title": "Universal access and waiting times",
+    "facts": "The Institute for Government's 2026 tracker reports that England's elective waiting list fell from 7.6 million at the 2024 election to 7.1 million in March 2026 before rising to 7.4 million in August.",
+    "context": "Waiting-list entries are not unique people. Performance depends on demand, staffing and capacity; the sequence does not establish a single government's causal responsibility.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Institute for Government",
+        "url": "https://www.instituteforgovernment.org.uk/publication/performance-tracker-2026/nhs"
+      }
+    ]
+  },
+  {
+    "id": "gb-water",
+    "country": "United Kingdom",
+    "topic": "Public utilities",
+    "title": "Private operation and environmental obligations",
+    "facts": "Ofwat's wastewater investigation documents breaches of statutory obligations by multiple water companies, including enforcement action against Thames Water. Severn Trent separately identified problems and began remedial work before its enforcement investigation.",
+    "context": "Enforcement findings concern particular companies and duties. They do not alone establish that public ownership would produce better outcomes.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Ofwat",
+        "url": "https://www.ofwat.gov.uk/investigation-into-sewage-treatment-works-and-networks/"
+      },
+      {
+        "publisher": "Ofwat Severn Trent",
+        "url": "https://www.ofwat.gov.uk/ofwat-finds-severn-trent-water-in-breach-of-wastewater-obligations/"
+      }
+    ]
+  },
+  {
+    "id": "gb-aviation",
+    "country": "United Kingdom",
+    "topic": "Aviation",
+    "title": "Expanding mobility and decarbonising flight",
+    "facts": "The Climate Change Committee's 2025 report found aviation emissions in 2024 above the trajectory expected in the 2022 Jet Zero Strategy and recommended stronger sectoral mitigation policy.",
+    "context": "Air connectivity provides economic benefits. Cleaner fuels and technology may reduce emissions, but their deployment and lifecycle effects need assessment.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Climate Change Committee",
+        "url": "https://www.theccc.org.uk/publication/progress-in-reducing-emissions-2025-report-to-parliament/"
+      }
+    ]
+  },
+  {
+    "id": "br-oil",
+    "country": "Brazil",
+    "topic": "Environment and extraction",
+    "title": "Protecting the Amazon while expanding oil production",
+    "facts": "The Congressional Research Service describes the Lula administration's support for both stronger environmental protection and oil and gas expansion, including prospective Amazon Basin production. Official Brazilian inventory figures show deforestation-related emissions declined between 2022 and 2024.",
+    "context": "Forest conservation and extractive-sector expansion have different emissions and local impacts. Exploration is not equivalent to actual production; export and fiscal benefits are competing considerations.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "CRS",
+        "url": "https://www.everycrsreport.com/reports/R46236.html"
+      },
+      {
+        "publisher": "Brazil government",
+        "url": "https://www.gov.br/secom/en/latest-news/2026-1/brazil-cuts-greenhouse-gas-emissions-by-27-from-2022-to-2024/"
+      }
+    ]
+  },
+  {
+    "id": "br-electricity",
+    "country": "Brazil",
+    "topic": "Energy transition",
+    "title": "Clean electricity and fossil-dependent transport",
+    "facts": "Brazil's Energy Research Office reports renewables supplied 88.2% of electricity in 2024, compared with 22.5% of transport energy.",
+    "context": "Electricity and transport energy have different denominators. Biofuel, electrification and infrastructure policies face different constraints; clean electricity alone does not mean a fully decarbonised economy.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "EPE",
+        "url": "https://www.epe.gov.br/en/press-room/news/epe-publishes-the-summary-report-brazilian-energy-balance-2025"
+      }
+    ]
+  },
+  {
+    "id": "br-poverty",
+    "country": "Brazil",
+    "topic": "Social protection",
+    "title": "Reducing poverty while relying on transfers",
+    "facts": "IBGE estimates that extreme poverty in 2023 was 4.4%, compared with a hypothetical 11.2% without federal social programmes. Government reporting attributes part of the subsequent improvement in 2024 to Bolsa Família.",
+    "context": "The counterfactual removes transfers mechanically and is not a full behavioural model. Employment, productivity and programme design also influence long-term poverty.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "IBGE",
+        "url": "https://agenciadenoticias.ibge.gov.br/en/agencia-news/2184-news-agency/news/42113-in-2023-poverty-in-the-country-drops-to-lowest-level-since-2012"
+      },
+      {
+        "publisher": "Brazil social development ministry",
+        "url": "https://www.gov.br/mds/pt-br/noticias-e-conteudos/desenvolvimento-social/noticias-desenvolvimento-social/brasil-chega-aos-menores-niveis-de-pobreza-e-extrema-pobreza-desde-2012-revela-ibge"
+      }
+    ]
+  },
+  {
+    "id": "br-quotas",
+    "country": "Brazil",
+    "topic": "Equal opportunity",
+    "title": "Universal educational opportunity and targeted admissions",
+    "facts": "Law 14.723 of November 2023 updated federal university quota rules, including provisions for quilombola students and other specified groups linked to population proportions.",
+    "context": "Supporters emphasize remediation of structural barriers; objections may concern how individual disadvantage is measured. The law itself is not evidence that any beneficiary opposes the programme.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Brazil federal law",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14723.htm"
+      }
+    ]
+  },
+  {
+    "id": "br-sanitation",
+    "country": "Brazil",
+    "topic": "Public infrastructure",
+    "title": "Household facilities and shared sanitation",
+    "facts": "IBGE's 2022 census found 97.8% of residents lived in homes with at least one exclusive-use bathroom, while 62.5% of the population had sewage collection.",
+    "context": "Private bathroom access and sewer networks measure different services; alternative treatment systems can also be appropriate. The gap indicates a need to examine infrastructure access.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "IBGE",
+        "url": "https://educa.ibge.gov.br/jovens/materias-especiais/22064-caracteristicas-dos-domicilios-censo-2022.html"
+      }
+    ]
+  },
+  {
+    "id": "br-women",
+    "country": "Brazil",
+    "topic": "Political representation",
+    "title": "Political equality and parliamentary representation",
+    "facts": "The World Bank gender portal records women holding 18.1% of seats in Brazil's national parliament in 2025. IPU's historical data track the changing female share in the Chamber of Deputies.",
+    "context": "Representation is not identical to policy influence. Election rules, nomination processes and voter preferences require separate investigation.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "World Bank",
+        "url": "https://genderdata.worldbank.org/en/economies/brazil"
+      },
+      {
+        "publisher": "IPU",
+        "url": "https://data.ipu.org/parliament/BR/BR-LC01/data-on-women/"
+      }
+    ]
+  },
+  {
+    "id": "br-carbon",
+    "country": "Brazil",
+    "topic": "Climate regulation",
+    "title": "Carbon pricing and uneven emissions coverage",
+    "facts": "Brazil enacted Law 15.042 in December 2024 establishing a regulated carbon market, as documented in the IMF's 2025 consultation. Brazil's official 2024 inventory identifies agriculture as the largest emissions sector.",
+    "context": "The law establishes a framework, not immediate universal pricing. Sector-specific coverage, implementation timing and mitigation alternatives determine effects.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "IMF",
+        "url": "https://www.elibrary.imf.org/view/journals/002/2025/194/article-A001-en.xml"
+      },
+      {
+        "publisher": "Brazil government",
+        "url": "https://www.gov.br/secom/en/latest-news/2026-1/brazil-cuts-greenhouse-gas-emissions-by-27-from-2022-to-2024/"
+      }
+    ]
   }
 ];
 export const plannedCountries = ["United States","Germany","Cameroon","Türkiye","United Kingdom","France","Brazil","Argentina","India","South Africa","Hungary","Norway","Canada","Italy","Switzerland"];
