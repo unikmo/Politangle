@@ -198,6 +198,268 @@ export const paradoxes = [
         "url": "https://www.oecd.org/en/publications/the-effects-of-the-tax-mix-on-inequality-and-growth_c57eaa14-en.html"
       }
     ]
+  },
+  {
+    "id": "un-wealth",
+    "country": "Universal",
+    "topic": "Wealth",
+    "title": "Too rich to need anything?",
+    "facts": "Personal wealth is sometimes presented as a guarantee of independence from financial interests. A 2026 British Journal of Political Science study reviews evidence linking affluent legislators to economically conservative preferences and less redistribution; German research also examines unequal representation by wealth.",
+    "context": "Legislative findings do not establish that wealthy heads of government invariably neglect poorer citizens. Examine actual budgets, conflicts of interest and outcomes rather than wealth alone.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "BJPS",
+        "url": "https://www.cambridge.org/core/journals/british-journal-of-political-science/article/like-em-rich-public-perceptions-and-opinions-of-politicians-wealth/D45108E3B9EEF3DB8005191975914729"
+      },
+      {
+        "publisher": "German representation study",
+        "url": "https://doi.org/10.1080/2474736X.2026.2713846"
+      }
+    ]
+  },
+  {
+    "id": "un-loyalty",
+    "country": "Universal",
+    "topic": "Leadership and loyalty",
+    "title": "Do we choose leaders for their policies—or adopt their policies?",
+    "facts": "An American survey experiment published in 2023 tested messages attributed to Donald Trump and Joe Biden across 24 policy issues. Leader endorsements influenced partisan attitudes, but participants remained receptive to competing arguments. Research in multiparty democracies also finds that party endorsements can shift opinion.",
+    "context": "Following a trusted party can be an efficient informational shortcut. The experiments do not establish that supporters ignore all evidence or remain loyal regardless of outcomes.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "PNAS",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36864137/"
+      },
+      {
+        "publisher": "Comparative Political Studies",
+        "url": "https://journals.sagepub.com/doi/10.1177/0010414012453452"
+      }
+    ]
+  },
+  {
+    "id": "un-representation",
+    "country": "Universal",
+    "topic": "Representation",
+    "title": "Does sharing an identity guarantee representation?",
+    "facts": "A randomized study by Chattopadhyay and Duflo examined reserved leadership positions for women in Indian village councils; leadership affected public investment and participation. In Cameroon, International Crisis Group reported in 2017 that some Anglophone government elites advocated a hard line in the Anglophone crisis.",
+    "context": "Identity and substantive advocacy are distinct, but descriptive representation can affect policy. These studies concern different institutions; neither proves motives for every representative.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "NBER",
+        "url": "https://www.nber.org/papers/w8615"
+      },
+      {
+        "publisher": "International Crisis Group",
+        "url": "https://www.crisisgroup.org/africa/central-africa/cameroon/250-cameroons-anglophone-crisis-crossroads"
+      }
+    ]
+  },
+  {
+    "id": "un-freedom",
+    "country": "Universal",
+    "topic": "Freedom",
+    "title": "Freedom for ideas we dislike",
+    "facts": "Pew's 2015 cross-national survey separately asked about criticism of government, offensive statements about religions and minorities, and calls for violent protests. Its 2024 survey across 35 countries found broad support for speech freedom, but differing perceptions of its implementation.",
+    "context": "Free expression is not an unlimited right to threaten or incite violence. Aggregate answers do not establish that the same individual applies inconsistent standards.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Pew 2015",
+        "url": "https://www.pewresearch.org/global/feature/free-speech/"
+      },
+      {
+        "publisher": "Pew 2025",
+        "url": "https://www.pewresearch.org/global/2025/04/24/free-expression-seen-as-important-globally-but-not-everyone-thinks-their-country-has-press-speech-and-internet-freedoms/"
+      }
+    ]
+  },
+  {
+    "id": "un-religion",
+    "country": "Universal",
+    "topic": "Religion",
+    "title": "Religious freedom for whom?",
+    "facts": "Article 18 of the Universal Declaration of Human Rights protects the freedom to choose and practise a religion or belief. Pew's global monitoring distinguishes government restrictions on religion from restrictions arising through social hostility; its 2023 data show that harassment of religious communities remains common.",
+    "context": "Legal rules, enforcement and social attitudes differ. The existence of restrictions does not identify which believers personally support them.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "UN",
+        "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+      },
+      {
+        "publisher": "Pew",
+        "url": "https://www.pewresearch.org/religion/2026/06/15/more-countries-had-elevated-levels-of-social-hostilities-involving-religion-in-2023/"
+      }
+    ]
+  },
+  {
+    "id": "un-democracy",
+    "country": "Universal",
+    "topic": "Democracy and voting rights",
+    "title": "Elections versus democratic safeguards",
+    "facts": "Graham and Svolik's 2020 US study combined candidate-choice experiments with evidence from Montana's 2017 special election. It examined whether voters trade democratic principles for party affiliation, ideology and preferred policies.",
+    "context": "Experimental choices are not a complete measure of real-world electoral behaviour. Electoral administration and institutional safeguards should be assessed against their actual effects and legal context.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Yale",
+        "url": "https://isps.yale.edu/resource/democracy-in-america-partisanship-polarization-and-the-robustness-of-support-for-democracy"
+      },
+      {
+        "publisher": "APSR",
+        "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/democracy-in-america-partisanship-polarization-and-the-robustness-of-support-for-democracy-in-the-united-states/C7C72745B1AD1FF9E363BBFBA9E18867"
+      }
+    ]
+  },
+  {
+    "id": "un-diaspora",
+    "country": "Universal",
+    "topic": "Diaspora freedom",
+    "title": "Freedoms at home and political preferences abroad",
+    "facts": "Reporting on Türkiye's 2023 presidential runoff put Erdoğan's share of votes cast in Germany at approximately 67%, whereas his opponent won large majorities of votes cast in Canada and the United States. OSCE observers documented unequal campaigning conditions and media bias in favour of the incumbent.",
+    "context": "These are votes cast by eligible participants, not all people of Turkish origin. No individual preference for restrictions on speech can be inferred from an election result.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2023/5/29/how-did-turks-living-abroad-vote-in-turkeys-run-off-election"
+      },
+      {
+        "publisher": "OSCE",
+        "url": "https://odihr.osce.org/odihr/elections/turkiye/544723"
+      }
+    ]
+  },
+  {
+    "id": "un-corruption",
+    "country": "Universal",
+    "topic": "Anti-corruption",
+    "title": "Different standards for political allies?",
+    "facts": "Anduiza, Gallego and Muñoz's 2013 Spanish survey experiment found that evaluations of identical corruption scenarios varied with the accused politician's party affiliation. The researchers also found that greater political awareness mitigated this partisan difference.",
+    "context": "This is evidence of a conditional effect in a particular experiment, not evidence that any named politician committed corruption. Allegations, investigations and convictions must be distinguished.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Comparative Political Studies",
+        "url": "https://doi.org/10.1177/0010414013489081"
+      },
+      {
+        "publisher": "CSIC",
+        "url": "https://ipp.csic.es/en/node/327886"
+      }
+    ]
+  },
+  {
+    "id": "un-market",
+    "country": "Universal",
+    "topic": "Free market",
+    "title": "Competition with government protection",
+    "facts": "OECD monitoring of 56 economies estimates agricultural support averaged $885 billion annually in 2023–2025. Nearly half took forms especially likely to alter production and trade incentives, including price and input support.",
+    "context": "Support can pursue food security, rural livelihoods and resilience. Not every subsidy distorts markets equally; support for research and infrastructure differs from price protection.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "OECD",
+        "url": "https://www.oecd.org/en/publications/agricultural-policy-monitoring-and-evaluation-2026_2c7f3be1-en/full-report/developments-in-agricultural-policies-and-support-by-country_235f5bc5.html"
+      }
+    ]
+  },
+  {
+    "id": "un-sovereignty",
+    "country": "Universal",
+    "topic": "Sovereignty and nationalism",
+    "title": "Independence in an interdependent world",
+    "facts": "IEA analysis records that Russia supplied roughly 45% of EU gas imports in 2021. The WTO's research on trade fragmentation examines how security concerns are changing trade relationships among major economies.",
+    "context": "Economic dependence does not erase legal sovereignty. Diversification can improve resilience but may entail costs; the relevant comparison is between concrete alternatives.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "IEA",
+        "url": "https://www.iea.org/reports/a-10-point-plan-to-reduce-the-european-unions-reliance-on-russian-natural-gas"
+      },
+      {
+        "publisher": "WTO",
+        "url": "https://www.wto.org/english/res_e/reser_e/ersd202310_e.htm"
+      }
+    ]
+  },
+  {
+    "id": "un-workers",
+    "country": "Universal",
+    "topic": "Workers",
+    "title": "Worker protection and bargaining power",
+    "facts": "ILO Working Paper 167 uses international survey data from 2006–2022 to examine labour-market concentration and wage inequality. It finds that institutions including collective bargaining and minimum wages appear to mitigate adverse distributional patterns.",
+    "context": "The research is descriptive rather than a universal causal estimate. Workers and governments may also prioritize employment flexibility, productivity or business survival.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "ILO",
+        "url": "https://www.ilo.org/publications/labour-market-concentration-and-wage-inequality-cross-country-descriptive"
+      }
+    ]
+  },
+  {
+    "id": "un-fiscal",
+    "country": "Universal",
+    "topic": "Fiscal responsibility",
+    "title": "Budget discipline during elections",
+    "facts": "The IMF's April 2024 Fiscal Monitor estimates election-year deficits are on average 0.3 percentage points of GDP greater than deficits in other years, with actual deficits exceeding year-ahead forecasts by 0.4 percentage points of GDP.",
+    "context": "These are cross-country averages, not a finding of misconduct by every incumbent. Recessions, emergencies and automatic stabilizers can justify borrowing; assess individual budgets in context.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "IMF",
+        "url": "https://www.elibrary.imf.org/display/book/9798400255632/CH001.xml"
+      }
+    ]
+  },
+  {
+    "id": "un-peace",
+    "country": "Universal",
+    "topic": "Peace",
+    "title": "Collective security and the power to block it",
+    "facts": "The UN Charter assigns the Security Council primary responsibility for international peace and security while giving China, France, Russia, the United Kingdom and the United States permanent-member veto power. The UN publishes a historical record of vetoes.",
+    "context": "The veto was designed to retain major-power participation. Its use may reflect disagreement over a resolution's terms, legality or consequences, not necessarily opposition to peace itself.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "UN Charter",
+        "url": "https://www.un.org/en/about-us/un-charter/full-text"
+      },
+      {
+        "publisher": "UN voting system",
+        "url": "https://main.un.org/securitycouncil/en/content/voting-system"
+      },
+      {
+        "publisher": "UN veto records",
+        "url": "https://ask.un.org/faq/14353"
+      }
+    ]
+  },
+  {
+    "id": "un-abortion",
+    "country": "Universal",
+    "topic": "Abortion",
+    "title": "Moral principles and public health",
+    "facts": "Pew's 2022 US survey found substantial variation in views on abortion exceptions, including among religious groups. WHO identifies restrictive laws and medically unnecessary requirements as barriers to safe abortion care. European legal frameworks also differ substantially.",
+    "context": "Moral concern for fetal life and autonomy or health can conflict. Public-health findings do not settle moral disagreements, and country-level laws cannot establish an individual's consistency.",
+    "reviewed": "2026-11-30",
+    "sources": [
+      {
+        "publisher": "Pew",
+        "url": "https://www.pewresearch.org/religious-landscape-study/2022/05/06/americans-views-on-whether-and-in-what-circumstances-abortion-should-be-legal/"
+      },
+      {
+        "publisher": "WHO",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/abortion"
+      },
+      {
+        "publisher": "European Parliament",
+        "url": "https://research.europarl.europa.eu/EPRS_BRI%282026%29791508?locale=EN"
+      }
+    ]
   }
 ];
 export const plannedCountries = ["United States","Germany","Cameroon","Türkiye","United Kingdom","France","Brazil","Argentina","India","South Africa","Hungary","Norway","Canada","Italy","Switzerland"];
