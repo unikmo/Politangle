@@ -1820,8 +1820,8 @@ export const paradoxes = [
     "country": "Argentina",
     "topic": "Anti-establishment rhetoric and accountability",
     "title": "The $LIBRA inquiry and the anti-corruption pledge",
-    "facts": "Allegation, not a court finding: in November 2025 a Chamber of Deputies investigative commission, with a report signed by 15 opposition deputies, concluded that President Milei may have breached the Public Ethics Law (25.188) by promoting a private crypto venture, $LIBRA, without consulting state technical or legal bodies (MercoPress). The token collapsed shortly after launch; the report was sent to a court investigation (Buenos Aires Herald).",
-    "context": "Limit: the report is a political document, not a criminal or judicial conclusion. The cited sources do not include Milei's detailed response, which should be added before any further use. No wrongdoing is established by this record.",
+    "facts": "Allegation, not a court finding: in November 2025 a Chamber of Deputies investigative commission, with a report signed by 15 opposition deputies, concluded that President Milei may have breached the Public Ethics Law (25.188) by promoting a private crypto venture, $LIBRA, without consulting state technical or legal bodies (MercoPress). The token collapsed shortly after launch; the report was sent to a court investigation (Buenos Aires Herald). Milei later denied involvement in the $LIBRA project, saying he did not endorse it but merely 'shared' it because it supposedly aimed at supporting local investments, and that the post was personal rather than institutional (Buenos Aires Herald). The commission's report accuses the judge in the case of obstruction by refusing it access to the case file (Buenos Aires Herald).",
+    "context": "Limit: the report is a political document, not a criminal or judicial conclusion. Milei's denial is summarised above; his full statements were not reviewed. No wrongdoing is established by this record.",
     "sources": [
       {
         "publisher": "MercoPress",
@@ -2362,6 +2362,10 @@ export const paradoxes = [
       {
         "publisher": "EUCRIM",
         "url": "https://eucrim.eu/news/council-adopted-historic-decision-on-budget-protection-vis-a-vis-hungary-conditions-also-for-rrf-payments/"
+      },
+      {
+        "publisher": "Agence Europe",
+        "url": "https://agenceurope.eu/en/bulletin/article/13084/19/eu-council-could-adopt-on-thursday-15-december-decision-suspending-55-of-cohesion-policy-funds-for-hungary"
       }
     ],
     "editorialStatus": "research-draft",
@@ -2444,12 +2448,16 @@ export const paradoxes = [
     "country": "Hungary",
     "topic": "Energy security and dependence",
     "title": "Energy security and reliance on Russian supply",
-    "facts": "Documented: Átlátszó reports that Hungary increased its dependence on Russian oil from 61% before the war to 86% by 2024, and that the EU exemption from Russian-oil restrictions was intended to give Hungary and Slovakia a grace period to reduce reliance on Russian sources. The same report quotes an energy analyst who says that even if Russian energy is fully phased out of the EU market by the end of 2027, Hungary's security of supply would not be compromised.",
+    "facts": "Documented: Átlátszó reports that Hungary increased its dependence on Russian oil from 61% before the war to 86% by 2024, and that the EU exemption from Russian-oil restrictions was intended to give Hungary and Slovakia a grace period to reduce reliance on Russian sources. The same report quotes an energy analyst who says that even if Russian energy is fully phased out of the EU market by the end of 2027, Hungary's security of supply would not be compromised. AP reports that the EU granted a temporary exemption for pipeline supplies to the Czech Republic, Hungary and Slovakia, and quotes an analyst who says the carve-out has let the Hungarian government and MOL take in windfall profits; that claim is the analyst's, not an established finding.",
     "context": "Counterargument to weigh: Hungary is landlocked and its government has argued that alternative routes are insufficient or costly; the analyst quoted by Átlátszó disputes that. Limit: a single investigative-outlet source; a current share of Russian gas in total imports was not retrieved, and the political position may have changed since 2026.",
     "sources": [
       {
         "publisher": "Átlátszó",
         "url": "https://english.atlatszo.hu/2025/10/08/russian-roulette-in-energy-security-hungary-ukraine-and-russian-dependence/"
+      },
+      {
+        "publisher": "AP (via ClickOrlando)",
+        "url": "https://www.clickorlando.com/business/2025/10/04/hungary-clings-to-russian-oil-and-gas-as-eu-and-nato-push-to-cut-supplies/"
       }
     ],
     "editorialStatus": "research-draft",
@@ -2650,12 +2658,16 @@ export const paradoxes = [
     "country": "Norway",
     "topic": "Environment and extraction",
     "title": "Deep-sea mining approved, then repeatedly postponed",
-    "facts": "Documented: Mongabay reports that Norway postponed the first licences for deep-sea mining in its Arctic waters for four years under a December 2025 budget agreement stating the government will not launch the first tenders during the current parliamentary term, which ends in 2029. A state secretary said the agreement is a political compromise that does not affect the regulatory framework adopted by Parliament.",
+    "facts": "Documented: Mongabay reports that Norway postponed the first licences for deep-sea mining in its Arctic waters for four years under a December 2025 budget agreement stating the government will not launch the first tenders during the current parliamentary term, which ends in 2029. A state secretary said the agreement is a political compromise that does not affect the regulatory framework adopted by Parliament. AFP reports the postponement of the first licences on 3 December 2025 and that environmentalists hope the delay signals the 'nail in the coffin' of the plans.",
     "context": "Counterargument to weigh: supporters point to critical-mineral demand, while opponents cite scientific uncertainty over seabed ecosystems; the postponement is a political compromise rather than a ban. Limit: developments in 2026 were not verified, and this record does not assess the environmental evidence.",
     "sources": [
       {
         "publisher": "Mongabay",
         "url": "https://news.mongabay.com/short-article/2025/12/norway-pauses-deep-sea-mining-for-four-years-in-policy-u-turn/"
+      },
+      {
+        "publisher": "AFP (via Terra Daily)",
+        "url": "https://www.spacedaily.com/reports/Norway_postpones_deep-sea_mining_activities_for_four_years_999.html"
       }
     ],
     "editorialStatus": "research-draft",
@@ -2797,12 +2809,16 @@ export const paradoxes = [
     "country": "Canada",
     "topic": "Climate policy and oil production",
     "title": "The oil and gas emissions cap that was dropped",
-    "facts": "Documented: under an agreement between Prime Minister Mark Carney and Alberta signed on Thursday 27 November 2025, the federal government will scrap a planned emissions cap on the oil and gas sector and drop clean-electricity rules, in exchange for Alberta's commitment to strengthen industrial carbon pricing and support a carbon capture-and-storage project; the deal also supports a new oil pipeline to British Columbia's northwest coast, and Carney reaffirmed a commitment to net-zero emissions by 2050 (Al Jazeera, reporting Reuters).",
+    "facts": "Documented: under an agreement between Prime Minister Mark Carney and Alberta signed on Thursday 27 November 2025, the federal government will scrap a planned emissions cap on the oil and gas sector and drop clean-electricity rules, in exchange for Alberta's commitment to strengthen industrial carbon pricing and support a carbon capture-and-storage project; the deal also supports a new oil pipeline to British Columbia's northwest coast, and Carney reaffirmed a commitment to net-zero emissions by 2050 (Al Jazeera, reporting Reuters). Reuters describes the deal as hailed by the country's oil industry and panned by environmentalists.",
     "context": "Counterargument to weigh: the government framed the deal as pairing federal concessions with stronger industrial carbon pricing and carbon capture; critics, including environmental groups, argue the sector is a large source of emissions and the deal weakens climate policy. Limit: this record rests on one fetched news report; whether the substitute measures reduce emissions as planned is a projection.",
     "sources": [
       {
         "publisher": "Al Jazeera (Reuters)",
         "url": "https://www.aljazeera.com/economy/2025/11/27/canada-rolls-back-climate-rules-to-boost-investments"
+      },
+      {
+        "publisher": "Hydrocarbon Processing (Reuters)",
+        "url": "https://hydrocarbonprocessing.com/news/2025/12/canada-rolls-back-climate-rules-in-energy-deal-with-alberta/"
       }
     ],
     "editorialStatus": "research-draft",
@@ -3199,12 +3215,16 @@ export const paradoxes = [
     "country": "Italy",
     "topic": "Youth opportunity and intergenerational allocation",
     "title": "Young people outside work and education: the improving but unfinished picture",
-    "facts": "Documented: Il Sole 24 Ore, citing ISTAT, reports that the proportion of NEETs aged 15-29 (not in employment, education or training) fell to 13.3% in 2025, 1.9 percentage points lower than in 2024, narrowing the gap with Europe to 2.3 percentage points from 4.1; the sharpest fall was in the South (-3.1 points). The employment rate of recent school leavers rose to 62.9% and of recent university graduates to 78.7%.",
+    "facts": "Documented: Il Sole 24 Ore, citing ISTAT, reports that the proportion of NEETs aged 15-29 (not in employment, education or training) fell to 13.3% in 2025, 1.9 percentage points lower than in 2024, narrowing the gap with Europe to 2.3 percentage points from 4.1; the sharpest fall was in the South (-3.1 points). The employment rate of recent school leavers rose to 62.9% and of recent university graduates to 78.7%. An earlier report on Eurostat data (9Colonne) put Italy's 15-29 NEET rate at 15.2%, second-highest in the EU after Romania; it is an older figure than the ISTAT 2025 number above.",
     "context": "Counterargument to weigh: the NEET rate has improved substantially, and the allocation of public resources between generations is a policy choice on which reasonable people differ. Limit: this record documents youth labour-market data from one report; it does not quantify pension or youth spending, emigration, or causes, and any link to pension policy is a question for readers rather than a finding.",
     "sources": [
       {
         "publisher": "Il Sole 24 Ore (ISTAT annual report)",
         "url": "https://en.ilsole24ore.com/art/according-to-istat-the-neet-rate-will-fall-by-133-per-cent-in-2025-with-the-sharpest-decline-in-the-south-AJb2gG3B"
+      },
+      {
+        "publisher": "9Colonne",
+        "url": "https://www.9colonne.it/572057/italy-is-europe-s-second-worst-for-neets"
       }
     ],
     "editorialStatus": "research-draft",

@@ -39,7 +39,7 @@ Scope: order from the handover of 30 Nov 2026. Branch `feature/politparadoxes-ed
 - Italy: Mezzogiorno income-gap figures and tax amnesties were not retrieved; the autonomy and tax-gap records do not quantify them.
 
 ### Known limits and unverified items
-- Records with a single fetched source (need a second independent source before any certification): ar-imf-reserves, za-inequality-gini, hu-cohesion-suspension, hu-russian-energy, hu-single-bid, no-eea-sovereignty, no-deep-sea-mining, ca-emissions-cap, ca-wait-times, it-youth-neet.
+- Records with a single fetched source (need a second independent source before any certification): ar-imf-reserves, za-inequality-gini, hu-single-bid, no-eea-sovereignty, ca-wait-times (updated after the follow-up pass below; five earlier single-source records now have a second fetched source).
 - Records that rely partly on Wikipedia as a secondary source because primary pages were unavailable: no-eea-sovereignty, no-fiscal-rule, ca-seats-votes-2025 (figures to be replaced by Elections Canada / Norwegian government primary data).
 - Primary documents (judgments, decrees, IMF/OECD reports, Elections Canada results) were mostly not retrieved; many records cite news or think-tank reporting of them.
 - "Counterargument to weigh" statements are analytical framing, not quotations of named actors, unless a record attributes them to a named source. Individual actors' motives are not asserted.
@@ -51,3 +51,7 @@ Scope: order from the handover of 30 Nov 2026. Branch `feature/politparadoxes-ed
 ### Commit receipt and post-commit check
 - Commit `a64ad1e` pushed to `origin/feature/politparadoxes-editorial` (parent `b165703`).
 - After the push the database file was refetched from the remote branch: git blob `ce772a7c85e50b0e625ba6bb2180116adedf38fe`, identical to the local file. Re-running the structural check on that refetched copy against `b165703` gave: 160 records, 70 new (10 for each of the seven countries), 90 baseline records identical, unique ids true, no field problems.
+
+### Follow-up editorial pass (same day)
+- Second fetched, phrase-checked sources added to ar-libra (also now records Milei's denial that he endorsed $LIBRA and his statement that the post was personal), hu-cohesion-suspension, hu-russian-energy, ca-emissions-cap, no-deep-sea-mining and it-youth-neet (6 further source checks, all passing). New totals: 159 source references on the 70 new records, 156 unique URLs; 5 records still have a single source (listed above). 90 baseline records still identical, `tsc --noEmit` exit 0.
+- Still not done: scored editorial review of any record, second sources for the five listed, primary-document retrieval, Phala Phala response beyond the president's denial already recorded.
