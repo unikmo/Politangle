@@ -1,0 +1,79 @@
+[
+ {
+  "id": "fa-cfa-reform",
+  "url": "https://www.tresor.economie.gouv.fr/Articles/2019/12/23/reforme-des-relations-de-cooperation-monetaire-entre-l-union-economique-et-monetaire-ouest-africaine-uemoa-et-la-france",
+  "status": 200,
+  "phrases": 5,
+  "missing": []
+ },
+ {
+  "id": "fa-cfa-reform",
+  "url": "https://globalvoices.org/2019/12/24/8-west-african-countries-rename-currency-in-historic-break-from-france-but-colonial-era-taxes-persist/print/",
+  "status": 200,
+  "phrases": 5,
+  "missing": []
+ },
+ {
+  "id": "fa-military-withdrawals",
+  "url": "https://www.aljazeera.com/news/2025/7/17/former-colonial-ruler-france-hands-over-its-last-military-bases-in-senegal",
+  "status": 200,
+  "phrases": 7,
+  "missing": []
+ },
+ {
+  "id": "fa-rwanda-duclert",
+  "url": "https://www.aljazeera.com/news/2021/3/26/blind-france-bears-responsibility-on-rwanda-genocide-report",
+  "status": 200,
+  "phrases": 4,
+  "missing": []
+ },
+ {
+  "id": "fa-rwanda-duclert",
+  "url": "https://www.elysee.fr/en/emmanuel-macron/2021/03/26/remise-du-rapport-de-la-commission-de-recherche-sur-les-archives-francaises-relatives-au-rwanda",
+  "status": 200,
+  "phrases": 4,
+  "missing": []
+ },
+ {
+  "id": "fa-restitution-law",
+  "url": "https://www.theartnewspaper.com/2026/04/14/frances-new-restitution-law-passes-final-vote",
+  "status": 200,
+  "phrases": 7,
+  "missing": []
+ },
+ {
+  "id": "fa-restitution-law",
+  "url": "https://www.heritage.arch.cam.ac.uk/restitution-state-resource-frances-new-restitution-law",
+  "status": 200,
+  "phrases": 4,
+  "missing": []
+ },
+ {
+  "id": "fa-maghreb-visas",
+  "url": "https://www.aljazeera.com/news/2021/9/29/algeria-summons-french-envoy-over-visa-restriction-plan",
+  "status": 200,
+  "phrases": 4,
+  "missing": []
+ },
+ {
+  "id": "fa-elf-affair",
+  "url": "https://www.aljazeera.com/news/2003/11/12/top-french-oil-executives-jailed",
+  "status": 200,
+  "phrases": 6,
+  "missing": []
+ },
+ {
+  "id": "fa-elf-affair",
+  "url": "https://www.transparency.org/en/press/the-elf-trial-a-victory-over-impunity",
+  "status": 200,
+  "phrases": 3,
+  "missing": []
+ },
+ {
+  "id": "fa-ouagadougou",
+  "url": "https://www.elysee.fr/en/emmanuel-macron/2017/11/28/emmanuel-macrons-speech-at-the-university-of-ouagadougou",
+  "status": 200,
+  "phrases": 2,
+  "missing": []
+ }
+]

@@ -3218,6 +3218,141 @@ export const paradoxes = [
     "editorialStatus": "research-draft",
     "confidenceCertification": null,
     "thesis": "How should a coalition slogan be weighed against the pension rules and demography it later meets in office?"
+  },
+  {
+    "id": "fa-cfa-reform",
+    "country": "France-Afrique",
+    "topic": "Currency and sovereignty",
+    "title": "The CFA franc reform: renamed, still pegged",
+    "facts": "Documented: on 21 December 2019 Presidents Alassane Ouattara and Emmanuel Macron announced a reform of the West African CFA franc. The French Treasury says the agreement made three major changes: the currency of the eight-country West African Economic and Monetary Union would be renamed the eco, the centralisation of the central bank's foreign-exchange reserves at the French Treasury would end, and France would withdraw from the governing bodies where it sat. The fixed parity with the euro was kept and France's role became that of financial guarantor (French Treasury; Global Voices).",
+    "context": "Counterargument to weigh: supporters, including the two governments, present the peg as protection against inflation and the reform as a real transfer of control. Critics, quoted in Global Voices, argue that keeping the peg and the French guarantee leaves the underlying dependency in place. Limit: this record covers the West African union only; the Central African CFA franc was not part of the agreement, and the sources fetched do not settle whether the peg helps or hinders growth, which is an economic dispute and not a documented fact.",
+    "sources": [
+      {
+        "publisher": "French Treasury (Direction générale du Trésor)",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/2019/12/23/reforme-des-relations-de-cooperation-monetaire-entre-l-union-economique-et-monetaire-ouest-africaine-uemoa-et-la-france"
+      },
+      {
+        "publisher": "Global Voices",
+        "url": "https://globalvoices.org/2019/12/24/8-west-african-countries-rename-currency-in-historic-break-from-france-but-colonial-era-taxes-persist/print/"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "Does a currency reform that changes the name and the governance, but keeps the euro peg and a French guarantee, end a colonial-era arrangement or only reshape it?"
+  },
+  {
+    "id": "fa-military-withdrawals",
+    "country": "France-Afrique",
+    "topic": "Military presence",
+    "title": "France's permanent bases in Africa have almost all closed",
+    "facts": "Documented: on 17 July 2025 France handed over its last bases in Senegal, with about 350 soldiers leaving. Al Jazeera, reporting the handover, says France had handed back its base in Ivory Coast in February and the Kossei base in Chad the month before; coups in Burkina Faso, Niger and Mali from 2020 to 2023 brought governments that collectively ejected 4,300 French soldiers. Only Djibouti, with about 1,500 people, remains a permanent French base, intended to become the military headquarters for Africa.",
+    "context": "Counterargument to weigh: the French and Senegalese generals described the handover as a turning point in a long shared military history and France says it is reinventing its partnerships; for Senegal and others, ending foreign bases is presented as sovereignty. Limit: the single report fetched for this record does not assess the security consequences in the Sahel, which are contested and are not claimed here. A second source should be added before this record is promoted.",
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2025/7/17/former-colonial-ruler-france-hands-over-its-last-military-bases-in-senegal"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "When host governments end defence arrangements, is the French retreat a failure of strategy, a negotiated normalisation or both?"
+  },
+  {
+    "id": "fa-rwanda-duclert",
+    "country": "France-Afrique",
+    "topic": "History and accountability",
+    "title": "Rwanda: 'overwhelming responsibilities' but no complicity",
+    "facts": "Documented: a historians' commission set up by President Macron concluded on 26 March 2021 that France bore 'overwhelming responsibilities' for the 1994 genocide in Rwanda and was 'blind' to preparations for the massacres, but found no evidence that Paris was complicit in the killings (Al Jazeera). The Élysée says the commission, led by Professor Vincent Duclert, worked from an unprecedented access to the French archives on 1990 to 1994 and that the President saw the report as considerable progress in understanding and qualifying France's engagement.",
+    "context": "Counterargument to weigh: the commission's own conclusion rejects complicity, and the Élysée calls the work scientific. Critics, including those who regard the distinction between responsibility and complicity as too narrow, dispute it; those critiques are not in the sources fetched here and are not asserted. Limit: this record does not cover Rwanda's own 2008 or later reports, court cases, or Macron's later statements.",
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2021/3/26/blind-france-bears-responsibility-on-rwanda-genocide-report"
+      },
+      {
+        "publisher": "Élysée",
+        "url": "https://www.elysee.fr/en/emmanuel-macron/2021/03/26/remise-du-rapport-de-la-commission-de-recherche-sur-les-archives-francaises-relatives-au-rwanda"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should a state describe its role in a genocide when its own historians find serious failures but no intent?"
+  },
+  {
+    "id": "fa-restitution-law",
+    "country": "France-Afrique",
+    "topic": "Heritage",
+    "title": "Returning looted objects: a general law after case-by-case exceptions",
+    "facts": "Documented: The Art Newspaper reported on 14 April 2026 that France's new framework law, adopted unanimously, applies only to items taken between June 1815 and April 1972, excludes military items and public archives, and relies on a national scientific commission that will publish an annual report. It came nine years after President Macron pledged to repatriate African heritage. A Cambridge heritage analysis gives the dates as 20 November 1815 to 23 April 1972 and notes that claims must come from states, not communities.",
+    "context": "Counterargument to weigh: supporters see a durable procedure replacing one-off laws; critics quoted in the Cambridge analysis say it presents restitution as an act of French benevolence and leaves out earlier lootings and post-1972 cases, which must go to civil courts. Limit: the sources differ by a few days on exact dates; the number of objects returned so far is not stated here.",
+    "sources": [
+      {
+        "publisher": "The Art Newspaper",
+        "url": "https://www.theartnewspaper.com/2026/04/14/frances-new-restitution-law-passes-final-vote"
+      },
+      {
+        "publisher": "University of Cambridge Heritage Research",
+        "url": "https://www.heritage.arch.cam.ac.uk/restitution-state-resource-frances-new-restitution-law"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "Is a general law on restitution a break with the past or a tightly bounded procedure that keeps the state in control?"
+  },
+  {
+    "id": "fa-maghreb-visas",
+    "country": "France-Afrique",
+    "topic": "Migration and diplomacy",
+    "title": "Visas as leverage over deportation returns",
+    "facts": "Documented: on 29 September 2021 Interior Minister Gérald Darmanin announced that visas issued for Algeria and Morocco would be cut by 50 percent and those for Tunisia by two thirds, saying the three countries refused to take back nationals expelled from France. Algeria summoned the French ambassador in response (Al Jazeera).",
+    "context": "Counterargument to weigh: the French government's stated reason is that returns of people with no right to stay were being refused; Algeria and others contest the premise and the method. Limit: the source fetched does not report how long the cuts lasted or the later normalisation; other outlets reported a reversal during 2022, which this record does not assert. Tunisian figures differ across outlets.",
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2021/9/29/algeria-summons-french-envoy-over-visa-restriction-plan"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "Is reducing visas for whole nationalities a legitimate lever to secure returns of deported nationals, or collective pressure on people who did nothing?"
+  },
+  {
+    "id": "fa-elf-affair",
+    "country": "France-Afrique",
+    "topic": "Corruption and oil",
+    "title": "The Elf trial: embezzlement proved, the political reach contested",
+    "facts": "Documented: on 12 November 2003 a Paris court sentenced former Elf chairman Loïk Le Floch-Prigent and his deputy Alfred Sirven to five years each, and Elf's Africa director André Tarallo to four years, among 37 defendants, in a case described as a 350-million-dollar embezzlement scandal (Al Jazeera). Transparency International welcomed the verdicts and said the case cast light on nepotism and favouritism in relations between France and some African countries, while regretting that political-party funding was not investigated.",
+    "context": "Counterargument to weigh: the court convicted for misappropriation, not for proving how far political and diplomatic influence went; the Al Jazeera report records the claim that Elf was an unofficial arm of French diplomacy in Africa as a claim made at trial. Limit: the sources fetched do not report any African head of state's conviction, and no wrongdoing is asserted for people not named in the verdicts.",
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2003/11/12/top-french-oil-executives-jailed"
+      },
+      {
+        "publisher": "Transparency International",
+        "url": "https://www.transparency.org/en/press/the-elf-trial-a-victory-over-impunity"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "What does a corruption verdict tell us about the system behind it when the court punishes executives but leaves wider questions open?"
+  },
+  {
+    "id": "fa-ouagadougou",
+    "country": "France-Afrique",
+    "topic": "Official discourse",
+    "title": "'A generation that has never known a colonized Africa'",
+    "facts": "Documented: in a speech at the University of Ouagadougou on 28 November 2017 President Macron said he was from a generation that has never known a colonized Africa and that his duty was not to stay in the past (Élysée text). Later records in this section, such as the currency reform and the base closures, can be compared with that statement.",
+    "context": "Counterargument to weigh: his supporters point to the CFA reform, the restitution law and the Rwanda commission as follow-through; critics point to the continued French guarantee of the CFA franc and to the loss of influence in the Sahel as evidence the rhetoric did not match the results. Opinion on whether the policy changed is divided, and this record takes no side. Limit: the speech is one source for the intention only; it is not evidence of outcomes.",
+    "sources": [
+      {
+        "publisher": "Élysée",
+        "url": "https://www.elysee.fr/en/emmanuel-macron/2017/11/28/emmanuel-macrons-speech-at-the-university-of-ouagadougou"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How do we judge a promise of a new relationship against the practice that follows it?"
   }
 ];
 export const plannedCountries = ["United States","Germany","Cameroon","Türkiye","United Kingdom","France","Brazil","Argentina","India","South Africa","Hungary","Norway","Canada","Italy","Switzerland"];

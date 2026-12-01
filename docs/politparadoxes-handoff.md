@@ -99,3 +99,11 @@ The nine records still flagged as weak were replaced in place with documented pr
 Counts remain 160 records, 10 per new country, unique ids, 90 originals unchanged; `tsc --noEmit` and the structural validator pass. All records remain `research-draft`; none is verified or certified and none has been scored 95/100.
 
 Known limits: ar-andis-audios rests on allegations and denials only (later court developments were seen in search results but not fetched, so they are not cited); in-namami-gange and no-norgespris draw on press reports of committee/budget figures, not primary documents; it-fornero-pledge treats the Lega slogan as a campaign statement and does not claim it was a formal government commitment. Still untouched: the 46 existing records flagged by reviewers (including `cm-exports`) and the single-source records listed above.
+
+## France-Afrique section (2026-12-01)
+
+Structure on `/politparadoxes`: International (records stored as `Universal`), France-Afrique (records stored with `country: "France-Afrique"`), and country-specific. Selecting France shows France-Afrique records first. The `Universal` data value is unchanged; only the label became International (en, de, es, fr, pt-br).
+
+First batch, 7 research-draft records, 11 fetched source checks, 0 failures (`docs/politparadoxes-france-afrique-source-checks.json`): fa-cfa-reform, fa-military-withdrawals, fa-rwanda-duclert, fa-restitution-law, fa-maghreb-visas, fa-elf-affair, fa-ouagadougou.
+
+Known limits: fa-military-withdrawals, fa-maghreb-visas and fa-ouagadougou rest on one source each. IMF, Euronews, Africanews and Quai Branly pages refused automated access or lacked the facts, so they are not cited. Nothing is scored or marked verified.
