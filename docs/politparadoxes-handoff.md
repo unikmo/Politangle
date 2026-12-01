@@ -79,3 +79,23 @@ Five new-batch records that reviewers rated as not genuine paradoxes were replac
 Counts remain 160 records, 10 per new country, unique ids, 90 originals unchanged; `tsc --noEmit` passes.
 
 Not replaced (no stronger, multi-source candidate was found): ar-glacier-law, ar-labour-reform, hu-single-bid, in-manufacturing-share, in-criminal-candidates, it-youth-neet, no-eea-sovereignty, no-first-time-buyers, no-fiscal-rule. Candidates dropped for lack of a second fetchable source or a sourced pledge: India farm-income doubling target, Italy-Albania centres, Norway Centre Party exit. The 46 flagged existing records are untouched.
+
+## Replacement of the remaining nine weak batch 2 records (2026-12-01)
+
+The nine records still flagged as weak were replaced in place with documented promise-versus-outcome, rule-versus-conduct or allegation-versus-denial cases. Each cites two or three fetched sources; every URL was fetched and every quoted phrase checked (24 source checks, 0 failures; log in `docs/politparadoxes-replacements2-source-checks.json`). Sources that refused automated access (Euronews 406, regjeringen.no 403, ThePrint, Jurist-type sites) were not cited and no bypass was attempted.
+
+| Replaced id | New id | Subject (sources) |
+|---|---|---|
+| ar-glacier-law | ar-andis-audios | Leaked audios attributed to the disability-agency chief: allegations and denials, no court finding cited (Buenos Aires Times, Chequeado) |
+| ar-labour-reform | ar-kirchner-vialidad | Supreme Court upholds the Vialidad conviction; her claim of political motive (Al Jazeera, Buenos Aires Herald, NBC/AP) |
+| hu-single-bid | hu-pegasus | Pegasus: denial, admission and the claim of legality (Direkt36, SecurityWeek/AP, CPJ) |
+| in-manufacturing-share | in-demonetisation | 2016 cash ban and the 99.3% of notes returned (Al Jazeera, Arab News/AFP) |
+| in-criminal-candidates | in-namami-gange | Ganga-cleaning pledge, 2020 spending window and committee findings (Mongabay India, The Tribune, Gulf News) |
+| it-youth-neet | it-fornero-pledge | "Abolish Fornero" slogan vs pension rules in force (Pagella Politica x2, Money.it) |
+| no-eea-sovereignty | no-centre-exit | Centre Party leaves government over EU energy directives (BusinessDay/Reuters, Barents Observer, Life in Norway) |
+| no-first-time-buyers | no-norgespris | Norgespris fixed price and the cost estimate that rose (Store norske leksikon, tu.no x2) |
+| no-fiscal-rule | no-solberg-shares | Spouse's share trading while Solberg was prime minister (News in English, The Local) |
+
+Counts remain 160 records, 10 per new country, unique ids, 90 originals unchanged; `tsc --noEmit` and the structural validator pass. All records remain `research-draft`; none is verified or certified and none has been scored 95/100.
+
+Known limits: ar-andis-audios rests on allegations and denials only (later court developments were seen in search results but not fetched, so they are not cited); in-namami-gange and no-norgespris draw on press reports of committee/budget figures, not primary documents; it-fornero-pledge treats the Lega slogan as a campaign statement and does not claim it was a formal government commitment. Still untouched: the 46 existing records flagged by reviewers (including `cm-exports`) and the single-source records listed above.

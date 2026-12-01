@@ -1837,50 +1837,50 @@ export const paradoxes = [
     "thesis": "How should an allegation by a parliamentary minority be reported when it concerns a president's promotion of a private venture?"
   },
   {
-    "id": "ar-glacier-law",
+    "id": "ar-andis-audios",
     "country": "Argentina",
-    "topic": "Mining and environmental protection",
-    "title": "Glacier protection and the copper push",
-    "facts": "Documented: Argentina's Chamber of Deputies approved a reform of the Glacier Law (Law 26,639) in April 2026 by 137 votes to 111 with three abstentions (Al Jazeera). The reform gives provincial governments a larger role in defining protected areas (Columbia Climate School). Baker McKenzie's summary says features listed in the National Glacier Inventory are presumed protected until the provincial authority verifies the absence of hydrological function.",
-    "context": "Counterargument to weigh: backers say the reform clarifies investment rules for critical minerals; critics, including scientists and activists (Al Jazeera), argue it threatens water resources. Limit: the sources describe different stages of the bill (Columbia predates the Deputies vote), and water impacts of specific projects are projections not measured here.",
+    "topic": "Allegations around a disability agency",
+    "title": "Leaked audios attributed to a disability-agency chief: allegations and denials",
+    "facts": "Documented: on 22 August 2025 the Argentine government dismissed Diego Spagnuolo, head of the disability agency ANDIS, and placed the agency under trusteeship after audio clips attributed to him were leaked online. The recordings allege that kickbacks from pharmaceutical suppliers reached officials and name Presidential Chief-of-Staff Karina Milei (the president's sister) and her adviser Eduardo 'Lule' Menem, via the Suizo Argentina pharmacy chain (Buenos Aires Times). The dismissal came one day after the lower house voted 172-73 to override the president's veto of a bill declaring an emergency in disability assistance (Buenos Aires Times). Chequeado reports that a lawyer filed a criminal complaint and that investigators searched several addresses, the company under investigation and the agency itself. Status: these are allegations; no court finding appears in the fetched sources.",
+    "context": "Counterargument to weigh: Martín Menem, president of the Chamber of Deputies, called the audios 'una monumental operación' two weeks before elections and said their content was false, and 'Lule' Menem called the accusations 'una burda operación política del kirchnerismo' (both reported by Chequeado). The presidential spokesperson said invalid pensions had historically been a political slush fund and announced an audit (Buenos Aires Times). Limit: the authenticity of the recordings was not established in the sources, which date from August 2025; later court developments were not retrieved. The record notes the timing of the dismissal next to the veto vote but asserts no causal link.",
     "sources": [
-      {
-        "publisher": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/4/9/argentinas-lawmakers-approve-bill-allowing-mining-in-glaciers"
-      },
-      {
-        "publisher": "Columbia Climate School",
-        "url": "https://news.climate.columbia.edu/2026/04/02/argentina-reforms-glacier-protection-law"
-      },
-      {
-        "publisher": "Baker McKenzie",
-        "url": "https://www.bakermckenzie.com/en/insight/publications/2026/04/argentina-amendment-to-glacier-law-no-26639"
-      }
-    ],
-    "editorialStatus": "research-draft",
-    "confidenceCertification": null,
-    "thesis": "A policy tension: when economic development and environmental safeguards pull in opposite directions, who should define what is protected?"
-  },
-  {
-    "id": "ar-labour-reform",
-    "country": "Argentina",
-    "topic": "Labour flexibility",
-    "title": "Labour modernisation and worker protections",
-    "facts": "Documented: Argentina's Senate gave final approval to the 'labour modernisation' law on 27 February 2026; Al Jazeera reports 42 votes to 28 with two abstentions, while Buenos Aires Times reports 41-28-2, a discrepancy between the two sources. The Buenos Aires Times quotes the CGT as calling the reforms 'regressive and unconstitutional'. The government says the law will encourage formal hiring.",
-    "context": "Counterargument to weigh: easier hiring rules are defended as a route to formal jobs, while unions argue they weaken protections. Limit: this is a policy tension; the cited sources provide no measured employment outcomes and do not detail the law's provisions, so this record does not.",
-    "sources": [
-      {
-        "publisher": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/2/28/argentina-senate-approves-contentious-milei-backed-labour-reforms"
-      },
       {
         "publisher": "Buenos Aires Times",
-        "url": "https://batimes.com.ar/news/argentina/major-victory-for-milei-as-labour-modernisation-bill-clears-congress.phtml"
+        "url": "https://www.batimes.com.ar/news/argentina/disabled-body-chief-fired-after-audios-allege-government-corruption.phtml"
+      },
+      {
+        "publisher": "Chequeado",
+        "url": "https://chequeado.com/el-explicador/presuntas-coimas-en-discapacidad-todas-las-respuestas-para-entender-la-causa-sobre-los-audios-atribuidos-a-spagnuolo/"
       }
     ],
     "editorialStatus": "research-draft",
     "confidenceCertification": null,
-    "thesis": "A policy tension: can easier hiring rules and stronger worker protections both be defended as ways to create stable jobs?"
+    "thesis": "How should allegations in leaked recordings be weighed before any court finding?"
+  },
+  {
+    "id": "ar-kirchner-vialidad",
+    "country": "Argentina",
+    "topic": "A final court ruling and a claim of political motive",
+    "title": "The Vialidad conviction: a final ruling and a claim of political motive",
+    "facts": "Documented: on 10 June 2025 Argentina's Supreme Court upheld a six-year prison sentence and a lifetime ban from public office for former president Cristina Fernández de Kirchner in the 'Vialidad' case, in which she was convicted of funnelling 51 public-works contracts in Santa Cruz province to a company owned by her friend Lázaro Báez (Buenos Aires Herald). The Associated Press reports the court's resolution described 'an extraordinary fraudulent maneuver' that resulted in the embezzlement of roughly $70 million at the current exchange rate (NBC News/AP). The court also left in place her acquittal on a charge of criminal association (Buenos Aires Herald). The ruling makes her subject to arrest (Al Jazeera).",
+    "context": "Counterargument to weigh: Fernández de Kirchner rejects the charges as politically motivated, called the justices 'puppets' of those who rule above them, and says her defence lacked access to much of the evidence and that it was gathered without regard to legal deadlines (Al Jazeera; NBC News/AP). The court wrote that the sentence protects the republican and democratic system (Al Jazeera). President Milei, her political opponent, wrote 'Justice. Period.' (NBC News/AP). Limit: this record does not assess the merits of the evidence; she faces other trials; the request for house arrest and later events were not followed up in the fetched sources.",
+    "sources": [
+      {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2025/6/11/argentinas-top-court-upholds-fernandez-de-kirchners-prison-sentence"
+      },
+      {
+        "publisher": "Buenos Aires Herald",
+        "url": "https://buenosairesherald.com/politics/supreme-court-upholds-cristina-kirchners-6-year-jail-term-and-ban-from-public-office"
+      },
+      {
+        "publisher": "NBC News (Associated Press)",
+        "url": "https://www.nbcnews.com/world/latin-america/argentinas-top-court-upholds-6-year-prison-sentence-ex-president-ferna-rcna212242"
+      }
+    ],
+    "editorialStatus": "research-draft",
+    "confidenceCertification": null,
+    "thesis": "How should a final conviction be weighed when the convicted leader calls it politically motivated?"
   },
   {
     "id": "ar-ndc-vaca-muerta",
@@ -2034,25 +2034,25 @@ export const paradoxes = [
     "thesis": "A policy tension: how should a long-dated net-zero pledge be read alongside near-term expansion of coal output?"
   },
   {
-    "id": "in-manufacturing-share",
+    "id": "in-demonetisation",
     "country": "India",
-    "topic": "Industrial policy",
-    "title": "The 25% manufacturing share goal",
-    "facts": "Documented: IBEF (August 2026) reports that manufacturing contributes around 16-17% of India's GDP, with its share targeted to rise to at least 25% by 2047. The Indian School of Business notes the share has ranged between 13% and 17% through most of the post-independence period.",
-    "context": "Counterargument to weigh: global supply-chain shifts and production-linked incentive schemes are recent and results lag. Limit: estimates of the current share vary by year and method; a World Bank series was not retrieved, and earlier target years (such as 2022) are not documented in the sources used. This is a policy tension, not a contradiction.",
+    "topic": "Cash ban and black-money goals",
+    "title": "Demonetisation: a 2016 cash ban and the notes that came back",
+    "facts": "Documented: in November 2016 Prime Minister Narendra Modi withdrew 86 percent of banknotes in circulation (the 500 and 1,000-rupee notes), saying the step was needed to clean up India's graft-ridden economy; the government had said it was aimed at making it difficult for hoarders of undeclared wealth to exchange their cash (Al Jazeera; Arab News). The Reserve Bank of India's annual report, published in August 2018, showed that 99.3 percent of the notes in circulation on 8 November 2016 had been returned, about 15.3 trillion rupees (Al Jazeera; Arab News). The RBI gave no explanation of what that meant for the success of the policy (Arab News).",
+    "context": "Counterargument to weigh: ministers insisted that 'the honest have been honoured and the dishonest have been troubled' (Al Jazeera), and a high return rate does not by itself show that all returned cash was legitimate. Critics' views: former chief statistician Pronab Sen said the data show that the hope that over 20 percent of cash would not come back had failed, and economist Ashutosh Datar said demonetisation failed in its primary objective; analysts argued that illegal money is held in assets such as property registered in false names (Al Jazeera; Arab News). These are their opinions. Limit: the sources date from 2018; later tax-compliance, digital-payment and growth outcomes are not assessed here.",
     "sources": [
       {
-        "publisher": "IBEF",
-        "url": "https://www.ibef.org/industry/manufactur-presentation"
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2018/08/india-bank-note-ban-failed-slowed-economy-central-bank-180830093047724.html"
       },
       {
-        "publisher": "Indian School of Business",
-        "url": "https://execed.isb.edu/en/ep/industry-perspectives/article/made-in-india.html"
+        "publisher": "Arab News (AFP)",
+        "url": "https://www.arabnews.com/business/indias-rbi-says-almost-all-banned-notes-returned-1364186"
       }
     ],
     "editorialStatus": "research-draft",
     "confidenceCertification": null,
-    "thesis": "A policy tension: how should a long-term manufacturing-share target be read when the current share sits within its historic range?"
+    "thesis": "How should a policy's stated aim be judged when the measure it targeted returns almost in full?"
   },
   {
     "id": "in-caste-census",
@@ -2101,25 +2101,29 @@ export const paradoxes = [
     "thesis": "How does a constitution that guarantees equality before the law interact with a statute that names particular religions in a fast-track route to citizenship?"
   },
   {
-    "id": "in-criminal-candidates",
+    "id": "in-namami-gange",
     "country": "India",
-    "topic": "Candidate integrity",
-    "title": "Declared criminal cases among newly elected MPs",
-    "facts": "Documented: the Association for Democratic Reforms (ADR) analysed affidavits of the 543 winners of the 2024 Lok Sabha election and found 251 (46%) had declared criminal cases and 170 (31%) serious criminal cases, up from 233 (43%) and 159 (29%) in 2019 (Governance Now; Free Press Journal; the 2019 baseline covered 539 analysed MPs). Governance Now alone reports that 27 had been convicted.",
-    "context": "Counterargument to weigh: a declared case is an allegation or pending charge, not a conviction. Limit: ADR is an advocacy group relying on self-sworn affidavits; this record contrasts no party pledge with the outcome, attributes no wrongdoing to any individual and does not rank parties.",
+    "topic": "River-cleaning pledge",
+    "title": "Namami Gange: a river-cleaning mission, a 2020 spending window and the audit findings",
+    "facts": "Documented: on the day he filed his 2014 nomination Narendra Modi said 'I have been called here by Mother Ganga' and vowed to clean the river (Gulf News). The Namami Gange programme was approved by the Cabinet in 2015 with an allocation of Rs 20,000 crore to be spent till 2020; in its December 2019 report a parliamentary standing committee said it was 'disappointed with the slow pace of the implementation of the projects', noting that of 299 sanctioned projects 106 were complete as of 31 August 2019 (Mongabay India). A Public Accounts Committee report covered by The Tribune in July 2024 called the absence of a long-term action plan for the National Mission for Clean Ganga 'alarming', said Rs 13,797.77 crore had been released till 2022-23 with Rs 13,297.43 crore spent, and found that about 2,100 of roughly 3,603 million litres per day of sewage from 97 main-stem towns (on projected 2035 population) was being treated.",
+    "context": "Counterargument to weigh: the programme was approved as Mission-I and Mission-II with outlays of Rs 20,000 crore and Rs 22,500 crore (The Tribune), so the 2020 window was not the end of the programme, and the committees urged completion of sanctioned projects within schedule. Gulf News headlined that Modi 'fails to keep pledge', which is that outlet's judgment. Limit: the sources are parliamentary-committee findings reported by the press; river-water quality measurements were not retrieved, so this record does not assess whether the Ganga is cleaner.",
     "sources": [
       {
-        "publisher": "Governance Now",
-        "url": "https://www.governancenow.com/news/regular-story/elections-2024-nearly-half-the-winners-have-declared-criminal-cases"
+        "publisher": "Mongabay India",
+        "url": "https://india.mongabay.com/2019/12/slow-pace-of-ganga-cleanup-comes-under-parliamentary-committee-scanner/"
       },
       {
-        "publisher": "Free Press Journal",
-        "url": "https://www.freepressjournal.in/india/almost-half-of-newly-elected-mps-face-criminal-cases-reveals-adr-analysis"
+        "publisher": "The Tribune (India)",
+        "url": "https://www.tribuneindia.com/news/india/absence-of-long-term-plan-unutilised-funds-hampering-rejuvenation-of-ganga-644273/amp"
+      },
+      {
+        "publisher": "Gulf News",
+        "url": "https://gulfnews.com/news/asia/india/narendra-modi-says-mother-ganges-calls-but-fails-to-keep-pledge-to-make-her-pure-again-1.2284868"
       }
     ],
     "editorialStatus": "research-draft",
     "confidenceCertification": null,
-    "thesis": "A policy tension: what do voters and parties owe each other when a growing share of winning candidates declare pending criminal cases?"
+    "thesis": "How should a flagship environmental mission be assessed when its spending window closes before its goals are met?"
   },
   {
     "id": "za-electricity-access",
@@ -2454,21 +2458,29 @@ export const paradoxes = [
     "thesis": "A policy tension: how should public support for large foreign-owned plants be weighed against local environmental concerns?"
   },
   {
-    "id": "hu-single-bid",
+    "id": "hu-pegasus",
     "country": "Hungary",
-    "topic": "Anti-corruption and public procurement",
-    "title": "Single-bidder contracts and the anti-corruption commitment",
-    "facts": "Documented: the EU Single Market Scoreboard puts Hungary's 2024 single-bidder rate in public procurement at 34% against an EU average of 28%.",
-    "context": "Counterargument to weigh: single bidding alone does not prove corruption, and the Scoreboard notes that a typical mid-ranking EU country, not an arithmetic average, is used for the EU figure. Limit: one indicator from one source; no anti-corruption commitment is documented here, so this record shows a statistic rather than a promise-versus-outcome gap and is a candidate for replacement. No allegation is made against any individual or company.",
+    "topic": "Surveillance and official explanations",
+    "title": "Pegasus spyware: denial, admission and the claim of legality",
+    "facts": "Documented: Direkt36 reports that after the 2021 Pegasus Project revelations the Orbán government first denied everything and then tried to keep silent, until senior Fidesz MP Lajos Kósa said after a closed committee meeting that the Interior Ministry had bought the spyware; officials from Interior Minister Sándor Pintér to Prime Minister Viktor Orbán consistently claimed that all the surveillance was completely legal (Direkt36). The Associated Press reported on 5 November 2021 that Kosa, chairman of parliament's defence and law-enforcement committee, confirmed the purchase of the Pegasus spyware made by NSO Group and said every case was authorised by courts or the Ministry of Justice (SecurityWeek, citing AP). CPJ reports that Amnesty International's tech team confirmed Direkt36 journalist Szabolcs Panyi's phone had been infiltrated, and that the Hungarian data-protection authority issued a 55-page report concluding that all legal criteria for use of the spyware were met in the cases it examined.",
+    "context": "Counterargument to weigh: officials and the data-protection authority state that the surveillance met the legal criteria and protected national interests. The critics' view, in the words of Panyi as quoted by CPJ, is that the surveillance laws are so broadly formulated that anyone can legally be surveilled, that there is no independent oversight, and that 'legal' means only that the paperwork and stamps are in order; this is his opinion, not a finding. Limit: Direkt36 notes the purchase was made by an intelligence service overseen by the ministry; the lawfulness of individual cases was not independently assessed here, and later developments such as a European Parliament inquiry were not retrieved from a fetched source.",
     "sources": [
       {
-        "publisher": "EU Single Market Scoreboard",
-        "url": "https://single-market-scoreboard.ec.europa.eu/node/315_cs"
+        "publisher": "Direkt36",
+        "url": "https://www.direkt36.hu/en/?p=8577"
+      },
+      {
+        "publisher": "SecurityWeek (Associated Press)",
+        "url": "https://www.securityweek.com/hungarian-official-government-bought-used-pegasus-spyware/"
+      },
+      {
+        "publisher": "Committee to Protect Journalists",
+        "url": "https://cpj.org/2022/10/hungarian-journalists-spyware-eu/"
       }
     ],
     "editorialStatus": "research-draft",
     "confidenceCertification": null,
-    "thesis": "A policy tension: how should one indicator of procurement competition be read when it is one measure among many?"
+    "thesis": "What does it mean for surveillance to be 'legal' when independent oversight is limited?"
   },
   {
     "id": "hu-media-concentration",
@@ -2601,21 +2613,29 @@ export const paradoxes = [
     "thesis": "A policy tension: how should an egalitarian tax policy be assessed if some of the people it targets relocate?"
   },
   {
-    "id": "no-eea-sovereignty",
+    "id": "no-centre-exit",
     "country": "Norway",
-    "topic": "Sovereignty and EEA integration",
-    "title": "Twice outside the EU, yet inside the EEA",
-    "facts": "Documented: Wikipedia (a secondary source) reports that Norwegians rejected EEC membership in a 1972 referendum (53.5% against) and the EU in 1994, and that Norway is associated with the EU through the European Economic Area, in force since 1994. The same article, citing a 2012 government-commissioned study and marking the figure 'need quotation to verify', states that about 28% of EU directives and regulations in force in the EU in 2008 were in force in Norway in 2010, and that 92% of EU laws were approved unanimously by the Storting between 1992 and 2011.",
-    "context": "Counterargument to weigh: the Storting approves legislation with significant new obligations, so adoption is a sovereign decision, while critics argue rules are shaped without a Norwegian vote. Limit: this record rests on one secondary source whose key figure is tagged unverified, and the share quoted is a minority and dated to 2010; the primary report (NOU 2012:2) was not retrieved. It is a lead for primary-source confirmation and a candidate for replacement, not a finding.",
+    "topic": "Sovereignty and a coalition split",
+    "title": "A coalition ends over EU energy directives",
+    "facts": "Documented: on 30 January 2025 the Eurosceptic Centre Party left Prime Minister Jonas Gahr Støre's government in a dispute over adopting EU energy policies, leaving Labour to govern alone eight months before the election; Reuters reports it removed eight of the 20 cabinet members, including the defence, finance and justice ministers (BusinessDay, Reuters). Labour wanted to adopt EU directives on renewable energy consumption, energy performance in buildings and energy efficiency; the Centre Party opposed all three, saying they would erode Norwegian autonomy, and its leader Trygve Slagsvold Vedum said 'We want to take back more national control' (BusinessDay, Reuters). The Barents Observer reports Vedum saying it is wrong to give away more power to Brussels and that the directives belong to the EU's fourth energy package, 'Clean Energy for all Europeans'.",
+    "context": "Counterargument to weigh: Life in Norway reports that Labour argued adopting parts of the package was necessary for Norway's economic stability and continued strong relations with the EU, and that Støre said 'This is not the outcome I wanted'. Reuters notes Norwegians narrowly rejected EU membership in 1972 and 1994. Limit: the sources do not analyse the legal obligations of rejecting the directives or the electricity-price effects the Centre Party predicted; Life in Norway quotes the party's stated aim of 'lower and more stable electricity prices', which is an aim and not a finding.",
     "sources": [
       {
-        "publisher": "Wikipedia (secondary source)",
-        "url": "https://en.wikipedia.org/wiki/Norway%E2%80%93European_Union_relations"
+        "publisher": "BusinessDay (Reuters)",
+        "url": "https://www.businessday.co.za/bd/world/europe/2025-01-30-norway-coalition-government-collapses-over-eu-energy-policy/"
+      },
+      {
+        "publisher": "The Barents Observer",
+        "url": "https://www.thebarentsobserver.com/news/government-collapse-in-norway-as-antieu-party-leaves-stores-cabinet/423918"
+      },
+      {
+        "publisher": "Life in Norway",
+        "url": "https://www.lifeinnorway.net/norway-government-splits-over-eu-energy-policy-dispute"
       }
     ],
     "editorialStatus": "research-draft",
     "confidenceCertification": null,
-    "thesis": "A policy tension: what does national sovereignty mean for a country that stayed out of the EU but adopted part of its legislation?"
+    "thesis": "How should a non-EU member weigh adopting EU energy rules against national control?"
   },
   {
     "id": "no-deep-sea-mining",
@@ -2685,38 +2705,50 @@ export const paradoxes = [
     "thesis": "A policy tension: how should rising arms exports be assessed when most go to allied states but destinations and drivers can change?"
   },
   {
-    "id": "no-first-time-buyers",
+    "id": "no-norgespris",
     "country": "Norway",
-    "topic": "Housing affordability and property wealth",
-    "title": "First-time buyers in the Oslo region, 2011-2023",
-    "facts": "Documented: Norges Bank staff analysis of the Oslo region over 2011-2023 finds that the share of first-time buyers fell across all affordability groups except the top 10 percent, that first-time buyers are becoming somewhat older, and that they rely more on equity injections than before; the memo also says the overall share of young people becoming homeowners each year has remained quite stable (Norges Bank Staff Memo 10/2025).",
-    "context": "Counterargument to weigh: lending regulations are designed to limit household debt risk, which can raise entry thresholds, and the aggregate homeownership share has been stable. Limit: the memo covers the Oslo region only, so it does not describe Norway as a whole; no national homeownership or housing-wealth data were retrieved, and no promise or principle is contrasted with the findings, so this is a candidate for replacement.",
+    "topic": "Electricity price scheme and its cost",
+    "title": "Norgespris: a fixed 40-øre electricity price and a cost estimate that rose",
+    "facts": "Documented: Store norske leksikon reports that Norgespris, a state scheme giving households a fixed electricity price, was adopted by Parliament in June 2025 on the Støre government's proposal and began on 1 October 2025 at 40 øre per kWh excluding VAT, while the original power-support scheme continues for households that do not opt in (SNL). The 2026 state budget set aside NOK 9.1 billion for it but stressed that the estimate was very uncertain; NRK calculated that NOK 6.4 billion, 70 percent of the year's allocation, had been spent in January and February (tu.no). In April 2026 Prime Minister Støre told Parliament that Norgespris would become more expensive than planned (tu.no). The 2027 budget proposes raising the price to 45 øre per kWh and estimates Norgespris and the power-support schemes together at just under NOK 16.4 billion; energy minister Terje Aasland said spot prices had become far higher than the government believed the previous autumn (tu.no).",
+    "context": "Counterargument to weigh: the government says the scheme gives households security over a key everyday expense, and Støre promised the state would keep paying the bill (tu.no); SNL reports that the ministry's consultation paper accepted that effects such as less electricity saving could arise but judged them small or uncertain. Critics' view: the union Tekna says Norgespris will be record-expensive and undermine the government's energy and climate aims (tu.no); SNL lists objections including less saving and a higher spot price. Limit: the NOK 16.4 billion figure combines two schemes; final 2026 cost outcomes were not retrieved; this record does not judge whether the scheme is good policy.",
     "sources": [
       {
-        "publisher": "Norges Bank",
-        "url": "https://www.norges-bank.no/en/news-events/publications/Staff-Memo/2025/staff-memo-10-2025/"
+        "publisher": "Store norske leksikon",
+        "url": "https://snl.no/norgespris"
+      },
+      {
+        "publisher": "Teknisk Ukeblad (tu.no), April 2026",
+        "url": "https://www.tu.no/artikler/store-erkjenner-kostnadssprekk-pa-norgespris-blir-dyrere-enn-planlagt/570874"
+      },
+      {
+        "publisher": "Teknisk Ukeblad (tu.no), October 2026",
+        "url": "https://www.tu.no/energi/norgespris-oker-til-45-ore-per-kilowattime-i-2027/7143743"
       }
     ],
     "editorialStatus": "research-draft",
     "confidenceCertification": null,
-    "thesis": "A policy tension: when rising home values build wealth for existing owners, what happens to those still trying to buy their first home?"
+    "thesis": "How should a popular price guarantee be weighed against a budget estimate that proved too low?"
   },
   {
-    "id": "no-fiscal-rule",
+    "id": "no-solberg-shares",
     "country": "Norway",
-    "topic": "Fiscal rule and oil wealth",
-    "title": "The oil-fund spending rule: 4% to 3% in 2017",
-    "facts": "Documented: Wikipedia (a secondary source) reports that Norway's budgetary rule was introduced in 2001 under the first Stoltenberg cabinet with broad cross-party support, that it was changed from 4% to 3% of the Government Pension Fund Global in February 2017, and that every party in parliament except the Progress Party supported the change.",
-    "context": "Counterargument to weigh: the 3% figure reflects the expected real return of the fund over time. Limit: this record rests on one secondary source; recent spending figures from the Norwegian government and a Bloomberg report could not be verified and were removed; no deviation from the rule is alleged, so this record shows no paradox and is a candidate for replacement.",
+    "topic": "Conflict-of-interest rules and conduct",
+    "title": "A prime minister's husband traded shares more than 3,600 times",
+    "facts": "Documented: in September 2023 former prime minister Erna Solberg announced that her husband, Sindre Finnes, had bought and sold shares in Norwegian companies more than 3,600 times while she was prime minister (2013-2021); he earned around NOK 1.8 million over the eight years and traded shares in firms including Equinor and Kongsberg Gruppen (News in English Norway). Solberg said 'Sindre has traded far more shares than he has told me', and Finnes had been warned against stock-market trading because short-term deals would be hard for her to monitor (News in English Norway). The Local reports that Norway's economic crime unit said it would not open an investigation into Solberg or Finnes, that former higher-education minister Ola Borten Moe had to step down after it emerged he traded shares as minister, and that Foreign Minister Anniken Huitfeldt was relieved of her post after it emerged that her husband had also traded shares.",
+    "context": "Counterargument to weigh: Solberg maintains she was not aware of her husband's trading and says she was under the impression he had ceased trading; Finnes said he tried to follow the rules in the handbook for political leadership (News in English Norway). The economic crime unit's decision not to open an investigation means none was opened; it neither proves nor disproves wrongdoing, and insider trading was not established. Limit: the sources fetched here do not include the parliamentary committee's assessment, and the record does not cover Solberg's later political decisions.",
     "sources": [
       {
-        "publisher": "Wikipedia (secondary source)",
-        "url": "https://en.wikipedia.org/wiki/The_budgetary_rule"
+        "publisher": "News in English Norway",
+        "url": "https://www.newsinenglish.no/2023/09/15/ernas-husband-lands-her-in-trouble/"
+      },
+      {
+        "publisher": "The Local Norway",
+        "url": "https://www.thelocal.no/20231107/whats-the-latest-in-the-scandal-thats-engulfed-norwegian-politics"
       }
     ],
     "editorialStatus": "research-draft",
     "confidenceCertification": null,
-    "thesis": "A policy tension: how should a rule meant to preserve oil wealth for future generations be assessed as its limit is tightened?"
+    "thesis": "How should leaders be held to conflict-of-interest rules when a spouse's trading was unknown to them?"
   },
   {
     "id": "no-board-quota",
@@ -3163,25 +3195,29 @@ export const paradoxes = [
     "thesis": "How should voters and institutions weigh proposals to strengthen government against concerns about concentrating power?"
   },
   {
-    "id": "it-youth-neet",
+    "id": "it-fornero-pledge",
     "country": "Italy",
-    "topic": "Youth opportunity and intergenerational allocation",
-    "title": "Youth NEET rate: 13.3% in 2025",
-    "facts": "Documented: Il Sole 24 Ore, citing ISTAT, reports that the proportion of NEETs aged 15-29 fell to 13.3% in 2025, 1.9 percentage points lower than in 2024, narrowing the gap with Europe to 2.3 percentage points from 4.1; the sharpest fall was in the South (-3.1 points). An earlier report on Eurostat data (9Colonne) put the rate at 15.2%, second-highest in the EU after Romania, with the reference year not stated.",
-    "context": "Limit: this record shows an improving trend, not a contradiction, and mixes data of different vintage; it contains no pension or youth-spending data and implies no trade-off. It is retained as a data note and is a candidate for replacement with a documented promise-versus-outcome case.",
+    "topic": "Pensions and a campaign pledge",
+    "title": "'Abolish Fornero': a campaign slogan and the pension rules in force",
+    "facts": "Documented: Money.it reports that in the 2022 campaign the centre-right majority put pensions at the centre, notably the Lega with the farewell to the Fornero law and Forza Italia with a 1,000-euro minimum pension, but that these themes found no space in Meloni's government-programme speech to the Chamber on 25 October 2022 (Money.it, 6 June 2025). Pagella Politica explains that the Fornero law, approved in 2011 under the Monti government, set the old-age pension age at 67 and the minimum contribution period at 42 years and ten months (41 years and ten months for women), that later governments introduced more flexible but temporary exit routes, and that the adjustment of the retirement age to life expectancy was introduced in 2009 under the fourth Berlusconi government (Pagella Politica). Money.it says the government kept the 'Quota 103' route as an alternative to the Fornero law. Pagella Politica reports that the life-expectancy rule would raise the age by three months from 2027, that the 2026 budget bill proposed only one month in 2027, and that the full increase would apply from 2028.",
+    "context": "Counterargument to weigh: Pagella Politica's fact-check finds the age increases follow an automatic mechanism that predates the Fornero law, so they are not new government decisions. Money.it's own assessment, an editorial judgment, is that Meloni's pledge to tackle the 'social bomb' of young people's pensions remains 'in larga parte disattesa' (largely unmet), and that the Fornero law alone has not secured long-term public-finance stability. Limit: this record does not assess whether the Lega slogan was a formal government commitment; pension changes after the 2026 budget bill were not retrieved.",
     "sources": [
       {
-        "publisher": "Il Sole 24 Ore (ISTAT annual report)",
-        "url": "https://en.ilsole24ore.com/art/according-to-istat-the-neet-rate-will-fall-by-133-per-cent-in-2025-with-the-sharpest-decline-in-the-south-AJb2gG3B"
+        "publisher": "Pagella Politica (2026 budget bill)",
+        "url": "https://pagellapolitica.it/articoli/aumento-eta-pensionabile-legge-bilancio-2026"
       },
       {
-        "publisher": "9Colonne",
-        "url": "https://www.9colonne.it/572057/italy-is-europe-s-second-worst-for-neets"
+        "publisher": "Pagella Politica (retirement-age fact-check)",
+        "url": "https://pagellapolitica.it/articoli/eta-pensione-alzata-governo-inps"
+      },
+      {
+        "publisher": "Money.it",
+        "url": "https://www.money.it/pensioni-ecco-cosa-detto-meloni-3-anni-fa-e-fatto-davvero"
       }
     ],
     "editorialStatus": "research-draft",
     "confidenceCertification": null,
-    "thesis": "A data note: how far has the share of young Italians outside work and education fallen, and what gap with Europe remains?"
+    "thesis": "How should a coalition slogan be weighed against the pension rules and demography it later meets in office?"
   }
 ];
 export const plannedCountries = ["United States","Germany","Cameroon","Türkiye","United Kingdom","France","Brazil","Argentina","India","South Africa","Hungary","Norway","Canada","Italy","Switzerland"];
