@@ -1,0 +1,79 @@
+[
+ {
+  "id": "ar-macri-zero-poverty",
+  "url": "https://chequeado.com/ultimas-noticias/macri-tenemos-como-objetivo-lograr-una-argentina-con-pobreza-cero-2019/",
+  "status": 200,
+  "phrases": 6,
+  "missing": []
+ },
+ {
+  "id": "ar-macri-zero-poverty",
+  "url": "https://www.wilsoncenter.org/article/pobreza-cero-dream-deferred",
+  "status": 200,
+  "phrases": 2,
+  "missing": []
+ },
+ {
+  "id": "ar-olivos-party",
+  "url": "https://www.aljazeera.com/news/2021/8/28/argentinas-president-charged-with-allegedly-breaking-quarantine",
+  "status": 200,
+  "phrases": 4,
+  "missing": []
+ },
+ {
+  "id": "ar-olivos-party",
+  "url": "https://www.batimes.com.ar/news/argentina/president-offers-to-donate-two-months-of-his-salary-after-party-scandal.phtml",
+  "status": 200,
+  "phrases": 3,
+  "missing": []
+ },
+ {
+  "id": "ar-vip-vaccine",
+  "url": "https://www.batimes.com.ar/news/amp/argentina/fernandez-slams-unforgivable-vaccine-line-jump-scandal.phtml",
+  "status": 200,
+  "phrases": 5,
+  "missing": []
+ },
+ {
+  "id": "ar-vip-vaccine",
+  "url": "https://www.aljazeera.com/news/2021/2/21/argentina-president-decries-unforgivable-vaccine-scandal",
+  "status": 200,
+  "phrases": 3,
+  "missing": []
+ },
+ {
+  "id": "ca-electoral-reform",
+  "url": "https://www.cbc.ca/lite/story/1.3961736",
+  "status": 200,
+  "phrases": 5,
+  "missing": []
+ },
+ {
+  "id": "ca-electoral-reform",
+  "url": "https://globalnews.ca/news/3220253/justin-trudeau-electoral-reform-broken-promise-backlash-criticism/amp/",
+  "status": 200,
+  "phrases": 2,
+  "missing": []
+ },
+ {
+  "id": "it-fuel-excise",
+  "url": "https://pagellapolitica.it/articoli/aumento-benzina-gennaio-2023",
+  "status": 200,
+  "phrases": 5,
+  "missing": []
+ },
+ {
+  "id": "it-fuel-excise",
+  "url": "https://www.9colonne.it/394719/meloni-fuel-duty-cut-we-must-face-reality",
+  "status": 200,
+  "phrases": 3,
+  "missing": []
+ },
+ {
+  "id": "it-fuel-excise",
+  "url": "https://www.ilpost.it/2023/01/11/giorgia-meloni-taglio-accise-video/",
+  "status": 200,
+  "phrases": 2,
+  "missing": []
+ }
+]

@@ -1,0 +1,170 @@
+[
+ {
+  "id": "ar-andis-audios",
+  "url": "https://www.batimes.com.ar/news/argentina/disabled-body-chief-fired-after-audios-allege-government-corruption.phtml",
+  "status": 200,
+  "phrases": 6,
+  "missing": []
+ },
+ {
+  "id": "ar-andis-audios",
+  "url": "https://chequeado.com/el-explicador/presuntas-coimas-en-discapacidad-todas-las-respuestas-para-entender-la-causa-sobre-los-audios-atribuidos-a-spagnuolo/",
+  "status": 200,
+  "phrases": 5,
+  "missing": []
+ },
+ {
+  "id": "ar-kirchner-vialidad",
+  "url": "https://www.aljazeera.com/news/2025/6/11/argentinas-top-court-upholds-fernandez-de-kirchners-prison-sentence",
+  "status": 200,
+  "phrases": 5,
+  "missing": []
+ },
+ {
+  "id": "ar-kirchner-vialidad",
+  "url": "https://buenosairesherald.com/politics/supreme-court-upholds-cristina-kirchners-6-year-jail-term-and-ban-from-public-office",
+  "status": 200,
+  "phrases": 4,
+  "missing": []
+ },
+ {
+  "id": "ar-kirchner-vialidad",
+  "url": "https://www.nbcnews.com/world/latin-america/argentinas-top-court-upholds-6-year-prison-sentence-ex-president-ferna-rcna212242",
+  "status": 200,
+  "phrases": 4,
+  "missing": []
+ },
+ {
+  "id": "hu-pegasus",
+  "url": "https://www.direkt36.hu/en/?p=8577",
+  "status": 200,
+  "phrases": 4,
+  "missing": []
+ },
+ {
+  "id": "hu-pegasus",
+  "url": "https://www.securityweek.com/hungarian-official-government-bought-used-pegasus-spyware/",
+  "status": 200,
+  "phrases": 4,
+  "missing": []
+ },
+ {
+  "id": "hu-pegasus",
+  "url": "https://cpj.org/2022/10/hungarian-journalists-spyware-eu/",
+  "status": 200,
+  "phrases": 4,
+  "missing": []
+ },
+ {
+  "id": "in-demonetisation",
+  "url": "https://www.aljazeera.com/news/2018/08/india-bank-note-ban-failed-slowed-economy-central-bank-180830093047724.html",
+  "status": 200,
+  "phrases": 5,
+  "missing": []
+ },
+ {
+  "id": "in-demonetisation",
+  "url": "https://www.arabnews.com/business/indias-rbi-says-almost-all-banned-notes-returned-1364186",
+  "status": 200,
+  "phrases": 5,
+  "missing": []
+ },
+ {
+  "id": "in-namami-gange",
+  "url": "https://india.mongabay.com/2019/12/slow-pace-of-ganga-cleanup-comes-under-parliamentary-committee-scanner/",
+  "status": 200,
+  "phrases": 4,
+  "missing": []
+ },
+ {
+  "id": "in-namami-gange",
+  "url": "https://www.tribuneindia.com/news/india/absence-of-long-term-plan-unutilised-funds-hampering-rejuvenation-of-ganga-644273/amp",
+  "status": 200,
+  "phrases": 6,
+  "missing": []
+ },
+ {
+  "id": "in-namami-gange",
+  "url": "https://gulfnews.com/news/asia/india/narendra-modi-says-mother-ganges-calls-but-fails-to-keep-pledge-to-make-her-pure-again-1.2284868",
+  "status": 200,
+  "phrases": 2,
+  "missing": []
+ },
+ {
+  "id": "it-fornero-pledge",
+  "url": "https://pagellapolitica.it/articoli/aumento-eta-pensionabile-legge-bilancio-2026",
+  "status": 200,
+  "phrases": 3,
+  "missing": []
+ },
+ {
+  "id": "it-fornero-pledge",
+  "url": "https://pagellapolitica.it/articoli/eta-pensione-alzata-governo-inps",
+  "status": 200,
+  "phrases": 4,
+  "missing": []
+ },
+ {
+  "id": "it-fornero-pledge",
+  "url": "https://www.money.it/pensioni-ecco-cosa-detto-meloni-3-anni-fa-e-fatto-davvero",
+  "status": 200,
+  "phrases": 5,
+  "missing": []
+ },
+ {
+  "id": "no-centre-exit",
+  "url": "https://www.businessday.co.za/bd/world/europe/2025-01-30-norway-coalition-government-collapses-over-eu-energy-policy/",
+  "status": 200,
+  "phrases": 5,
+  "missing": []
+ },
+ {
+  "id": "no-centre-exit",
+  "url": "https://www.thebarentsobserver.com/news/government-collapse-in-norway-as-antieu-party-leaves-stores-cabinet/423918",
+  "status": 200,
+  "phrases": 3,
+  "missing": []
+ },
+ {
+  "id": "no-centre-exit",
+  "url": "https://www.lifeinnorway.net/norway-government-splits-over-eu-energy-policy-dispute",
+  "status": 200,
+  "phrases": 3,
+  "missing": []
+ },
+ {
+  "id": "no-norgespris",
+  "url": "https://snl.no/norgespris",
+  "status": 200,
+  "phrases": 5,
+  "missing": []
+ },
+ {
+  "id": "no-norgespris",
+  "url": "https://www.tu.no/artikler/store-erkjenner-kostnadssprekk-pa-norgespris-blir-dyrere-enn-planlagt/570874",
+  "status": 200,
+  "phrases": 5,
+  "missing": []
+ },
+ {
+  "id": "no-norgespris",
+  "url": "https://www.tu.no/energi/norgespris-oker-til-45-ore-per-kilowattime-i-2027/7143743",
+  "status": 200,
+  "phrases": 5,
+  "missing": []
+ },
+ {
+  "id": "no-solberg-shares",
+  "url": "https://www.newsinenglish.no/2023/09/15/ernas-husband-lands-her-in-trouble/",
+  "status": 200,
+  "phrases": 8,
+  "missing": []
+ },
+ {
+  "id": "no-solberg-shares",
+  "url": "https://www.thelocal.no/20231107/whats-the-latest-in-the-scandal-thats-engulfed-norwegian-politics",
+  "status": 200,
+  "phrases": 4,
+  "missing": []
+ }
+]
