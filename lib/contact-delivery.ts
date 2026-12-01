@@ -6,8 +6,10 @@ import type { ContactEnquiry } from './contact';
 // These variables are server-only. Never use NEXT_PUBLIC_ for delivery settings.
 function config() {
   return {
-    user:process.env.CONTACT_GMAIL_USER?.trim() || '',
-    password:process.env.CONTACT_GMAIL_APP_PASSWORD?.replace(/\s/g,'') || '',
+    user:(process.env.CONTACT_SMTP_USER || process.env.CONTACT_GMAIL_USER)?.trim() || '',
+    host:process.env.CONTACT_SMTP_HOST || 'smtp.gmail.com',
+    port:Number(process.env.CONTACT_SMTP_PORT || 465),
+    password:process.env.CONTACT_SMTP_PASSWORD || process.env.CONTACT_GMAIL_APP_PASSWORD?.replace(/\s/g,'') || '',
     to:process.env.CONTACT_TO_EMAIL?.trim() || '',
   };
 }
@@ -43,7 +45,7 @@ export async function allowContact(request:Request) {
 export async function deliverContact(enquiry:ContactEnquiry) {
   const c=config();
   const transport=nodemailer.createTransport({
-    host:'smtp.gmail.com',port:465,secure:true,
+    host:c.host,port:c.port,secure:c.port===465,
     auth:{user:c.user,pass:c.password},
     connectionTimeout:10000,greetingTimeout:10000,socketTimeout:15000,
     disableFileAccess:true,disableUrlAccess:true,
