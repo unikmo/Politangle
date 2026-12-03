@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { PoliticalPowerTimeline } from './PoliticalPowerTimeline';
 import type { Locale } from '../LocaleProvider';
 import type { CountryProfile } from '../../lib/countries';
 import { countryPartyNames, partySlug } from '../../lib/country-parties';
@@ -148,6 +149,8 @@ export function CountryGuide({ country, locale, backHref }: { country: CountryPr
         <div className="method-section-head country-system-head"><h2>{c.systemTitle}</h2><p>{c.systemIntro}</p></div>
         <dl className="country-facts">{country.atAGlance.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
       </section>
+
+      <PoliticalPowerTimeline country={country.slug} locale={locale} />
 
       <section className="country-history">
         <div className="method-section-head country-history-head"><h2>{c.historyTitle}</h2><p>{c.historyIntro}</p></div>
