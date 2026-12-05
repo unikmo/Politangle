@@ -5,8 +5,7 @@ export const dynamic = 'force-dynamic';
 /** Non-sensitive release identity for independent production smoke tests. */
 export function GET() {
   const commit =
-    process.env.VERCEL_GIT_COMMIT_SHA ||
-    process.env.COMMIT_REF ||
+    process.env.GIT_COMMIT_SHA ||
     null;
 
   return Response.json(

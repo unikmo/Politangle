@@ -1,9 +1,10 @@
 import { cookies } from 'next/headers';
-import { getAdminAuth, getAdminDb } from './firebase-admin';
+import { getAdminDb } from './db';
 import { isConfiguredAdmin } from './admin-access';
+import { userForSession } from './local-auth';
 
 export const AUTH_SESSION_COOKIE = 'politangle_session';
-export const AUTH_SESSION_MAX_AGE_SECONDS = 60 * 60 * 24 * 5;
+export { SESSION_SECONDS as AUTH_SESSION_MAX_AGE_SECONDS } from './local-auth';
 
 export type CertificationUser = {
   uid: string;
@@ -17,13 +18,14 @@ export async function authenticatedCertificationUser(): Promise<CertificationUse
   const session = store.get(AUTH_SESSION_COOKIE)?.value;
   if (!session) return null;
   try {
-    const decoded = await getAdminAuth().verifySessionCookie(session, true);
-    const profile = await getAdminDb().collection('certificationUsers').doc(decoded.uid).get();
+    const user = await userForSession(session);
+    if (!user) return null;
+    const profile = await getAdminDb().collection('certificationUsers').doc(user.uid).get();
     return {
-      uid: decoded.uid,
-      emailVerified: decoded.email_verified === true,
+      uid: user.uid,
+      emailVerified: user.emailVerified,
       certificationAgeConfirmed: profile.data()?.certificationAgeConfirmedAt != null || profile.data()?.adultConfirmedAt != null,
-      isAdmin: isConfiguredAdmin(decoded),
+      isAdmin: isConfiguredAdmin({ uid: user.uid, email: user.email, email_verified: user.emailVerified }),
     };
   } catch {
     return null;

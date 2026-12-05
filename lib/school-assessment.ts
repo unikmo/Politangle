@@ -1,5 +1,5 @@
 import { randomBytes, randomInt, createHash, timingSafeEqual } from 'node:crypto';
-import { getAdminDb } from './firebase-admin';
+import { getAdminDb } from './db';
 import { buildClassroomActivity, getClassroomQuestion, classroomResponseIsCorrect } from './school-classroom';
 import { resolveSchoolTeacherLicense } from './school-license-server';
 import { schoolLicenseAllowsSession } from './school-license';

@@ -54,25 +54,6 @@ const copy: Record<Locale, Copy> = {
   },
 };
 
-async function firebasePassword(endpoint: 'signUp' | 'signInWithPassword', email: string, password: string) {
-  const key = process.env.NEXT_PUBLIC_FIREBASE_API_KEY;
-  if (!key) throw new Error('Registration is not configured on this deployment yet.');
-  const response = await fetch(`https://identitytoolkit.googleapis.com/v1/accounts:${endpoint}?key=${encodeURIComponent(key)}`, {
-    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email, password, returnSecureToken: true }),
-  });
-  const data = await response.json();
-  if (!response.ok || typeof data.idToken !== 'string') throw new Error(data.error?.message?.replaceAll('_', ' ') ?? 'Authentication failed.');
-  return data.idToken as string;
-}
-
-async function sendVerificationEmail(idToken: string) {
-  const key = process.env.NEXT_PUBLIC_FIREBASE_API_KEY;
-  if (!key) return;
-  await fetch(`https://identitytoolkit.googleapis.com/v1/accounts:sendOobCode?key=${encodeURIComponent(key)}`, {
-    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ requestType: 'VERIFY_EMAIL', idToken }),
-  });
-}
-
 export default function AccountClient() {
   const { locale } = useLocale();
   const c = copy[locale];
@@ -84,6 +65,7 @@ export default function AccountClient() {
   const [returnPath, setReturnPath] = useState('');
   const [repeatReason, setRepeatReason] = useState(false);
   const [certificationMode, setCertificationMode] = useState(false);
+  const [resetToken, setResetToken] = useState('');
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -91,6 +73,7 @@ export default function AccountClient() {
     if (requested.startsWith('/') && !requested.startsWith('//')) setReturnPath(requested);
     setRepeatReason(params.get('reason') === 'repeat');
     setCertificationMode(params.get('certification') === '1');
+    setResetToken(params.get('reset') ?? '');
     fetch('/api/auth/session', { cache: 'no-store' })
       .then((response) => response.json())
       .then((data) => { setSession(data); if (data.authenticated) loadSummary(); })
@@ -111,11 +94,9 @@ export default function AccountClient() {
     const certificationAgeConfirmed = form.get('certificationAge') === 'on';
     try {
       if (certificationMode && !certificationAgeConfirmed) throw new Error(c.certificationCheck);
-      const idToken = await firebasePassword(mode === 'create' ? 'signUp' : 'signInWithPassword', email, password);
-      if (mode === 'create') await sendVerificationEmail(idToken);
       const response = await fetch('/api/auth/session', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ idToken, certificationAgeConfirmed: certificationMode && certificationAgeConfirmed }),
+        body: JSON.stringify({ mode, email, password, certificationAgeConfirmed: certificationMode && certificationAgeConfirmed }),
       });
       const data = await response.json();
       if (!response.ok) throw new Error(data.error ?? 'Could not start a secure session.');
@@ -126,6 +107,16 @@ export default function AccountClient() {
     } catch (error) {
       setMessage(error instanceof Error ? error.message : 'Authentication failed.');
     } finally { setBusy(false); }
+  }
+
+  async function submitNewPassword(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    setBusy(true); setMessage('');
+    const password = String(new FormData(event.currentTarget).get('newPassword') ?? '');
+    const response = await fetch('/api/auth/password-reset', { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ token: resetToken, password }) });
+    if (response.ok) { setResetToken(''); setMode('sign-in'); window.history.replaceState(null, '', '/account'); setMessage('Password updated. Sign in with your new password.'); }
+    else setMessage('This reset link has expired. Request a new one.');
+    setBusy(false);
   }
 
   async function signOut() {
@@ -184,6 +175,11 @@ export default function AccountClient() {
             <button className="account-link-button" type="button" onClick={resetPassword}>{c.forgot}</button>
             <button className="account-link-button" type="button" onClick={signOut}>{c.signOut}</button>
           </div>
+        </> : resetToken ? <>
+          <form className="account-form" onSubmit={submitNewPassword}>
+            <label><span>{c.password}</span><input required minLength={8} type="password" name="newPassword" autoComplete="new-password" /></label>
+            <button className="p-button account-button" disabled={busy} type="submit">{busy ? c.wait : 'OK'}</button>
+          </form>
         </> : <>
           <div className="account-mode-tabs">
             <button type="button" className={mode === 'create' ? 'active' : ''} onClick={() => setMode('create')}>{c.create}</button>

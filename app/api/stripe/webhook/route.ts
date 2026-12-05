@@ -1,7 +1,7 @@
 import type Stripe from 'stripe';
 import { NextResponse } from 'next/server';
 import { certificateDates, newCertificateId } from '../../../../lib/certificate-server';
-import { getAdminDb } from '../../../../lib/firebase-admin';
+import { getAdminDb } from '../../../../lib/db';
 import { getStripeClient } from '../../../../lib/stripe-server';
 
 export async function POST(request: Request) {

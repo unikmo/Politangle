@@ -1,5 +1,5 @@
 const baseUrl = (process.env.POLITANGLE_BASE_URL ?? 'http://localhost:3000').replace(/\/$/, '');
-const requireFirebase = process.env.REQUIRE_FIREBASE === 'true';
+const requireDatabase = process.env.REQUIRE_DATABASE === 'true';
 
 const countrySlugs = [
   'united-states','germany','france','united-kingdom','netherlands','denmark','finland','iceland','norway','sweden',
@@ -174,12 +174,12 @@ try {
 }
 
 try {
-  const response = await fetch(baseUrl + '/api/firebase/health', { cache: 'no-store' });
+  const response = await fetch(baseUrl + '/api/health', { cache: 'no-store' });
   const data = await response.json().catch(() => ({}));
-  if (requireFirebase && !response.ok) failures.push(`Firebase health required but returned HTTP ${response.status}: ${JSON.stringify(data)}`);
-  else console.log(`INFO Firebase health HTTP ${response.status} ${JSON.stringify(data)}`);
+  if (requireDatabase && !response.ok) failures.push(`Database health required but returned HTTP ${response.status}: ${JSON.stringify(data)}`);
+  else console.log(`INFO Database health HTTP ${response.status} ${JSON.stringify(data)}`);
 } catch (error) {
-  if (requireFirebase) failures.push(`Firebase health: ${error instanceof Error ? error.message : String(error)}`);
+  if (requireDatabase) failures.push(`Database health: ${error instanceof Error ? error.message : String(error)}`);
 }
 
 if (failures.length) {

@@ -5,11 +5,8 @@ export type QuickAccessInput = {
 };
 
 export function quickRegistrationConfigured(env: NodeJS.ProcessEnv = process.env) {
-  const adminConfigured = Boolean(
-    env.FIREBASE_SERVICE_ACCOUNT_JSON ||
-    (env.FIREBASE_PROJECT_ID && env.FIREBASE_CLIENT_EMAIL && env.FIREBASE_PRIVATE_KEY)
-  );
-  return Boolean(env.NEXT_PUBLIC_FIREBASE_API_KEY && adminConfigured);
+  // Registration needs the SQLite path and a mailbox for verification and password reset.
+  return Boolean(env.POLITANGLE_DB_PATH && env.SMTP_HOST && env.SMTP_USER && env.SMTP_PASSWORD);
 }
 
 export function quickAccessDecision(input: QuickAccessInput) {

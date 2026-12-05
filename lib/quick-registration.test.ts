@@ -2,23 +2,10 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { quickAccessDecision, quickRegistrationConfigured } from './quick-registration';
 
-test('repeat Quick registration gate remains disabled until client and admin Firebase are both configured', () => {
+test('repeat Quick registration gate stays disabled until database and mailbox are configured', () => {
   assert.equal(quickRegistrationConfigured({} as NodeJS.ProcessEnv), false);
-  assert.equal(quickRegistrationConfigured({
-    NEXT_PUBLIC_FIREBASE_API_KEY: 'public-key',
-    FIREBASE_PROJECT_ID: 'project',
-    FIREBASE_CLIENT_EMAIL: 'service@example.test',
-  } as unknown as NodeJS.ProcessEnv), false);
-  assert.equal(quickRegistrationConfigured({
-    NEXT_PUBLIC_FIREBASE_API_KEY: 'public-key',
-    FIREBASE_PROJECT_ID: 'project',
-    FIREBASE_CLIENT_EMAIL: 'service@example.test',
-    FIREBASE_PRIVATE_KEY: 'private-key',
-  } as unknown as NodeJS.ProcessEnv), true);
-  assert.equal(quickRegistrationConfigured({
-    NEXT_PUBLIC_FIREBASE_API_KEY: 'public-key',
-    FIREBASE_SERVICE_ACCOUNT_JSON: '{"project_id":"project"}',
-  } as unknown as NodeJS.ProcessEnv), true);
+  assert.equal(quickRegistrationConfigured({ POLITANGLE_DB_PATH: '/data/p.sqlite', SMTP_HOST: 'mail.example.test' } as unknown as NodeJS.ProcessEnv), false);
+  assert.equal(quickRegistrationConfigured({ POLITANGLE_DB_PATH: '/data/p.sqlite', SMTP_HOST: 'mail.example.test', SMTP_USER: 'noreply@example.test', SMTP_PASSWORD: 'x' } as unknown as NodeJS.ProcessEnv), true);
 });
 
 test('first anonymous Quick is allowed when registration is configured', () => {
