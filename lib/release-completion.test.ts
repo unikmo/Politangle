@@ -64,7 +64,7 @@ test('localized contact form uses the same-site API with consent and spam contro
 });
 
 test('admin dashboard reports every non-payment release gate without weakening it', () => {
-  for (const gate of ['firebase-server', 'firebase-client', 'admin-access', 'contact-email', 'legal-review', 'accessibility-audit', 'school-release', 'certification-bank', 'certification-switch']) {
+  for (const gate of ['database', 'mail', 'admin-access', 'contact-email', 'legal-review', 'accessibility-audit', 'school-release', 'certification-bank', 'certification-switch']) {
     assert.match(launchReadiness, new RegExp(gate));
   }
   assert.match(adminOverview, /NON-PAYMENT LAUNCH READINESS/);

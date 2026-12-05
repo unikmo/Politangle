@@ -1,6 +1,6 @@
 import { schoolRoomIsApproved } from '../../../../../../lib/school-pilot-authorization';
 import { NextResponse } from 'next/server';
-import { getAdminDb } from '../../../../../../lib/firebase-admin';
+import { getAdminDb } from '../../../../../../lib/db';
 import { applySchoolJoin, hashSchoolSecret, type SchoolClassRecord } from '../../../../../../lib/school-aggregate';
 
 async function codeFrom(context: { params: Promise<{ code: string }> }) {

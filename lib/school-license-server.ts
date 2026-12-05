@@ -1,4 +1,4 @@
-import { getAdminDb } from './firebase-admin';
+import { getAdminDb } from './db';
 import {
   SCHOOL_LICENSE_COLLECTION,
   isSchoolTeacherLicenseRecord,

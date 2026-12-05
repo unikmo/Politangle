@@ -1,7 +1,7 @@
 import { cookies } from 'next/headers';
 import {schoolResultsPdf} from '../../../../lib/school-assessment-pdf';
 import { NextResponse } from 'next/server';
-import { getAdminDb } from '../../../../lib/firebase-admin';
+import { getAdminDb } from '../../../../lib/db';
 import { SCHOOL_LICENSE_COOKIE,schoolLicenseAllowsSession } from '../../../../lib/school-license';
 import { resolveSchoolTeacherLicense } from '../../../../lib/school-license-server';
 import { ASSESSMENTS,createPaperCodes,makeAssessment,expired } from '../../../../lib/school-assessment';

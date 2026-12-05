@@ -2,12 +2,12 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 
-test('contact delivery loads without Firebase Auth or its JWT dependency chain',()=>{
+test('contact delivery loads without the auth stack or a JWT dependency chain',()=>{
   const script=`
     const Module=require('node:module');
     const original=Module._load;
     Module._load=function(id,...args){
-      if(id==='firebase-admin/auth'||id==='jwks-rsa'||id==='jose')throw new Error('Unexpected authentication dependency: '+id);
+      if(id==='jwks-rsa'||id==='jose')throw new Error('Unexpected authentication dependency: '+id);
       return original.call(this,id,...args);
     };
     const delivery=require('./lib/contact-delivery.ts');

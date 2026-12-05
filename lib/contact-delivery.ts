@@ -1,6 +1,6 @@
 import { createHmac } from 'node:crypto';
 import nodemailer from 'nodemailer';
-import { getAdminDb } from './firebase-db';
+import { getAdminDb } from './db';
 import type { ContactEnquiry } from './contact';
 
 // These variables are server-only. Never use NEXT_PUBLIC_ for delivery settings.
@@ -19,9 +19,10 @@ export function contactConfigured() {
 
 export async function allowContact(request:Request) {
   const c=config();
-  // On Vercel this header is supplied by the platform, rather than a client-supplied chain.
-  // Other deployments use one shared bucket unless a trusted proxy is configured.
-  const ip=process.env.VERCEL==='1' ? request.headers.get('x-vercel-forwarded-for')?.split(',')[0].trim() || 'unknown' : 'shared';
+  // Behind HostEurope's proxy the client chain is not verified, so one shared bucket is used
+  // unless TRUSTED_IP_HEADER names a header the host sets itself.
+  const header=process.env.TRUSTED_IP_HEADER;
+  const ip=header ? request.headers.get(header)?.split(',')[0].trim() || 'unknown' : 'shared';
   const identity=createHmac('sha256',c.password).update('contact-rate-v1\0'+ip).digest('hex');
   const now=Date.now(), hour=Math.floor(now/3600000), day=Math.floor(now/86400000);
   const db=getAdminDb();
