@@ -17,7 +17,7 @@ const pages = [
   ['/', 'Politangle'],
   ['/method', 'Eight questions'],
   ['/learn', 'Learn'],
-  ['/quizzes', 'Which question would you like to explore?'],
+  ['/quizzes', 'Explore Politangle quizzes'],
   ['/countries', 'Country'],
   ['/school', 'student'],
   ['/account', 'Politangle account'],

@@ -72,6 +72,8 @@ export function SiteHeader() {
       <Link className="p-brand" href={href('/')}><Mark/><span>Politangle</span></Link>
       <nav id="politangle-primary-nav" className={mobileMenuOpen ? 'p-nav-main is-open' : 'p-nav-main'} aria-label="Primary navigation" onClick={() => setMobileMenuOpen(false)} onKeyDown={(event) => { if (event.key === 'Escape') setMobileMenuOpen(false); }}>
         <Link href={href('/learn')}>{c.learn}</Link>
+        <Link href={href('/method')}>{c.method}</Link>
+        <Link href={href('/guides')}>{c.guides}</Link>
         <Link href={href('/quizzes')}>{c.quizzes}</Link>
         <Link href={href('/countries')}>{c.countries}</Link>
         <Link href={href('/school')}>{c.schools}</Link>
@@ -108,7 +110,7 @@ export function SiteFooter() {
         </div>
         <div className="p-footer-group">
           <h2>{locale === 'de' ? 'Vertrauen & Transparenz' : locale === 'fr' ? 'Confiance et transparence' : locale === 'es' ? 'Confianza y transparencia' : locale === 'pt-br' ? 'Confiança e transparência' : 'Trust & transparency'}</h2>
-          <Link href={href('/method')}>{c.method}</Link><Link href={href('/about')}>{c.about}</Link><Link href={href('/guides')}>{c.guides}</Link><Link href={href('/validation')}>{c.validation}</Link>
+          <Link href={href('/about')}>{c.about}</Link><Link href={href('/validation')}>{c.validation}</Link>
           <Link href={href('/privacy')}>{c.privacy}</Link>
         </div>
         <div className="p-footer-group">
