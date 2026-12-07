@@ -129,17 +129,23 @@ test('homepage headline and contact page fit compact editorial treatment', () =>
   assert.match(css, /\.home \.p-hero-grid/);
 });
 
-test('footer navigation is for contact, trust and legal information instead of repeating primary routes', () => {
+test('footer contains relocated discovery routes without duplicating primary navigation', () => {
   const chrome=readFileSync(join(root,'app/SiteChrome.tsx'),'utf8');
   const css=readFileSync(join(root,'app/conversion-layout-fix.css'),'utf8');
-  const footer=chrome.split('export function SiteFooter()')[1];
+  const [header,footer]=chrome.split('export function SiteFooter()');
   assert.ok(footer);
-  for(const route of ['/faq','/contact','/validation','/privacy','/imprint','/terms']) {
+  for(const route of ['/faq','/contact','/validation','/privacy','/imprint','/terms','/learn','/guides','/countries','/method']) {
     assert.ok(footer.includes(`href('${route}')`),`Missing footer route: ${route}`);
   }
-  for(const route of ['/learn','/guides','/quizzes','/countries','/method','/practice']) {
-    assert.ok(!footer.includes(`href('${route}')`),`Primary menu route duplicated in footer: ${route}`);
+  for(const route of ['/learn','/guides','/countries','/method']) {
+    assert.ok(!header.includes(`href('${route}')`),`Relocated route still in header: ${route}`);
   }
+  for(const route of ['/quizzes','/school','/politparadoxes']) {
+    assert.ok(header.includes(`href('${route}')`),`Missing primary route: ${route}`);
+    assert.ok(!footer.includes(`href('${route}')`),`Primary route duplicated in footer: ${route}`);
+  }
+  assert.ok(!footer.includes("href('/practice')"));
+
   assert.match(css,/\.p-footer\.site-footer nav\.p-footer-groups/);
   assert.match(css,/\.home \.p-transparency\{padding-top:clamp/);
 });
