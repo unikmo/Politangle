@@ -1,6 +1,6 @@
 import { schoolRoomIsApproved } from '../../../../../../lib/school-pilot-authorization';
 import { NextResponse } from 'next/server';
-import { getAdminDb } from '../../../../../../lib/firebase-admin';
+import { getAdminDb } from '../../../../../../lib/host-storage';
 import { validateClassroomResponse } from '../../../../../../lib/school-classroom';
 import { applySchoolResponse, hashSchoolSecret, type SchoolClassRecord } from '../../../../../../lib/school-aggregate';
 

@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import QRCode from 'qrcode';
 import { publicCertificate } from '../../../lib/certificate-server';
-import { getAdminDb } from '../../../lib/firebase-admin';
+import { getAdminDb } from '../../../lib/host-storage';
 
 export const dynamic = 'force-dynamic';
 export const metadata: Metadata = { title: 'Certificate verification', robots: { index: false, follow: false, nocache: true } };

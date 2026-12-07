@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { authenticatedAdmin } from '../../../../lib/auth-session';
 import { certificationReadiness } from '../../../../lib/certification-server';
 import { countryProfiles, lockedCountryQueue } from '../../../../lib/countries';
-import { getAdminDb } from '../../../../lib/firebase-admin';
+import { getAdminDb } from '../../../../lib/host-storage';
 import { literacyMasterBankCandidates } from '../../../../lib/literacy-master-bank';
 import { launchReadiness } from '../../../../lib/launch-readiness';
 

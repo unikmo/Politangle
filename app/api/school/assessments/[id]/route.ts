@@ -32,7 +32,7 @@ export async function POST(req:Request,context:Context){
  const graded=responses.filter(x=>x?.correct!==null).length;
  const answerRef=row.ref.collection('answers').doc(codeHash);
  try {
-  await row.ref.firestore.runTransaction(async tx=>{
+  await row.ref.store.runTransaction(async tx=>{
    const [current,assessment]=await Promise.all([tx.get(answerRef),tx.get(row.ref)]);
    if(current.exists)throw new Error('DUPLICATE');
    if(!assessment.exists||expired(assessment.data()!)||assessment.data()?.status!=='active')throw new Error('CLOSED');

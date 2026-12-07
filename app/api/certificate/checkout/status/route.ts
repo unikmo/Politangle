@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { authenticatedCertificationUser } from '../../../../../lib/auth-session';
-import { getAdminDb } from '../../../../../lib/firebase-admin';
+import { getAdminDb } from '../../../../../lib/host-storage';
 
 export async function GET(request: Request) {
   const user = await authenticatedCertificationUser();

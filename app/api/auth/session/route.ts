@@ -1,56 +1,44 @@
 import { cookies } from 'next/headers';
 import { NextResponse } from 'next/server';
-import { AUTH_SESSION_COOKIE, AUTH_SESSION_MAX_AGE_SECONDS, authenticatedCertificationUser } from '../../../../lib/auth-session';
-import { getAdminAuth, getAdminDb } from '../../../../lib/firebase-admin';
-import { isConfiguredAdmin } from '../../../../lib/admin-access';
+import { AUTH_SESSION_COOKIE, AUTH_SESSION_MAX_AGE_SECONDS, authenticatedCertificationUser, certificationUser } from '../../../../lib/auth-session';
+import { allowAuth, authenticate, authMailConfigured, createSession, emailAddress, register, revokeSession, sameOrigin, sendAccountEmail, validPassword } from '../../../../lib/host-auth';
+import { getAdminDb } from '../../../../lib/host-storage';
 
 const noStore = { 'Cache-Control': 'no-store' };
-
+const cookie={httpOnly:true,secure:process.env.NODE_ENV==='production',sameSite:'lax' as const,path:'/'};
+function error(message:string,status:number){return NextResponse.json({error:message},{status,headers:noStore});}
 export async function GET() {
-  const user = await authenticatedCertificationUser();
-  return NextResponse.json({ authenticated: Boolean(user), user: user ? { emailVerified: user.emailVerified, certificationAgeConfirmed: user.certificationAgeConfirmed, isAdmin: user.isAdmin } : null }, { headers: noStore });
+  const user=await authenticatedCertificationUser();
+  return NextResponse.json({authenticated:Boolean(user),user:user?{emailVerified:user.emailVerified,certificationAgeConfirmed:user.certificationAgeConfirmed,isAdmin:user.isAdmin}:null},{headers:noStore});
 }
-
-export async function POST(request: Request) {
-  const origin = request.headers.get('origin');
-  if (origin && origin !== new URL(request.url).origin) {
-    return NextResponse.json({ error: 'Cross-site session creation is not allowed.' }, { status: 403, headers: noStore });
-  }
-  const input = await request.json().catch(() => ({})) as { idToken?: unknown; certificationAgeConfirmed?: unknown };
-  if (typeof input.idToken !== 'string' || input.idToken.length < 100) {
-    return NextResponse.json({ error: 'A valid Firebase ID token is required.' }, { status: 400, headers: noStore });
-  }
-  try {
-    const decoded = await getAdminAuth().verifyIdToken(input.idToken, true);
-    const expiresIn = AUTH_SESSION_MAX_AGE_SECONDS * 1000;
-    const session = await getAdminAuth().createSessionCookie(input.idToken, { expiresIn });
-    const now = new Date().toISOString();
-    const update: Record<string, unknown> = { updatedAt: now };
-    if (input.certificationAgeConfirmed === true) update.certificationAgeConfirmedAt = now;
-    const profileRef = getAdminDb().collection('certificationUsers').doc(decoded.uid);
-    await profileRef.set(update, { merge: true });
-    const profile = await profileRef.get();
-    const store = await cookies();
-    store.set(AUTH_SESSION_COOKIE, session, {
-      httpOnly: true,
-      secure: process.env.NODE_ENV === 'production',
-      sameSite: 'lax',
-      path: '/',
-      maxAge: AUTH_SESSION_MAX_AGE_SECONDS,
-    });
-    return NextResponse.json({
-      authenticated: true,
-      emailVerified: decoded.email_verified === true,
-      certificationAgeConfirmed: profile.data()?.certificationAgeConfirmedAt != null || profile.data()?.adultConfirmedAt != null,
-      isAdmin: isConfiguredAdmin(decoded),
-    }, { headers: noStore });
-  } catch {
-    return NextResponse.json({ error: 'The sign-in token could not be verified.' }, { status: 401, headers: noStore });
-  }
+export async function POST(request:Request) {
+  if(!sameOrigin(request))return error('Cross-site sign-in is not allowed.',403);
+  if(!authMailConfigured())return error('Account service is not configured.',503);
+  const input=await request.json().catch(()=>({})) as {mode?:unknown;email?:unknown;password?:unknown;certificationAgeConfirmed?:unknown}|null;
+  const email=emailAddress(input?.email), password=input?.password, mode=input?.mode;
+  if(!email||!validPassword(password)||(mode!=='create'&&mode!=='sign-in')) return error('Enter a valid email address and password.',400);
+  try{
+    if(!allowAuth(mode,email,mode==='create'?3:8))return error('Too many requests. Try again in a few minutes.',429);
+    const user=mode==='create'?await register(email,password):await authenticate(email,password);
+    if(!user)return error('Could not sign in or create an account. If you already have an account, try password reset.',401);
+    const profile=getAdminDb().collection('certificationUsers').doc(user.uid);
+    const now=new Date().toISOString();
+    await profile.set({updatedAt:now,...(input?.certificationAgeConfirmed===true?{certificationAgeConfirmedAt:now}:{})},{merge:true});
+    const {emailVerified,certificationAgeConfirmed,isAdmin}=await certificationUser(user);
+    const store=await cookies();
+    revokeSession(store.get(AUTH_SESSION_COOKIE)?.value);
+    store.set(AUTH_SESSION_COOKIE,createSession(user.uid,user.password),{...cookie,maxAge:AUTH_SESSION_MAX_AGE_SECONDS});
+    let verificationSent=false;
+    if(mode==='create') {
+      try {await sendAccountEmail(user,'verify');verificationSent=true;} catch {console.error('Politangle verification email delivery failed');}
+    }
+    return NextResponse.json({authenticated:true,emailVerified,certificationAgeConfirmed,isAdmin,verificationSent},{headers:noStore});
+  }catch{return error('Account service is temporarily unavailable.',503);}
 }
-
-export async function DELETE() {
-  const store = await cookies();
-  store.set(AUTH_SESSION_COOKIE, '', { httpOnly: true, secure: process.env.NODE_ENV === 'production', sameSite: 'lax', path: '/', maxAge: 0 });
-  return NextResponse.json({ authenticated: false }, { headers: noStore });
+export async function DELETE(request:Request) {
+  if(!sameOrigin(request))return error('Cross-site sign-out is not allowed.',403);
+  const store=await cookies();
+  revokeSession(store.get(AUTH_SESSION_COOKIE)?.value);
+  store.set(AUTH_SESSION_COOKIE,'',{...cookie,maxAge:0});
+  return NextResponse.json({authenticated:false},{headers:noStore});
 }

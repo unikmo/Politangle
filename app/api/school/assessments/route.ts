@@ -1,7 +1,7 @@
 import { cookies } from 'next/headers';
 import {schoolResultsPdf} from '../../../../lib/school-assessment-pdf';
 import { NextResponse } from 'next/server';
-import { getAdminDb } from '../../../../lib/firebase-admin';
+import { getAdminDb } from '../../../../lib/host-storage';
 import { SCHOOL_LICENSE_COOKIE,schoolLicenseAllowsSession } from '../../../../lib/school-license';
 import { resolveSchoolTeacherLicense } from '../../../../lib/school-license-server';
 import { ASSESSMENTS,createPaperCodes,makeAssessment,expired } from '../../../../lib/school-assessment';
@@ -36,7 +36,7 @@ export async function GET(req:Request) {
   const data=snap.data()!;
   if(data.teacherLicenseId!==access.documentId||data.schoolId!==access.record.schoolId)return error('Forbidden.',403);
   if(expired(data))return error('Assessment expired.',410);
-  const answers=await snap.ref.collection('answers').get();
+  const answers=await getAdminDb().collection(ASSESSMENTS).doc(id).collection('answers').get();
   const rows=answers.docs.map(d=>d.data()).sort((a,b)=>a.paperNumber.localeCompare(b.paperNumber));
   if(new URL(req.url).searchParams.get('format')==='pdf') {
    const pdf=schoolResultsPdf(data.title,id,rows as Parameters<typeof schoolResultsPdf>[2]);

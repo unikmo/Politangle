@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
-import { getAdminDb } from '../../../lib/firebase-db';
-import { FieldValue } from 'firebase-admin/firestore';
+import { getAdminDb } from '../../../lib/host-storage';
+import { FieldValue } from '../../../lib/host-storage';
 
 const quizzes=new Set(['believe-quick','believe-full','classify','understand','populism','middle-class-trap','latino-quick','latino-full']);
 const ages=new Set(['junior','youth','adult','unspecified']);

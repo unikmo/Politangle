@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { authenticatedCertificationUser } from '../../../../lib/auth-session';
 import { attemptAvailability, certificationReadiness } from '../../../../lib/certification-server';
-import { getAdminDb } from '../../../../lib/firebase-admin';
+import { getAdminDb } from '../../../../lib/host-storage';
 
 export async function GET() {
   const readiness = certificationReadiness();

@@ -54,25 +54,6 @@ const copy: Record<Locale, Copy> = {
   },
 };
 
-async function firebasePassword(endpoint: 'signUp' | 'signInWithPassword', email: string, password: string) {
-  const key = process.env.NEXT_PUBLIC_FIREBASE_API_KEY;
-  if (!key) throw new Error('Registration is not configured on this deployment yet.');
-  const response = await fetch(`https://identitytoolkit.googleapis.com/v1/accounts:${endpoint}?key=${encodeURIComponent(key)}`, {
-    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email, password, returnSecureToken: true }),
-  });
-  const data = await response.json();
-  if (!response.ok || typeof data.idToken !== 'string') throw new Error(data.error?.message?.replaceAll('_', ' ') ?? 'Authentication failed.');
-  return data.idToken as string;
-}
-
-async function sendVerificationEmail(idToken: string) {
-  const key = process.env.NEXT_PUBLIC_FIREBASE_API_KEY;
-  if (!key) return;
-  await fetch(`https://identitytoolkit.googleapis.com/v1/accounts:sendOobCode?key=${encodeURIComponent(key)}`, {
-    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ requestType: 'VERIFY_EMAIL', idToken }),
-  });
-}
-
 export default function AccountClient() {
   const { locale } = useLocale();
   const c = copy[locale];
@@ -82,15 +63,25 @@ export default function AccountClient() {
   const [busy, setBusy] = useState(false);
   const [certificates, setCertificates] = useState<Certificate[]>([]);
   const [returnPath, setReturnPath] = useState('');
+  const [actionLink, setActionLink] = useState<{purpose:'verify'|'reset';token:string}|null>(null);
   const [repeatReason, setRepeatReason] = useState(false);
   const [certificationMode, setCertificationMode] = useState(false);
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
+    const fragment = new URLSearchParams(window.location.hash.slice(1));
+    for (const purpose of ['verify','reset'] as const) {
+      const token=fragment.get(purpose);
+      if (token && /^[A-Za-z0-9_-]{43}$/.test(token)) {
+        setActionLink({purpose,token});
+        window.history.replaceState(null,'',window.location.pathname+window.location.search);
+        break;
+      }
+    }
     const requestedMode = params.get('mode');
     if (requestedMode === 'sign-in' || requestedMode === 'create') setMode(requestedMode);
     const requested = params.get('return') ?? '';
-    if (requested.startsWith('/') && !requested.startsWith('//')) setReturnPath(requested);
+    if (/^\/(?![\/\\])/.test(requested) && !requested.includes('\\')) setReturnPath(requested);
     setRepeatReason(params.get('reason') === 'repeat');
     setCertificationMode(params.get('certification') === '1');
     fetch('/api/auth/session', { cache: 'no-store' })
@@ -113,17 +104,15 @@ export default function AccountClient() {
     const certificationAgeConfirmed = form.get('certificationAge') === 'on';
     try {
       if (certificationMode && !certificationAgeConfirmed) throw new Error(c.certificationCheck);
-      const idToken = await firebasePassword(mode === 'create' ? 'signUp' : 'signInWithPassword', email, password);
-      if (mode === 'create') await sendVerificationEmail(idToken);
       const response = await fetch('/api/auth/session', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ idToken, certificationAgeConfirmed: certificationMode && certificationAgeConfirmed }),
+        body: JSON.stringify({ mode, email, password, certificationAgeConfirmed: certificationMode && certificationAgeConfirmed }),
       });
       const data = await response.json();
       if (!response.ok) throw new Error(data.error ?? 'Could not start a secure session.');
       setSession({ authenticated: true, user: { emailVerified: data.emailVerified === true, certificationAgeConfirmed: data.certificationAgeConfirmed === true, isAdmin: data.isAdmin === true } });
       await loadSummary();
-      setMessage(mode === 'create' ? c.accountCreated : c.signedIn);
+      setMessage(mode === 'create' ? (data.verificationSent ? c.accountCreated : 'Account created. Verification email was not sent. Use the resend button to try again.') : c.signedIn);
       if (returnPath) window.location.assign(returnPath);
     } catch (error) {
       setMessage(error instanceof Error ? error.message : 'Authentication failed.');
@@ -131,7 +120,7 @@ export default function AccountClient() {
   }
 
   async function signOut() {
-    await fetch('/api/auth/session', { method: 'DELETE' });
+    await fetch('/api/auth/session', { method: 'DELETE', headers: { 'Content-Type': 'application/json' } });
     setSession({ authenticated: false }); setMessage(c.signedOut);
   }
 
@@ -150,8 +139,36 @@ export default function AccountClient() {
     const email = window.prompt(`${c.email}:`)?.trim();
     if (!email) return;
     setBusy(true);
-    await fetch('/api/auth/password-reset', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email }) });
-    setMessage(c.resetSent); setBusy(false);
+    try {
+      const response=await fetch('/api/auth/password-reset',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email})});
+      setMessage(response.ok ? c.resetSent : 'Password reset is temporarily unavailable.');
+    } catch {setMessage('Password reset is temporarily unavailable.');}
+    finally {setBusy(false);}
+  }
+  async function resendVerification(){
+    setBusy(true);
+    try {
+      const response=await fetch('/api/auth/verify',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'});
+      setMessage(response.ok?'Verification request accepted. Check your email.':'Could not send verification email. Try again later.');
+    } catch {setMessage('Could not send verification email. Try again later.');}
+    finally {setBusy(false);}
+  }
+  async function confirmAction(event:FormEvent<HTMLFormElement>){
+    event.preventDefault();
+    if(!actionLink)return;
+    const password=new FormData(event.currentTarget).get('newPassword');
+    setBusy(true);
+    try {
+      const response=await fetch(actionLink.purpose==='verify'?'/api/auth/verify':'/api/auth/password-reset',{
+        method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token:actionLink.token,password}),
+      });
+      if(!response.ok){setMessage('This link is invalid or has expired. Request a new link.');return;}
+      if(actionLink.purpose==='reset'){setSession({authenticated:false});setMode('sign-in');}
+      else {const response=await fetch('/api/auth/session',{cache:'no-store'});if(response.ok)setSession(await response.json());}
+      setMessage(actionLink.purpose==='verify'?'Email verified.':'Password changed. Sign in with your new password.');
+      setActionLink(null);
+    }catch{setMessage('Account service unavailable. Try again.');}
+    finally{setBusy(false);}
   }
 
   return <main className="home account-page">
@@ -165,12 +182,17 @@ export default function AccountClient() {
 
       <article className="account-card">
         <p className="p-kicker">{c.secure}</p>
-        {session?.authenticated ? <>
+        {actionLink ? <form className="account-form" onSubmit={confirmAction}>
+          {actionLink.purpose==='reset' && <label><span>New password</span><input name="newPassword" type="password" autoComplete="new-password" minLength={8} required /></label>}
+          <button type="submit" className="p-button account-button" disabled={busy}>{actionLink.purpose==='verify'?'Verify email':'Set new password'}</button>
+          <button type="button" className="account-link-button" onClick={()=>setActionLink(null)}>{c.continue}</button>
+        </form> : session?.authenticated ? <>
           <h2>{c.title}</h2>
           <div className="account-status">
             <span>{c.verified}</span><strong>{session.user?.emailVerified ? c.yes : c.notYet}</strong>
             <span>{c.adult}</span><strong>{session.user?.certificationAgeConfirmed ? c.yes : c.notYet}</strong>
           </div>
+          {!session.user?.emailVerified && <button className="account-link-button" type="button" disabled={busy} onClick={resendVerification}>Resend verification email</button>}
           {certificationMode && !session.user?.certificationAgeConfirmed && <>
             <p className="account-note">{c.certificationNote}</p>
             <button className="p-button account-button" disabled={busy} type="button" onClick={confirmCertificationAge}>{busy ? c.wait : c.confirmCertificationAge}</button>

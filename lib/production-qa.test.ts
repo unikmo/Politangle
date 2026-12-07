@@ -54,9 +54,9 @@ test('localized country pages publish canonical and hreflang alternates', () => 
 
 test('cross-site state-changing requests are rejected', () => {
   assert.match(quickComplete, /Cross-site request is not allowed/);
-  assert.match(authSession, /Cross-site session creation is not allowed/);
+  assert.match(authSession, /Cross-site sign-in is not allowed/);
   assert.match(quickComplete, /origin !== new URL\(request\.url\)\.origin/);
-  assert.match(authSession, /origin !== new URL\(request\.url\)\.origin/);
+  assert.match(authSession, /!sameOrigin\(request\)/);
 });
 
 test('built-app QA checks all country routes, admin protection and certification gates', () => {

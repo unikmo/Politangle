@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { authenticatedCertificationUser } from '../../../../lib/auth-session';
 import { certificatePrice, getStripeClient, stripeIntegrationIdentifier } from '../../../../lib/stripe-server';
-import { getAdminDb } from '../../../../lib/firebase-admin';
+import { getAdminDb } from '../../../../lib/host-storage';
 
 function cleanName(value: unknown) {
   if (typeof value !== 'string') return '';

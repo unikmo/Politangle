@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { authenticatedAdmin } from '../../../../lib/auth-session';
-import { getAdminDb } from '../../../../lib/firebase-db';
+import { getAdminDb } from '../../../../lib/host-storage';
 
 export async function GET() {
  if (!await authenticatedAdmin()) return NextResponse.json({error:'ADMIN_REQUIRED'},{status:403});

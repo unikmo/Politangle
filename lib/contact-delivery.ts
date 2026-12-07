@@ -1,30 +1,18 @@
 import { createHmac } from 'node:crypto';
-import nodemailer from 'nodemailer';
-import { getAdminDb } from './firebase-db';
+import { hostMailConfig, hostMailTransport, validEmail } from './host-mail';
+import { getAdminDb } from './host-storage';
 import type { ContactEnquiry } from './contact';
 
-// These variables are server-only. Never use NEXT_PUBLIC_ for delivery settings.
-function config() {
-  return {
-    user:(process.env.CONTACT_SMTP_USER || process.env.CONTACT_GMAIL_USER)?.trim() || '',
-    host:process.env.CONTACT_SMTP_HOST || 'smtp.gmail.com',
-    port:Number(process.env.CONTACT_SMTP_PORT || 465),
-    password:process.env.CONTACT_SMTP_PASSWORD || process.env.CONTACT_GMAIL_APP_PASSWORD?.replace(/\s/g,'') || '',
-    to:process.env.CONTACT_TO_EMAIL?.trim() || '',
-  };
-}
-const validEmail=(value:string)=>/^[^\s@<>\r\n]+@[^\s@<>\r\n]+\.[^\s@<>\r\n]+$/.test(value);
+function destination() {return process.env.CONTACT_TO_EMAIL?.trim()||'';}
 export function contactConfigured() {
-  const c=config();
-  return validEmail(c.user) && validEmail(c.to) && !!c.password;
+  return Boolean(hostMailConfig() && validEmail(destination()));
 }
 
 export async function allowContact(request:Request) {
-  const c=config();
   // On Vercel this header is supplied by the platform, rather than a client-supplied chain.
   // Other deployments use one shared bucket unless a trusted proxy is configured.
   const ip=process.env.VERCEL==='1' ? request.headers.get('x-vercel-forwarded-for')?.split(',')[0].trim() || 'unknown' : 'shared';
-  const identity=createHmac('sha256',c.password).update('contact-rate-v1\0'+ip).digest('hex');
+  const identity=createHmac('sha256',process.env.CONTACT_RATE_SECRET || 'politangle-shared-contact-limit').update('contact-rate-v1\0'+ip).digest('hex');
   const now=Date.now(), hour=Math.floor(now/3600000), day=Math.floor(now/86400000);
   const db=getAdminDb();
   const perSource=db.collection('contactRateLimits').doc(`source-${identity}`);
@@ -43,18 +31,15 @@ export async function allowContact(request:Request) {
 }
 
 export async function deliverContact(enquiry:ContactEnquiry) {
-  const c=config();
-  const transport=nodemailer.createTransport({
-    host:c.host,port:c.port,secure:c.port===465,
-    auth:{user:c.user,pass:c.password},
-    connectionTimeout:10000,greetingTimeout:10000,socketTimeout:15000,
-    disableFileAccess:true,disableUrlAccess:true,
-  });
+  const c=hostMailConfig();
+  const to=destination();
+  if(!c||!validEmail(to))throw new Error('Contact email is not configured');
+  const transport=hostMailTransport(c);
   // Send only to the fixed private inbox; visitor input can never choose a recipient.
   // No autoresponse: the form cannot be used to email third parties.
   const result=await transport.sendMail({
     from:{name:'Politangle contact form',address:c.user},
-    to:c.to, replyTo:{name:enquiry.name,address:enquiry.email},
+    to, replyTo:{name:enquiry.name,address:enquiry.email},
     subject:`Politangle enquiry: ${enquiry.subject}`,
     text:`Name: ${enquiry.name}\nReply address: ${enquiry.email}\nLanguage: ${enquiry.locale}\nTopic: ${enquiry.subject}\n\n${enquiry.message}`,
   });

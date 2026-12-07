@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { authenticatedCertificationUser } from '../../../../../../lib/auth-session';
 import { scoreCertifiedAnswers } from '../../../../../../lib/certification-server';
-import { getAdminDb } from '../../../../../../lib/firebase-admin';
+import { getAdminDb } from '../../../../../../lib/host-storage';
 
 export async function POST(request: Request, context: { params: Promise<{ attemptId: string }> }) {
   const origin = request.headers.get('origin');

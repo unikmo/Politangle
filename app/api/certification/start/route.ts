@@ -2,7 +2,7 @@ import { randomBytes } from 'node:crypto';
 import { NextResponse } from 'next/server';
 import { authenticatedCertificationUser } from '../../../../lib/auth-session';
 import { certificationReadiness, createCertifiedPlans, newAttemptId, publicCertifiedQuestion } from '../../../../lib/certification-server';
-import { getAdminDb } from '../../../../lib/firebase-admin';
+import { getAdminDb } from '../../../../lib/host-storage';
 import { literacyMasterBankCandidates } from '../../../../lib/literacy-master-bank';
 
 export async function POST(request: Request) {

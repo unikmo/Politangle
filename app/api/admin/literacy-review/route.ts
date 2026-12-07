@@ -3,7 +3,7 @@ import { authenticatedAdmin } from '../../../../lib/auth-session';
 import { buildEditorialReviewLedger } from '../../../../lib/literacy-editorial-review';
 import { LITERACY_MASTER_BANK_VERSION } from '../../../../lib/literacy-bank-schema';
 import { literacyMasterBankCandidates } from '../../../../lib/literacy-master-bank';
-import { getAdminDb } from '../../../../lib/firebase-admin';
+import { getAdminDb } from '../../../../lib/host-storage';
 
 const decisions = new Set(['approve', 'revise', 'replace', 'hold']);
 

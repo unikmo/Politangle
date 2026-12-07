@@ -4,10 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "verify:engine": "tsx --test lib/*.test.ts",
-    "verify:firebase": "node scripts/verify-firebase.mjs",
-    "school:provision-license-pack": "tsx scripts/provision-school-license-pack.ts",
-    "prebuild": "npm run verify:engine && npm run verify:firebase",
+    "verify:engine": "node --import tsx --test lib/*.test.ts",
+    "school:provision-license-pack": "node --import tsx scripts/provision-school-license-pack.ts",
+    "prebuild": "npm run verify:engine",
     "build": "next build",
     "vercel-build": "npm run build",
     "start": "next start",
@@ -20,7 +19,6 @@
     "@types/qrcode": "1.5.6",
     "@types/react": "19.1.1",
     "@types/react-dom": "19.1.1",
-    "firebase-admin": "14.5.1",
     "next": "15.5.29",
     "nodemailer": "10.3.1",
     "qrcode": "1.5.4",
@@ -32,5 +30,8 @@
   },
   "overrides": {
     "postcss": "8.5.34"
+  },
+  "engines": {
+    "node": ">=24"
   }
 }

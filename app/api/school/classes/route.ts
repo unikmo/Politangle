@@ -1,7 +1,7 @@
 import { randomBytes, randomInt } from 'node:crypto';
 import { cookies } from 'next/headers';
 import { NextResponse } from 'next/server';
-import { getAdminDb } from '../../../../lib/firebase-admin';
+import { getAdminDb } from '../../../../lib/host-storage';
 import { buildClassroomActivity, defaultClassroomActivity } from '../../../../lib/school-classroom';
 import { createSchoolClassRecord, hashSchoolSecret } from '../../../../lib/school-aggregate';
 import {

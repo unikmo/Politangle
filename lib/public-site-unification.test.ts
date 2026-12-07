@@ -78,8 +78,8 @@ test('legal pages identify PlanetHike as operator but remain blocked on final le
   assert.match(infoPages, /PlanetHike OÜ/);
   assert.match(infoPages, /Järvevana tee 9, 11314 Tallinn, Estonia/);
   assert.match(infoPages, /REQUIRES VERIFIED CONTACT/);
-  assert.match(infoPages, /Netlify/);
-  assert.match(infoPages, /Google Firebase/);
+  assert.match(infoPages, /Host Europe/);
+  assert.doesNotMatch(infoPages, /Google Firebase/);
   assert.match(infoPages, /Stripe/);
   assert.doesNotMatch(infoPages, /odr-platform|ec\.europa\.eu\/consumers\/odr/i);
 });
