@@ -274,3 +274,5 @@ main.engine-page:not(.school-page):not(.school-projector-page) .engine-statement
 .p-nav .p-account-separator{color:#675a50;user-select:none}
 .p-footer.site-footer nav.p-footer-groups{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:900px){.p-nav .p-account-separator{display:none}.p-footer.site-footer nav.p-footer-groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.paradox-details{margin-top:16px;border-top:1px solid #e7ded8;padding-top:12px}.paradox-details summary{cursor:pointer;font-weight:700;color:#713018;min-height:44px;padding:8px 0}.paradox-vote-scroll{overflow-x:auto}.paradox-vote{width:100%;border-collapse:collapse;font-size:14px}.paradox-vote caption{text-align:left;font-weight:700;margin-bottom:8px}.paradox-vote th,.paradox-vote td{padding:8px;text-align:left;border-bottom:1px solid #e8ded6}.paradox-vote td{text-align:center}.paradox-measure-note{font-size:.88rem;color:#484848}

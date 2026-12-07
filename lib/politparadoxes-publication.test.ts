@@ -9,7 +9,8 @@ test('full public research release contains every original ID and protected inve
   assert.equal(paradoxes.filter(p=>p.country==='France-Afrique').length,100);
   assert.ok(paradoxes.every(p=>p.evidenceNote.startsWith('Research article:')&&p.sources.length>0));
   assert.equal(createHash('sha256').update(JSON.stringify(paradoxes)).digest('hex'), '26b9672ed3ee9cef407851b08c398adf298b8a055703711b1808d50bb20e1cfe');
-  assert.match(readFileSync('app/politparadoxes/page.tsx','utf8'), /p\.evidenceNote/);
+  assert.doesNotMatch(readFileSync('app/politparadoxes/page.tsx','utf8'), /p\.evidenceNote|Research draft/);
+  assert.match(readFileSync('app/politparadoxes/page.tsx','utf8'), /<details className="paradox-details">/);
 });
 test('public projection contains only reader-facing fields',()=>{
   for(const p of paradoxes) assert.deepEqual(Object.keys(p).sort(), ['context','country','evidenceNote','facts','id','sources','thesis','title','topic']);
