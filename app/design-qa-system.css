@@ -289,3 +289,16 @@ main.engine-page:not(.school-page):not(.school-projector-page) .engine-statement
 .paradox-headline-button:hover{background:#fff3ec}.paradox-headline-button:focus-visible{outline:3px solid #000;outline-offset:3px}
 .paradox-expanded{padding:0 20px 20px;border-top:1px solid #eee3da}.paradox-expanded[hidden]{display:none}
 @media(max-width:600px){.paradox-headline-button{padding:14px;gap:10px}.paradox-headline-action{font-size:0}.paradox-headline-action>span{font-size:1.5rem}.paradox-expanded{padding:0 14px 14px}}
+
+/* Compact central editorial column and consistent preview in every row. */
+.home.paradox-page .paradox-shell>.p-shell{width:min(1000px,calc(100% - 40px));margin-inline:auto}
+.paradox-page .paradox-headline-button{padding:16px 20px;align-items:flex-start}
+.paradox-page .paradox-headline-button .paradox-preview{font-size:.92rem;font-weight:400;line-height:1.45;color:#514943;display:block;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.paradox-page .paradox-headline-action{align-self:center}
+.paradox-page .paradox-expanded{padding:18px 22px 24px;line-height:1.6}
+.paradox-page .paradox-expanded h3{margin:18px 0 6px;font-size:1.05rem}
+.paradox-page .paradox-expanded p{margin:6px 0 12px}
+.paradox-party,.paradox-vote th[scope=row]{font-weight:800;color:#252525}
+.paradox-conclusion{border-left:4px solid var(--p-orange);padding:10px 14px;background:#fff3ec}
+.paradox-page .paradox-controls{flex-wrap:wrap;gap:10px;align-items:end}
+@media(max-width:600px){.home.paradox-page .paradox-shell>.p-shell{width:calc(100% - 24px)}.paradox-page .paradox-headline-button{padding:12px}.paradox-page .paradox-expanded{padding:14px}.paradox-page .paradox-headline-button .paradox-preview{-webkit-line-clamp:3}}
