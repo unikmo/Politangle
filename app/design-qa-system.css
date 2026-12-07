@@ -276,3 +276,16 @@ main.engine-page:not(.school-page):not(.school-projector-page) .engine-statement
 @media(max-width:900px){.p-nav .p-account-separator{display:none}.p-footer.site-footer nav.p-footer-groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 .paradox-details{margin-top:16px;border-top:1px solid #e7ded8;padding-top:12px}.paradox-details summary{cursor:pointer;font-weight:700;color:#713018;min-height:44px;padding:8px 0}.paradox-vote-scroll{overflow-x:auto}.paradox-vote{width:100%;border-collapse:collapse;font-size:14px}.paradox-vote caption{text-align:left;font-weight:700;margin-bottom:8px}.paradox-vote th,.paradox-vote td{padding:8px;text-align:left;border-bottom:1px solid #e8ded6}.paradox-vote td{text-align:center}.paradox-measure-note{font-size:.88rem;color:#484848}
+
+/* Headline-first feed: one article open at a time; no evidence or body text in collapsed rows. */
+.paradox-page .paradox-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.paradox-page .paradox-card{padding:0;min-width:0;grid-column:auto}
+.paradox-page .paradox-card .paradox-headline{margin:0;font:inherit}
+.paradox-headline-button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;padding:16px 20px;min-height:64px;background:#fff;color:#252525;border:0;border-radius:12px;text-align:left;font:inherit;cursor:pointer}
+.paradox-headline-button>span:first-child{min-width:0;display:grid;gap:4px}
+.paradox-headline-button small{font-size:.75rem;color:#61534c;line-height:1.3}
+.paradox-headline-button strong{font-size:clamp(1rem,1.7vw,1.25rem);line-height:1.35;overflow-wrap:anywhere}
+.paradox-headline-action{flex-shrink:0;font-size:.8rem;font-weight:650;color:#713018}
+.paradox-headline-button:hover{background:#fff3ec}.paradox-headline-button:focus-visible{outline:3px solid #000;outline-offset:3px}
+.paradox-expanded{padding:0 20px 20px;border-top:1px solid #eee3da}.paradox-expanded[hidden]{display:none}
+@media(max-width:600px){.paradox-headline-button{padding:14px;gap:10px}.paradox-headline-action{font-size:0}.paradox-headline-action>span{font-size:1.5rem}.paradox-expanded{padding:0 14px 14px}}
