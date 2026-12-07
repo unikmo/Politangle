@@ -266,11 +266,11 @@ main.engine-page:not(.school-page):not(.school-projector-page) .engine-statement
 .p-nav nav.p-nav-main a.paradox-nav,.home .p-nav nav.p-nav-main a.paradox-nav,
 .p-nav nav.p-nav-main a.paradox-nav:is(:hover,:focus-visible,:active),
 .home .p-nav nav.p-nav-main a.paradox-nav:is(:hover,:focus-visible,:active){
-  background:var(--p-orange);color:#171717;opacity:1;text-decoration:none;
+  background:var(--p-orange);color:#000000;opacity:1;text-decoration:none;
 }
 .p-nav nav.p-nav-main a.paradox-nav:is(:hover,:focus-visible),
-.home .p-nav nav.p-nav-main a.paradox-nav:is(:hover,:focus-visible){box-shadow:inset 0 0 0 2px #171717}
-.p-nav nav.p-nav-main a.paradox-nav:focus-visible{outline:2px solid #171717;outline-offset:3px}
+.home .p-nav nav.p-nav-main a.paradox-nav:is(:hover,:focus-visible){box-shadow:inset 0 0 0 2px #000000}
+.p-nav nav.p-nav-main a.paradox-nav:focus-visible{outline:2px solid #000000;outline-offset:3px}
 .p-nav .p-account-separator{color:#675a50;user-select:none}
 .p-footer.site-footer nav.p-footer-groups{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:900px){.p-nav .p-account-separator{display:none}.p-footer.site-footer nav.p-footer-groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
