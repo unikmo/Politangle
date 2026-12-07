@@ -11,7 +11,9 @@
     "build": "next build",
     "vercel-build": "npm run build",
     "start": "next start",
-    "verify:release": "node scripts/release-smoke.mjs"
+    "verify:release": "node scripts/release-smoke.mjs",
+    "build:cloudflare": "npm install --no-save --include=dev --no-audit --no-fund @opennextjs/cloudflare@1.20.20 wrangler@4.171.0 && opennextjs-cloudflare build",
+    "deploy:cloudflare": "opennextjs-cloudflare deploy"
   },
   "dependencies": {
     "@types/node": "20.17.6",

@@ -11,3 +11,6 @@ out/
 *service-account*.json
 *firebase-adminsdk*.json
 .DS_Store
+.open-next/
+.wrangler/
+.dev.vars*
