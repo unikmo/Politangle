@@ -255,3 +255,22 @@ main.engine-page:not(.school-page):not(.school-projector-page) .quick-scale-key{
 .paradox-shell :focus-visible{outline:3px solid #111;outline-offset:3px}
 .p-nav .p-nav-main a.paradox-nav{background:#b83d17;color:#fff;padding:10px 13px;border-radius:8px}
 @media(max-width:700px){.paradox-grid{grid-template-columns:1fr}.paradox-controls label{width:100%}}
+
+/* Unified brand orange: exact existing quiz-directory fallback colour. */
+:root{--p-orange:#d84d20;--fresh-orange:var(--p-orange);--fresh-orange-strong:var(--p-orange);--elite-orange:var(--p-orange);--elite-orange-bright:var(--p-orange);--elite-orange-deep:var(--p-orange);--elite-blue:var(--p-orange);--elite-blue-deep:var(--p-orange)}
+.home{--brand-orange:var(--p-orange);--brand-orange-deep:var(--p-orange);--teal:var(--p-orange)}
+.home .p-hero,.home .p-dark-section,.info-page:not(.info-page-contact) .info-hero,.school-public-hero,.quizzes-hero,.paradox-page .paradox-shell,.home.quizzes-page .quiz-directory{background:var(--p-orange)}
+main.engine-page:not(.school-page):not(.school-projector-page) .engine-statement{background:var(--p-orange)}
+/* Dark lettering on the reference orange meets normal-text contrast; hover
+   maintains the same brand hue and uses an inset outline instead of a colour shift. */
+.p-nav nav.p-nav-main a.paradox-nav,.home .p-nav nav.p-nav-main a.paradox-nav,
+.p-nav nav.p-nav-main a.paradox-nav:is(:hover,:focus-visible,:active),
+.home .p-nav nav.p-nav-main a.paradox-nav:is(:hover,:focus-visible,:active){
+  background:var(--p-orange);color:#171717;opacity:1;text-decoration:none;
+}
+.p-nav nav.p-nav-main a.paradox-nav:is(:hover,:focus-visible),
+.home .p-nav nav.p-nav-main a.paradox-nav:is(:hover,:focus-visible){box-shadow:inset 0 0 0 2px #171717}
+.p-nav nav.p-nav-main a.paradox-nav:focus-visible{outline:2px solid #171717;outline-offset:3px}
+.p-nav .p-account-separator{color:#675a50;user-select:none}
+.p-footer.site-footer nav.p-footer-groups{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.p-nav .p-account-separator{display:none}.p-footer.site-footer nav.p-footer-groups{grid-template-columns:repeat(2,minmax(0,1fr))}}

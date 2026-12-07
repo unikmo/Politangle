@@ -87,6 +87,8 @@ export default function AccountClient() {
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
+    const requestedMode = params.get('mode');
+    if (requestedMode === 'sign-in' || requestedMode === 'create') setMode(requestedMode);
     const requested = params.get('return') ?? '';
     if (requested.startsWith('/') && !requested.startsWith('//')) setReturnPath(requested);
     setRepeatReason(params.get('reason') === 'repeat');

@@ -18,7 +18,8 @@ type ChromeCopy = {
   countries: string;
   guides: string;
   account: string;
-  start: string;
+  register: string;
+  explore: string;
   practice: string;
   validation: string;
   privacy: string;
@@ -31,27 +32,27 @@ type ChromeCopy = {
 const copy: Record<Locale, ChromeCopy> = {
   en: {
     method: 'Method', learn: 'Learn', guides: 'Guides', quizzes: 'Quizzes', countries: 'Countries', schools: 'For schools', about: 'About',
-    account: 'Sign in', start: 'Surprise yourself', practice: 'Practice', validation: 'Validation',
+    account: 'Sign in', register: 'Register', explore: 'Explore', practice: 'Practice', validation: 'Validation',
     privacy: 'Privacy', imprint: 'Imprint', terms: 'Terms', contact: 'Contact', faq: 'FAQ',
   },
   de: {
     method: 'So funktioniert’s', learn: 'Wissen', guides: 'Themen', quizzes: 'Quizze', countries: 'Länder', schools: 'Für Schulen', about: 'Über Politangle',
-    account: 'Anmelden', start: 'Überrasche dich', practice: 'Wissen testen', validation: 'Qualität und Grenzen',
+    account: 'Anmelden', register: 'Registrieren', explore: 'Entdecken', practice: 'Wissen testen', validation: 'Qualität und Grenzen',
     privacy: 'Datenschutz', imprint: 'Impressum', terms: 'Nutzungsbedingungen', contact: 'Kontakt', faq: 'FAQ',
   },
   es: {
     method: 'Método', learn: 'Aprender', guides: 'Guías', quizzes: 'Quizzes', countries: 'Países', schools: 'Para centros', about: 'Acerca de',
-    account: 'Iniciar sesión', start: 'Sorpréndete', practice: 'Práctica', validation: 'Validación',
+    account: 'Iniciar sesión', register: 'Registrarse', explore: 'Explorar', practice: 'Práctica', validation: 'Validación',
     privacy: 'Privacidad', imprint: 'Aviso legal', terms: 'Condiciones', contact: 'Contacto', faq: 'Preguntas frecuentes',
   },
   fr: {
     method: 'Comment ça marche', learn: 'Comprendre', guides: 'Guides', quizzes: 'Quiz', countries: 'Pays', schools: 'Écoles', about: 'À propos',
-    account: 'Se connecter', start: 'Surprends-toi', practice: 'S’entraîner', validation: 'Qualité et limites',
+    account: 'Se connecter', register: 'S’inscrire', explore: 'Découvrir', practice: 'S’entraîner', validation: 'Qualité et limites',
     privacy: 'Vie privée', imprint: 'Mentions légales', terms: 'Conditions', contact: 'Contact', faq: 'FAQ',
   },
   'pt-br': {
     method: 'Método', learn: 'Aprender', guides: 'Guias', quizzes: 'Quizzes', countries: 'Países', schools: 'Para escolas', about: 'Sobre',
-    account: 'Entrar', start: 'Surpreenda-se', practice: 'Praticar', validation: 'Validação',
+    account: 'Entrar', register: 'Cadastrar-se', explore: 'Explorar', practice: 'Praticar', validation: 'Validação',
     privacy: 'Privacidade', imprint: 'Informações legais', terms: 'Termos', contact: 'Contato', faq: 'Perguntas frequentes',
   },
 };
@@ -71,21 +72,18 @@ export function SiteHeader() {
     <header className="p-nav">
       <Link className="p-brand" href={href('/')}><Mark/><span>Politangle</span></Link>
       <nav id="politangle-primary-nav" className={mobileMenuOpen ? 'p-nav-main is-open' : 'p-nav-main'} aria-label="Primary navigation" onClick={() => setMobileMenuOpen(false)} onKeyDown={(event) => { if (event.key === 'Escape') setMobileMenuOpen(false); }}>
-        <Link href={href('/learn')}>{c.learn}</Link>
-        <Link href={href('/method')}>{c.method}</Link>
-        <Link href={href('/guides')}>{c.guides}</Link>
         <Link href={href('/quizzes')}>{c.quizzes}</Link>
-        <Link href={href('/countries')}>{c.countries}</Link>
         <Link href={href('/school')}>{c.schools}</Link>
         <Link className="p-button compact paradox-nav" href={href('/politparadoxes')}>PolitParadoxes <Arrow/></Link>
-        <Link className="p-mobile-nav-link" href={href('/account')}>{c.account}</Link>
-        <Link className="p-mobile-nav-link p-mobile-nav-start" href={href('/quizzes?select=believe')}>{c.start} →</Link>
+        <a className="p-mobile-nav-link" href={href('/account?mode=sign-in')}>{c.account}</a>
+        <a className="p-mobile-nav-link" href={href('/account?mode=create')}>{c.register}</a>
       </nav>
       <div className="p-nav-actions">
         <LanguageSelector/>
         <button type="button" className="p-mobile-nav-toggle" aria-controls="politangle-primary-nav" aria-expanded={mobileMenuOpen} aria-label={mobileMenuOpen ? menuLabels[locale][1] : menuLabels[locale][0]} onClick={() => setMobileMenuOpen((open) => !open)}><span aria-hidden="true">{mobileMenuOpen ? '×' : '☰'}</span></button>
-        <Link className="p-account-link" href={href('/account')}>{c.account}</Link>
-        <Link className="p-account-link" href={href('/quizzes?select=believe')}>{c.start} <Arrow/></Link>
+        <a className="p-account-link" href={href('/account?mode=sign-in')}>{c.account}</a>
+        <span className="p-account-separator" aria-hidden="true">|</span>
+        <a className="p-account-link" href={href('/account?mode=create')}>{c.register}</a>
       </div>
     </header>
   );
@@ -103,6 +101,13 @@ export function SiteFooter() {
     <footer className="p-footer p-shell site-footer">
       <Link className="p-brand" href={href('/')}><Mark/><span><b>Politangle</b><small>politangle.org</small></span></Link>
       <nav className="p-footer-groups" aria-label={locale === 'de' ? 'Informationen und Rechtliches' : locale === 'fr' ? 'Informations et mentions légales' : locale === 'es' ? 'Información y aspectos legales' : locale === 'pt-br' ? 'Informações e assuntos legais' : 'Information and legal'}>
+        <div className="p-footer-group">
+          <h2>{c.explore}</h2>
+          <Link href={href('/learn')}>{c.learn}</Link>
+          <Link href={href('/method')}>{c.method}</Link>
+          <Link href={href('/guides')}>{c.guides}</Link>
+          <Link href={href('/countries')}>{c.countries}</Link>
+        </div>
         <div className="p-footer-group">
           <h2>{locale === 'de' ? 'Hilfe & Kontakt' : locale === 'fr' ? 'Aide et contact' : locale === 'es' ? 'Ayuda y contacto' : locale === 'pt-br' ? 'Ajuda e contato' : 'Help & contact'}</h2>
           <Link href={href('/faq')}>{c.faq}</Link>
