@@ -302,3 +302,7 @@ main.engine-page:not(.school-page):not(.school-projector-page) .engine-statement
 .paradox-conclusion{border-left:4px solid var(--p-orange);padding:10px 14px;background:#fff3ec}
 .paradox-page .paradox-controls{flex-wrap:wrap;gap:10px;align-items:end}
 @media(max-width:600px){.home.paradox-page .paradox-shell>.p-shell{width:calc(100% - 24px)}.paradox-page .paradox-headline-button{padding:12px}.paradox-page .paradox-expanded{padding:14px}.paradox-page .paradox-headline-button .paradox-preview{-webkit-line-clamp:3}}
+
+.paradox-page .france-afrique-context{margin-bottom:16px;border:1px solid #eee3da}
+.paradox-page .france-afrique-context h2{margin:0 0 6px;font-size:1.2rem}
+.paradox-page .paradox-expanded .france-afrique-context{padding:14px 16px}
