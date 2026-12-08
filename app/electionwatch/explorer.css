@@ -1,5 +1,5 @@
 .ew-page {
-  background:#fff;
+  background:var(--fresh-canvas,#f7f7f7);
   min-height:75vh;
 }
 .ew-page .p-nav [aria-current="page"] {
@@ -28,9 +28,13 @@
   font-size:clamp(2rem,4vw,2.7rem); line-height:1.13; letter-spacing:-.04em;
 }
 .explorer .ew-heading p { margin-top:5px; color:var(--ew-muted); }
+.explorer .ew-search-panel {
+  max-width:55rem; margin-top:22px; background:#fff; border:1px solid var(--fresh-line,#e5e0da);
+  border-radius:10px; padding:clamp(14px,2.4vw,25px);
+}
 .explorer .ex-filters {
   display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px 24px;
-  max-width:37.5rem; margin-top:22px;
+  max-width:37.5rem;
 }
 .explorer .country-field { grid-column:1/-1; width:calc((100% - 24px)/2); }
 .explorer .field label {
@@ -56,12 +60,15 @@
 .explorer .ew-visually-hidden {
   position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap;
 }
-.explorer .presets { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
-.explorer .presets button {
-  border:1px solid var(--ew-line); border-radius:7px; padding:7px 12px;
-  background:#fff; color:var(--ew-accent); font:inherit; cursor:pointer; text-align:left;
+.explorer .presets {
+  display:flex; flex-wrap:wrap; gap:0 16px; margin-top:12px;
 }
-.explorer .presets button:hover { background:var(--ew-tint); }
+.explorer .presets button {
+  appearance:none; border:0; border-radius:0; padding:8px 0; min-height:36px;
+  background:transparent; color:var(--ew-accent); font:inherit; font-size:.875rem; line-height:1.35;
+  cursor:pointer; text-align:left;
+}
+.explorer .presets button:is(:hover,:focus-visible) { text-decoration:underline; text-underline-offset:3px; }
 .explorer .period { padding:17px 0 24px; border-top:1px solid var(--ew-line); }
 .explorer .period-head { display:flex; align-items:baseline; gap:6px 12px; flex-wrap:wrap; }
 .explorer .period-country {
@@ -80,7 +87,7 @@
 .explorer .congress-sources p { margin-top:3px; }
 .explorer .comparison-table {
   width:100%; table-layout:fixed; border-collapse:separate; border-spacing:0;
-  text-align:left; overflow-wrap:break-word; font-size:.9375rem; line-height:1.4;
+  background:#fff; text-align:left; overflow-wrap:break-word; font-size:.9375rem; line-height:1.4;
 }
 .explorer .col-party { width:17%; }
 .explorer .col-campaign { width:28%; }

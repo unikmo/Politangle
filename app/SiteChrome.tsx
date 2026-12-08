@@ -7,7 +7,6 @@ import { usePathname } from 'next/navigation';
 import { LanguageSelector, localePath, useLocale, type Locale } from './LocaleProvider';
 
 const Mark = () => <span className="p-mark p-mark-logo" aria-hidden="true"><Image src="/images/politangle-mark.webp" alt="" width={44} height={44} priority /></span>;
-const Arrow = () => <span aria-hidden="true">→</span>;
 
 type ChromeCopy = {
   method: string;
@@ -75,7 +74,7 @@ export function SiteHeader() {
       <nav id="politangle-primary-nav" className={mobileMenuOpen ? 'p-nav-main is-open' : 'p-nav-main'} aria-label="Primary navigation" onClick={() => setMobileMenuOpen(false)} onKeyDown={(event) => { if (event.key === 'Escape') setMobileMenuOpen(false); }}>
         <Link href={href('/quizzes')}>{c.quizzes}</Link>
         <Link href={href('/school')}>{c.schools}</Link>
-        <Link className="p-button compact paradox-nav" href={href('/politparadoxes')}>PolitParadoxes <Arrow/></Link>
+        <Link href={href('/politparadoxes')} aria-current={pathname.endsWith('/politparadoxes') ? 'page' : undefined}>PolitParadoxes</Link>
         <Link href={href('/electionwatch')} aria-current={pathname.endsWith('/electionwatch') ? 'page' : undefined}>ElectionWatch</Link>
         <a className="p-mobile-nav-link" href={href('/account?mode=sign-in')}>{c.account}</a>
         <a className="p-mobile-nav-link" href={href('/account?mode=create')}>{c.register}</a>
