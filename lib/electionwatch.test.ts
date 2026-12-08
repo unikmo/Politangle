@@ -8,10 +8,10 @@ const { records, dates, terms, comparisons, aliases } = runInNewContext(text.rep
   '\n({records: EW_REGISTER.records, dates: EW_PARTY_ACTIONS, terms: ELECTIONWATCH_DATA.topics[0].terms, comparisons:EW_VOTE_COMPARISONS,aliases:EW_REGISTER.aliases})');
 
 test('ElectionWatch public feed excludes unreviewed research rows', () => {
-  assert.deepEqual(Array.from(records, (r: { title: string }) => r.title).sort(),
+  assert.deepEqual(Array.from(records as {issue:string;year:number;title:string}[]).filter(r=>r.issue!=="Infrastructure"||r.year===2020).map(r=>r.title).sort(),
     ['Enact universal background checks', 'Expand eligibility for Veterans Affairs benefits', 'Improve drinking water and replace lead pipes', 'Increase public investment in broadband', 'Let Medicare negotiate drug prices for all purchasers', 'Make the Child Tax Credit easier for working families to claim', 'Pass Lilly Ledbetter legislation', 'Raise federal minimum wage to $15', 'Rejoin the Paris Agreement', 'Upgrade roads, bridges and public transit', 'Work to authorize up to $10,000 in student debt relief']);
   assert.deepEqual(Array.from(terms, (t: { year: number }) => t.year), [2013, 2021]);
-  assert.equal(Object.keys(comparisons).length, 18);
+  assert.equal(Object.keys(comparisons).length, 31);
   assert.equal(Object.keys(dates).length, 10);
   for (const [k,v] of Object.entries(dates) as [string,{fundingPeriod: { from:string;through:string };recipients:unknown[]}][]) {
     const year = Number(k.split(':')[1]);
@@ -57,4 +57,20 @@ test('Omnibus roll calls preserve distinct promise comparisons', () => {
     'Increase public investment in broadband',
     'Upgrade roads, bridges and public transit',
   ]);
+});
+
+test('U.S. infrastructure includes verified platform, action and outcome across election cycles', () => {
+  const infrastructure=Array.from(records as {country:string;year:number;party:string;title:string;keys:string[];source:string[];measure:string;outcome:string;outcomeSources:string[]}[]).filter(r=>r.keys.includes('infrastructure'));
+  assert.equal(infrastructure.length,14);
+  assert.deepEqual([...new Set(infrastructure.map(r=>r.year))].sort((a,b)=>a-b), [1972,1976,1980,1984,1988,1996,2004,2008,2012,2016,2020]);
+  const all=Object.values(comparisons) as {country:string;year:number;party:string;recordTitle:string;vote:string;date:string;sources:string[]}[];
+  for(const r of infrastructure){
+    const comparison=all.find(v=>v.country===r.country&&v.year===r.year&&v.party===r.party&&v.recordTitle===r.title);
+    assert.ok(r.measure&&r.source[0].includes('presidency.ucsb.edu')&&r.outcomeSources.length);
+    assert.ok(comparison&&comparison.vote&&comparison.sources.length>=3, r.measure);
+    assert.ok(+comparison.date.slice(0,4)>=r.year&&+comparison.date.slice(0,4)<=r.year+4);
+  }
+  assert.match(all.find(v=>v.year===1976&&v.recordTitle.includes('rural roads'))!.vote,/Voice vote/);
+  assert.match(all.find(v=>v.year===2016&&v.recordTitle.includes('bridges'))!.vote,/230–2.*No Senate vote/);
+  assert.match(infrastructure.find(r=>r.year===2016)!.outcome,/did not become law/);
 });

@@ -35,17 +35,20 @@ const terms=pilot.topics[0].terms.filter(t=>[2013,2021].includes(t.year)).map(t=
 });
 assert.equal(terms.reduce((n,t)=>n+t.parties.length,0),9);
 const shortcuts=require("../lib/electionwatch/shortcut-evidence.json");
-for(const e of shortcuts.entries){
+const infrastructure=require("../lib/electionwatch/us-infrastructure.json");
+for(const e of [...shortcuts.entries,...infrastructure]){
+ const platform=e.platform??shortcuts.platform;
  const row={
-  country:"US",year:2020,party:"Democratic",candidate:"Joe Biden",role:"Presidential ticket elected",
-  topic:e.topic,issue:e.issue,title:e.title,keys:[e.issue.toLowerCase()],lenses:[],
-  source:[shortcuts.platform],action:e.action,vote:"",voteSources:[],coalition:"",coalitionSources:[],
+  country:"US",year:e.year??2020,party:e.party??"Democratic",candidate:e.candidate??"Joe Biden",
+  role:e.role??(e.year?"":"Presidential ticket elected"),
+  topic:e.topic,issue:e.issue,title:e.title,measure:e.measure,keys:[e.issue.toLowerCase()],lenses:[],
+  source:[platform],action:e.action,vote:"",voteSources:[],coalition:"",coalitionSources:[],
   outcome:e.outcome,outcomeSources:e.outcomeSources,actionSources:e.comparison?.sources??e.outcomeSources,
   limit:e.limit??"",context:[],voteException:e.voteException
  };
  records.push(row);
  if(e.comparison)reviewedUS.push({...e.comparison,country:row.country,year:row.year,party:row.party,
-  recordTitle:row.title,sources:[shortcuts.platform,...e.comparison.sources,...e.outcomeSources]});
+  recordTitle:row.title,sources:[platform,...e.comparison.sources,...e.outcomeSources]});
 }
 const comparisonRows=Object.create(null);
 for(const v of [...reviewedUS,...reviewedDE]){
