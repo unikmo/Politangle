@@ -29,7 +29,7 @@
 }
 .explorer .ew-heading p { margin-top:5px; color:var(--ew-muted); }
 .explorer .ew-search-panel {
-  max-width:55rem; margin-top:22px; background:#fff; border:1px solid var(--fresh-line,#e5e0da);
+  max-width:60rem; margin-top:22px; background:#fff; border:1px solid var(--fresh-line,#e5e0da);
   border-radius:10px; padding:clamp(14px,2.4vw,25px);
 }
 .explorer .ex-filters {
@@ -61,7 +61,7 @@
   position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap;
 }
 .explorer .presets {
-  display:flex; flex-wrap:wrap; gap:0 16px; margin-top:12px;
+  display:flex; flex-wrap:wrap; gap:0 13px; margin-top:12px;
 }
 .explorer .presets button {
   appearance:none; border:0; border-radius:0; padding:8px 0; min-height:36px;
