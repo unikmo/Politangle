@@ -180,8 +180,10 @@
 }
 
 @media (max-width:720px) {
+  .explorer .result-head { flex-wrap:wrap; row-gap:6px; }
+  .explorer .result-head h2 { min-width:0; overflow-wrap:anywhere; }
   .explorer .preset-row { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); }
-  .explorer .presets button { white-space:normal; min-height:32px; }
+  .explorer .presets button { white-space:normal; overflow-wrap:anywhere; min-height:32px; }
   .explorer .preset-row button:nth-child(3n+1) { padding-inline-start:0; }
   .explorer .preset-row button:nth-child(3n+1)::before { display:none; }
 }
