@@ -1,1 +1,1 @@
-export function mountElectionWatch(root: HTMLElement): () => void;
+export function mountElectionWatch(root: HTMLElement, locale?: "en" | "de"): () => void;
