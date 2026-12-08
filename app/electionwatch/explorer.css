@@ -27,14 +27,14 @@
 .explorer .ew-heading h1 {
   color:#fff; font-size:clamp(2rem,4vw,2.7rem); line-height:1.13; letter-spacing:-.04em;
 }
-.explorer .ew-heading p { margin-top:5px; color:#100905; }
+.explorer .ew-heading p { margin-top:5px; color:#fff; font-size:1.1875rem; font-weight:700; }
 .explorer .ew-search-panel {
-  max-width:60rem; margin-top:22px; background:#fff; border:1px solid var(--fresh-line,#e5e0da);
+  margin-top:22px; background:#fff; border:1px solid var(--fresh-line,#e5e0da);
   border-radius:10px; padding:clamp(14px,2.4vw,25px);
 }
 .explorer .ex-filters {
   display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px 24px;
-  max-width:37.5rem;
+  max-width:44rem;
 }
 .explorer .country-field { grid-column:1/-1; width:calc((100% - 24px)/2); }
 .explorer .field label {
@@ -65,22 +65,22 @@
 .explorer .ew-visually-hidden {
   position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap;
 }
-.explorer .presets {
-  display:grid; gap:0; margin-top:14px;
-}
-.explorer .preset-row { display:flex; flex-wrap:wrap; align-items:center; }
+.explorer .presets { display:grid; margin-top:8px; }
+.explorer .preset-row { display:flex; align-items:center; }
 .explorer .presets button {
-  appearance:none; border:0; border-radius:0; padding:4px 11px; min-height:33px;
+  appearance:none; border:0; border-radius:0; padding:3px 9px; min-height:28px;
   position:relative; background:transparent; color:var(--ew-accent); font:inherit;
   font-size:.8125rem; line-height:1.3; cursor:pointer; text-align:left; white-space:nowrap;
 }
-.explorer .presets button::before,.explorer .presets button:last-child::after {
-  content:""; position:absolute; inset-block-start:calc(50% - 6px);
-  block-size:12px; inline-size:1px; background:#a6b0ae; pointer-events:none;
+.explorer .preset-row button:first-child { padding-inline-start:0; }
+.explorer .preset-row button + button::before {
+  content:""; position:absolute; inset-inline-start:0; inset-block-start:calc(50% - 5px);
+  block-size:10px; inline-size:1px; background:#a6b0ae; pointer-events:none;
 }
-.explorer .presets button::before { inset-inline-start:0; }
-.explorer .presets button:last-child::after { inset-inline-end:0; }
-.explorer .presets button:is(:hover,:focus-visible) { text-decoration:underline; text-underline-offset:3px; }
+.explorer .presets button:is(:hover,:focus-visible,[aria-pressed="true"]) {
+  text-decoration:underline; text-underline-offset:3px;
+}
+.explorer .coverage-note { color:var(--ew-muted); font-size:.875rem; margin:0 0 14px; }
 .explorer .period { padding:17px 0 24px; border-top:1px solid var(--ew-line); }
 .explorer .period-head { display:flex; align-items:baseline; gap:6px 12px; flex-wrap:wrap; }
 .explorer .period-country {
@@ -127,7 +127,7 @@
 .explorer .candidate, .explorer .government-badge { display:block; margin-top:3px; font-size:.875rem; }
 .explorer .candidate { color:var(--ew-muted); font-weight:400; }
 .explorer .government-badge { color:var(--ew-accent); font-weight:650; }
-.explorer .rhead { font-weight:650; }
+.explorer :is(.rhead,.measure-name) { font-weight:650; }
 .explorer .more { margin-top:4px; font-size:.875rem; }
 .explorer .detail-entry { margin-top:9px; padding:7px 9px; border-left:2px solid var(--ew-line); background:#fff; }
 .explorer .detail-entry p { margin:2px 0 4px; }
@@ -156,10 +156,6 @@
 .explorer .ew-about p { margin-top:5px; max-width:65ch; }
 @media (max-width:760px) {
   .explorer .ex-filters { column-gap:16px; }
-  .explorer .presets { display:flex; flex-wrap:wrap; }
-  .explorer .preset-row { display:contents; }
-  .explorer .presets button { padding-inline:7px; }
-  .explorer .preset-row:not(:last-child) button:last-child::after { display:none; }
   .explorer .country-field { width:calc((100% - 16px)/2); }
   .explorer.ew-wrap { width:calc(100% - 28px); padding-top:23px; }
   .explorer .comparison-table colgroup { display:none; }
@@ -178,4 +174,11 @@
   .explorer .mobile-label { display:block; color:var(--ew-muted); font-size:.875rem; font-weight:650; }
   .explorer .congress-line b { flex-basis:100%; }
   .explorer .congress-line+.congress-line { margin-top:3px; }
+}
+
+@media (max-width:650px) {
+  .explorer .preset-row { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .explorer .presets button { white-space:normal; min-height:32px; }
+  .explorer .preset-row button:nth-child(3n+1) { padding-inline-start:0; }
+  .explorer .preset-row button:nth-child(3n+1)::before { display:none; }
 }
