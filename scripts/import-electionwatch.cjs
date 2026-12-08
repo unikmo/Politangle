@@ -16,6 +16,14 @@ const reviewedUS=Object.values(reviews).filter(r=>r.country==="US"&&["Pass Lilly
 const records=register.records.filter(r=>reviewedUS.some(v=>v.year===r.year&&v.party===r.party&&v.country===r.country&&v.recordTitle===r.title)).map(({context,quality,...r})=>({...r,context:[]}));
 assert.equal(records.length,2);
 const reviewedDE=Object.values(reviews).filter(r=>r.country==="DE"&&[2013,2021].includes(r.year));
+const union2013=pilot.topics[0].terms.find(t=>t.year===2013).parties.find(p=>p.party==="CDU/CSU");
+reviewedDE.push({
+ country:"DE",year:2013,party:"CDU/CSU",date:"2014-07-03",verdict:"not-equivalent",
+ label:"Anderes Modell als im Wahlprogramm",
+ note:"CDU und CSU warben für einen von Tarifpartnern festzulegenden Mindestlohn mit Spielraum für Unterschiede nach Region und Branche. Der Gesetzentwurf sah stattdessen einen allgemeinen Einstiegssatz von 8,50 € mit Übergangsregeln vor. In der Unionsfraktion stimmten 286 dafür, 5 dagegen, 2 enthielten sich und 18 stimmten nicht ab.",
+ vote:"286 Ja, 5 Nein, 2 Enthaltungen",
+ sources:[...union2013.campaign.sources,...union2013.sources,"https://www.bundestag.de/webarchiv/textarchiv/2014/kw27_de_tarifautonomie-286268"]
+});
 const terms=pilot.topics[0].terms.filter(t=>[2013,2021].includes(t.year)).map(t=>{
  const checked=reviewedDE.filter(v=>v.year===t.year);
  return {
@@ -25,7 +33,7 @@ const terms=pilot.topics[0].terms.filter(t=>[2013,2021].includes(t.year)).map(t=
   events:t.events.filter(e=>e.kind==="Umsetzung")
  };
 });
-assert.equal(terms.reduce((n,t)=>n+t.parties.length,0),8);
+assert.equal(terms.reduce((n,t)=>n+t.parties.length,0),9);
 const c=(id,obj)=>'const '+id+' = '+JSON.stringify(obj,null,2)+';\n';
 const allowed=new Set(["labor","rights","populism"]);
 const data=c("EW_REGISTER",{records,context:[],governments:Object.fromEntries(terms.map(t=>[t.year,t.government])),tax:register.tax.filter(t=>allowed.has(t.id)).map(t=>t.id==="populism"?{...t,en:"Campaign finance",de:"Wahlkampffinanzierung"}:t),aliases:register.aliases.filter(a=>a.id==="minimum wage")})
