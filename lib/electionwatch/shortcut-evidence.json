@@ -5,39 +5,149 @@
       "topic": "health",
       "issue": "Prescription drug prices",
       "title": "Let Medicare negotiate drug prices for all purchasers",
-      "aliases": ["drug prices", "prescription drugs", "medicare drug prices", "medikamentenpreise"],
+      "aliases": [
+        "drug prices",
+        "prescription drugs",
+        "medicare drug prices",
+        "medikamentenpreise"
+      ],
       "action": "Democrats voted for the Inflation Reduction Act, which included drug-price negotiations. The House voted on the Senate amendment; neither tally was a standalone drug-price vote.",
       "outcome": "The 2022 law covered selected Medicare drugs, not all purchasers.",
-      "outcomeSources": ["https://www.govinfo.gov/app/details/PLAW-117publ169", "https://www.cms.gov/initiatives/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program"],
+      "outcomeSources": [
+        "https://www.govinfo.gov/app/details/PLAW-117publ169",
+        "https://www.cms.gov/initiatives/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program"
+      ],
       "comparison": {
         "date": "2022-08-12",
         "verdict": "partial",
         "label": "Partly aligned",
         "vote": "House Democrats: 220–0. | Senate Democrats: 48–0.",
         "note": "The House concurred 220–207. In the Senate, 48 Democrats and 2 independents voted yes; 50 Republicans voted no. Vice President Harris broke the tie. The bill authorized negotiations for selected Medicare drugs, short of the platform’s promise to cover all purchasers.",
-        "sources": ["https://clerk.house.gov/Votes/2022420", "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00325.htm"]
+        "sources": [
+          "https://clerk.house.gov/Votes/2022420",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00325.htm"
+        ]
       }
     },
     {
       "topic": "environment",
       "issue": "Climate policy",
       "title": "Rejoin the Paris Agreement",
-      "aliases": ["climate change", "climate", "paris agreement", "klimapolitik", "klimawandel"],
+      "aliases": [
+        "climate change",
+        "climate",
+        "paris agreement",
+        "klimapolitik",
+        "klimawandel"
+      ],
       "action": "Biden signed the instrument of acceptance on January 20, 2021. Rejoining did not go through a new congressional vote.",
       "outcome": "The U.S. rejoined on February 19, 2021.",
-      "outcomeSources": ["https://www.govinfo.gov/app/details/DCPD-202100049", "https://www.un.org/sg/en/content/sg/notes-correspondents/2021-01-20/note-correspondents-the-united-states-return-the-paris-agreement"],
+      "outcomeSources": [
+        "https://www.govinfo.gov/app/details/DCPD-202100049",
+        "https://www.un.org/sg/en/content/sg/notes-correspondents/2021-01-20/note-correspondents-the-united-states-return-the-paris-agreement"
+      ],
       "voteException": "No vote · Presidential action"
     },
     {
       "topic": "education",
       "issue": "Student debt",
       "title": "Work to authorize up to $10,000 in student debt relief",
-      "aliases": ["student loans", "student loan forgiveness", "student debt relief", "studienkredite"],
+      "aliases": [
+        "student loans",
+        "student loan forgiveness",
+        "student debt relief",
+        "studienkredite"
+      ],
       "action": "The administration used the HEROES Act to propose up to $10,000 in relief for eligible borrowers, or $20,000 for eligible Pell Grant recipients. Congress did not vote on that plan.",
       "outcome": "The Supreme Court blocked this plan in June 2023.",
-      "outcomeSources": ["https://www.supremecourt.gov/opinions/22pdf/22-506_nmip.pdf"],
+      "outcomeSources": [
+        "https://www.supremecourt.gov/opinions/22pdf/22-506_nmip.pdf"
+      ],
       "limit": "This decision concerned that one-time plan, not every student-loan relief program.",
       "voteException": "No vote · Agency action"
+    },
+    {
+      "topic": "transport",
+      "issue": "Infrastructure",
+      "title": "Upgrade roads, bridges and public transit",
+      "aliases": [
+        "road repair",
+        "public transit",
+        "bridges",
+        "infrastruktur",
+        "verkehrsinfrastruktur"
+      ],
+      "action": "The House agreed to the Senate version of the Infrastructure Investment and Jobs Act. It funded surface transportation and other infrastructure.",
+      "outcome": "The bipartisan infrastructure law was enacted in November 2021.",
+      "outcomeSources": [
+        "https://www.govinfo.gov/app/details/PLAW-117publ58"
+      ],
+      "comparison": {
+        "date": "2021-11-05",
+        "verdict": "match",
+        "label": "Aligned on transport investment",
+        "vote": "House Democrats: 215–6. | Senate overall: 69–30.",
+        "note": "The 2020 platform backed investment in roads, bridges and public transit. The House voted 228–206 on the full infrastructure bill, not on those provisions separately. Thirteen Republicans joined 215 Democrats in support. The comparison covers transport investment, not the whole platform. The Senate passed it 69–30.",
+        "sources": [
+          "https://clerk.house.gov/Votes/2021369",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00314.htm"
+        ]
+      }
+    },
+    {
+      "topic": "law",
+      "issue": "Gun safety",
+      "title": "Enact universal background checks",
+      "aliases": [
+        "background checks",
+        "gun violence",
+        "firearms policy",
+        "waffengesetze"
+      ],
+      "action": "The House approved the Bipartisan Safer Communities Act, which included enhanced checks for firearm purchasers under 21.",
+      "outcome": "The law strengthened checks in some cases, but did not make them universal.",
+      "outcomeSources": [
+        "https://www.govinfo.gov/app/details/PLAW-117publ159"
+      ],
+      "comparison": {
+        "date": "2022-06-24",
+        "verdict": "partial",
+        "label": "Narrower than the pledge",
+        "vote": "House Democrats: 220–0. | Senate overall: 65–33.",
+        "note": "The House approved the full measure 234–193. Democrats supported enhanced checks, but this legislation did not require a background check for every firearm transfer. The Senate passed it 65–33.",
+        "sources": [
+          "https://clerk.house.gov/Votes/2022299",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00242.htm"
+        ]
+      }
+    },
+    {
+      "topic": "welfare",
+      "issue": "Child tax credit",
+      "title": "Make the Child Tax Credit easier for working families to claim",
+      "aliases": [
+        "child benefit",
+        "family tax credit",
+        "ctc",
+        "kindersteuergutschrift"
+      ],
+      "action": "The House agreed to the Senate version of the American Rescue Plan, which expanded the credit for 2021 and made it fully refundable for eligible families.",
+      "outcome": "The wider credit applied to the 2021 tax year.",
+      "outcomeSources": [
+        "https://www.govinfo.gov/app/details/PLAW-117publ2",
+        "https://www.irs.gov/statistics/soi-tax-stats-advance-child-tax-credit-payments-in-2021"
+      ],
+      "comparison": {
+        "date": "2021-03-10",
+        "verdict": "match",
+        "label": "Aligned for 2021",
+        "vote": "House Democrats: 220–1. | Senate overall: 50–49.",
+        "note": "The House adopted the full relief bill 220–211. Its temporary Child Tax Credit expansion made the credit accessible to more low-income households; the roll call was not a standalone vote on the credit. The Senate passed it 50–49.",
+        "sources": [
+          "https://clerk.house.gov/Votes/202172",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00110.htm"
+        ]
+      }
     }
   ]
 }

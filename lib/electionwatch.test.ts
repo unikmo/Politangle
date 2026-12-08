@@ -9,9 +9,9 @@ const { records, dates, terms, comparisons, aliases } = runInNewContext(text.rep
 
 test('ElectionWatch public feed excludes unreviewed research rows', () => {
   assert.deepEqual(Array.from(records, (r: { title: string }) => r.title).sort(),
-    ['Let Medicare negotiate drug prices for all purchasers', 'Pass Lilly Ledbetter legislation', 'Raise federal minimum wage to $15', 'Rejoin the Paris Agreement', 'Work to authorize up to $10,000 in student debt relief']);
+    ['Enact universal background checks', 'Let Medicare negotiate drug prices for all purchasers', 'Make the Child Tax Credit easier for working families to claim', 'Pass Lilly Ledbetter legislation', 'Raise federal minimum wage to $15', 'Rejoin the Paris Agreement', 'Upgrade roads, bridges and public transit', 'Work to authorize up to $10,000 in student debt relief']);
   assert.deepEqual(Array.from(terms, (t: { year: number }) => t.year), [2013, 2021]);
-  assert.equal(Object.keys(comparisons).length, 12);
+  assert.equal(Object.keys(comparisons).length, 15);
   assert.equal(Object.keys(dates).length, 10);
   for (const [k,v] of Object.entries(dates) as [string,{fundingPeriod: { from:string;through:string };recipients:unknown[]}][]) {
     const year = Number(k.split(':')[1]);
@@ -37,13 +37,14 @@ test('Coalition leaders are first, then partners, even after filtering', async (
 });
 
 
-test('The three new search shortcuts lead to sourced records', () => {
-  for (const [label, expected] of [['Prescription drug prices','health'],['Climate policy','environment'],['Student debt','education']]) {
+test('The additional search shortcuts lead to sourced records', () => {
+  for (const [label, expected] of [['Prescription drug prices','health'],['Climate policy','environment'],['Student debt','education'],['Infrastructure','transport'],['Gun safety','law'],['Child tax credit','welfare']]) {
     const match = aliases.find((a: { words: string[] }) => a.words.includes(label));
     const row = records.find((r: { keys: string[] }) => r.keys.includes(match?.id));
     assert.equal(row?.topic,expected);
     assert.ok(row.source.length && row.outcomeSources.length);
     if(expected==='health') assert.equal(comparisons['US:2020:Democratic:2022-08-12'].verdict,'partial');
-    else assert.match(row.voteException,/^No vote/);
+    else if(expected==='environment'||expected==='education') assert.match(row.voteException,/^No vote/);
+    else assert.ok(Object.values(comparisons).some((v: any)=>v.recordTitle===row.title&&v.sources.length>=3));
   }
 });
