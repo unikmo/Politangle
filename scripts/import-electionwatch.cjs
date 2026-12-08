@@ -1,0 +1,37 @@
+"use strict";
+// Intentionally export an allowlist, not the private research register.
+const fs=require("node:fs"),path=require("node:path"),vm=require("node:vm"),assert=require("node:assert/strict");
+const source=process.argv[2];if(!source)throw Error("Pass the reviewed ElectionWatch dist directory");
+const read=f=>fs.readFileSync(path.join(source,f),"utf8");
+const ctx=vm.createContext({});
+const load=(f,id)=>(vm.runInContext(read(f),ctx),vm.runInContext(id,ctx));
+const register=load("register.js","EW_REGISTER");
+const reviews=load("vote-alignment.js","EW_VOTE_COMPARISONS");
+const pilot=load("topics.js","ELECTIONWATCH_DATA");
+const finance=load("party-actions.js","EW_PARTY_ACTIONS");
+const briefs=load("campaign-briefs.js","EW_CAMPAIGN_BRIEFS");
+const funding=briefs.filter(r=>r.country==="US"&&r.lenses.includes("populism")&&Object.hasOwn(finance,[r.country,r.year,"populism",r.party].join(":")));
+assert.equal(funding.length,10);
+const reviewedUS=Object.values(reviews).filter(r=>r.country==="US"&&["Pass Lilly Ledbetter legislation","Raise federal minimum wage to $15"].includes(r.recordTitle));
+const records=register.records.filter(r=>reviewedUS.some(v=>v.year===r.year&&v.party===r.party&&v.country===r.country&&v.recordTitle===r.title)).map(({context,quality,...r})=>({...r,context:[]}));
+assert.equal(records.length,2);
+const reviewedDE=Object.values(reviews).filter(r=>r.country==="DE"&&[2013,2021].includes(r.year));
+const terms=pilot.topics[0].terms.filter(t=>[2013,2021].includes(t.year)).map(t=>{
+ const checked=reviewedDE.filter(v=>v.year===t.year);
+ return {
+  year:t.year,label:t.label,government:t.government,contract:t.contract,
+  parties:t.parties.filter(p=>checked.some(v=>v.party===p.party)).map(({name,party,role,campaign})=>({name,party,role,campaign})),
+  actions:t.actions.filter(a=>checked.some(v=>v.date===a.date)).map(a=>({...a,parties:Object.fromEntries(Object.entries(a.parties).filter(([p])=>checked.some(v=>v.party===p&&v.date===a.date)))})),
+  events:t.events.filter(e=>e.kind==="Umsetzung")
+ };
+});
+assert.equal(terms.reduce((n,t)=>n+t.parties.length,0),8);
+const c=(id,obj)=>'const '+id+' = '+JSON.stringify(obj,null,2)+';\n';
+const allowed=new Set(["labor","rights","populism"]);
+const data=c("EW_REGISTER",{records,context:[],governments:Object.fromEntries(terms.map(t=>[t.year,t.government])),tax:register.tax.filter(t=>allowed.has(t.id)).map(t=>t.id==="populism"?{...t,en:"Campaign finance",de:"Wahlkampffinanzierung"}:t),aliases:register.aliases.filter(a=>a.id==="minimum wage")})
++c("EW_CAMPAIGN_BRIEFS",funding)
++c("EW_PARTY_ACTIONS",Object.fromEntries(funding.map(r=>{const k=[r.country,r.year,"populism",r.party].join(":");return [k,finance[k]]})))
++c("ELECTIONWATCH_DATA",{topics:[{terms}]})
++c("EW_VOTE_COMPARISONS",Object.fromEntries([...reviewedUS,...reviewedDE].map(v=>[[v.country,v.year,v.party,v.date].join(":"),v])));
+const congress=read("us-congress.js").replace(/^if\(typeof module.*$/gm,"");
+fs.writeFileSync("lib/electionwatch/feed.js",data+congress+'\nexport {EW_REGISTER,EW_CAMPAIGN_BRIEFS,EW_PARTY_ACTIONS,ELECTIONWATCH_DATA,EW_VOTE_COMPARISONS,EW_CONGRESS_SOURCES,ewCongressFor,ewCongressPresidents};\n');

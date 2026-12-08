@@ -3,7 +3,7 @@ import { NextResponse, type NextRequest } from 'next/server';
 const locales = new Set(['en', 'de', 'es', 'fr', 'pt-br']);
 const localizedPaths = new Set([
   '/', '/about', '/account', '/classify', '/contact', '/deep', '/faq', '/imprint', '/learn', '/method',
-  '/politparadoxes', '/populism-quiz', '/practice', '/privacy', '/question-banks', '/quiz', '/quizzes', '/results',
+  '/electionwatch', '/politparadoxes', '/populism-quiz', '/practice', '/privacy', '/question-banks', '/quiz', '/quizzes', '/results',
   '/school', '/school/pilot', '/terms', '/understand', '/validation', '/countries',
 ]);
 
@@ -34,8 +34,8 @@ export function middleware(request: NextRequest) {
     url.pathname = '/' + parts.slice(1).join('/');
     return NextResponse.redirect(url);
   }
-  if (pathLocale && parts[1] === 'politparadoxes' && parts.length === 2) {
-    const url = request.nextUrl.clone(); url.pathname = '/politparadoxes';
+  if (pathLocale && ['politparadoxes','electionwatch'].includes(parts[1]) && parts.length === 2) {
+    const url = request.nextUrl.clone(); url.pathname = '/' + parts[1];
     const headers = new Headers(request.headers); headers.set('x-politangle-locale', pathLocale);
     return NextResponse.rewrite(url, {request:{headers}});
   }
