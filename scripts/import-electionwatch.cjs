@@ -34,9 +34,22 @@ const terms=pilot.topics[0].terms.filter(t=>[2013,2021].includes(t.year)).map(t=
  };
 });
 assert.equal(terms.reduce((n,t)=>n+t.parties.length,0),9);
+const shortcuts=require("../lib/electionwatch/shortcut-evidence.json");
+for(const e of shortcuts.entries){
+ const row={
+  country:"US",year:2020,party:"Democratic",candidate:"Joe Biden",role:"Presidential ticket elected",
+  topic:e.topic,issue:e.issue,title:e.title,keys:[e.issue.toLowerCase()],lenses:[],
+  source:[shortcuts.platform],action:e.action,vote:"",voteSources:[],coalition:"",coalitionSources:[],
+  outcome:e.outcome,outcomeSources:e.outcomeSources,actionSources:e.comparison?.sources??e.outcomeSources,
+  limit:e.limit??"",context:[],voteException:e.voteException
+ };
+ records.push(row);
+ if(e.comparison)reviewedUS.push({...e.comparison,country:row.country,year:row.year,party:row.party,
+  recordTitle:row.title,sources:[shortcuts.platform,...e.comparison.sources,...e.outcomeSources]});
+}
 const c=(id,obj)=>'const '+id+' = '+JSON.stringify(obj,null,2)+';\n';
-const allowed=new Set(["labor","rights","populism"]);
-const data=c("EW_REGISTER",{records,context:[],governments:Object.fromEntries(terms.map(t=>[t.year,t.government])),tax:register.tax.filter(t=>allowed.has(t.id)).map(t=>t.id==="populism"?{...t,en:"Campaign finance",de:"Wahlkampffinanzierung"}:t),aliases:register.aliases.filter(a=>a.id==="minimum wage")})
+const allowed=new Set(["labor","rights","populism",...shortcuts.entries.map(e=>e.topic)]);
+const data=c("EW_REGISTER",{records,context:[],governments:Object.fromEntries(terms.map(t=>[t.year,t.government])),tax:register.tax.filter(t=>allowed.has(t.id)).map(t=>t.id==="populism"?{...t,en:"Campaign finance",de:"Wahlkampffinanzierung"}:t),aliases:[...register.aliases.filter(a=>a.id==="minimum wage"),...shortcuts.entries.map(e=>({id:e.issue.toLowerCase(),words:[e.issue,...e.aliases]}))]})
 +c("EW_CAMPAIGN_BRIEFS",funding)
 +c("EW_PARTY_ACTIONS",Object.fromEntries(funding.map(r=>{const k=[r.country,r.year,"populism",r.party].join(":");return [k,finance[k]]})))
 +c("ELECTIONWATCH_DATA",{topics:[{terms}]})
