@@ -66,7 +66,7 @@
   position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap;
 }
 .explorer .presets { display:grid; margin-top:8px; }
-.explorer .preset-row { display:flex; align-items:center; }
+.explorer .preset-row { display:flex; flex-wrap:wrap; align-items:center; }
 .explorer .presets button {
   appearance:none; border:0; border-radius:0; padding:3px 9px; min-height:28px;
   position:relative; background:transparent; color:var(--ew-accent); font:inherit;
@@ -176,7 +176,7 @@
   .explorer .congress-line+.congress-line { margin-top:3px; }
 }
 
-@media (max-width:650px) {
+@media (max-width:720px) {
   .explorer .preset-row { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); }
   .explorer .presets button { white-space:normal; min-height:32px; }
   .explorer .preset-row button:nth-child(3n+1) { padding-inline-start:0; }
