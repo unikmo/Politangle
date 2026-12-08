@@ -75,7 +75,10 @@ export function SiteHeader() {
         <Link href={href('/quizzes')}>{c.quizzes}</Link>
         <Link href={href('/school')}>{c.schools}</Link>
         <Link href={href('/politparadoxes')} aria-current={pathname.endsWith('/politparadoxes') ? 'page' : undefined}>PolitParadoxes</Link>
-        <Link href={href('/electionwatch')} aria-current={pathname.endsWith('/electionwatch') ? 'page' : undefined}>ElectionWatch</Link>
+        {/* On the explorer itself, reload its clean URL to reset imperatively managed filters. */}
+        {pathname.endsWith('/electionwatch')
+          ? <a href={href('/electionwatch')} aria-current="page">ElectionWatch</a>
+          : <Link href={href('/electionwatch')}>ElectionWatch</Link>}
         <a className="p-mobile-nav-link" href={href('/account?mode=sign-in')}>{c.account}</a>
         <a className="p-mobile-nav-link" href={href('/account?mode=create')}>{c.register}</a>
       </nav>
