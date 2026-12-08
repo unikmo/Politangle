@@ -60,6 +60,7 @@ const copy: Record<Locale, ChromeCopy> = {
 export function SiteHeader() {
   const { locale } = useLocale();
   const c = copy[locale];
+  const pathname = usePathname();
   const href = (path: string) => localePath(locale, path);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const menuLabels: Record<Locale, [string, string]> = {
@@ -75,6 +76,7 @@ export function SiteHeader() {
         <Link href={href('/quizzes')}>{c.quizzes}</Link>
         <Link href={href('/school')}>{c.schools}</Link>
         <Link className="p-button compact paradox-nav" href={href('/politparadoxes')}>PolitParadoxes <Arrow/></Link>
+        <Link href={href('/electionwatch')} aria-current={pathname.endsWith('/electionwatch') ? 'page' : undefined}>ElectionWatch</Link>
         <a className="p-mobile-nav-link" href={href('/account?mode=sign-in')}>{c.account}</a>
         <a className="p-mobile-nav-link" href={href('/account?mode=create')}>{c.register}</a>
       </nav>

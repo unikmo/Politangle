@@ -1,0 +1,164 @@
+.explorer *{box-sizing:border-box}.explorer .wrap{width:min(1050px,100% - 40px);margin-inline:auto}.explorer .hero{padding:42px 0 25px}.explorer .eyebrow{font-size:.875rem;font-weight:800;letter-spacing:.12em;color:var(--ew-accent);margin:0 0 6px}.explorer .eyebrow span{padding:0 3px}.explorer h1,.explorer h2,.explorer h3,.explorer p{margin:0}.explorer h1{font-size:clamp(2rem,7vw,3.8rem);line-height:1.08;letter-spacing:-.055em;color:var(--ink)}.explorer .intro{max-width:62ch;margin-top:12px;color:var(--muted);font-size:1.08rem}.explorer .filters{display:grid;grid-template-columns:2fr 1.18fr .9fr;gap:14px;padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--paper)}.explorer .field{min-width:0}.explorer .field label{display:block;font-size:.875rem;font-weight:750;margin:0 0 6px}.explorer input,.explorer select{width:100%;height:46px;color:var(--ink);font:inherit;border:1px solid #aebdcb;border-radius:8px;background:#fff;padding:0 12px}.explorer input:focus-visible,.explorer select:focus-visible,.explorer summary:focus-visible,.explorer a:focus-visible{outline:3px solid #007e70;outline-offset:3px}.explorer .result-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:29px 0 10px}.explorer .result-head h2{color:var(--ink);font-size:2rem;line-height:1.15;letter-spacing:-.04em}.explorer .result-head>p{color:var(--muted);font-size:.9rem}.explorer footer{color:var(--muted);border-top:1px solid var(--line);padding:18px 0 28px}.explorer .empty{padding:24px;border:1px solid var(--line);background:white;border-radius:12px}.explorer .empty strong{display:block;margin-bottom:6px}@media(max-width:650px){.explorer .wrap{width:calc(100% - 26px)}.explorer .hero{padding:29px 0 19px}.explorer .filters{grid-template-columns:1fr 1fr;padding:12px;gap:10px}.explorer .search{grid-column:span 2}.explorer .columns{grid-template-columns:1fr}.explorer .period{padding:12px}.explorer .result-head{align-items:flex-start}}
+.explorer .term-nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 24px}.explorer .term-nav a{border:1px solid #c9d8de;border-radius:20px;padding:5px 12px;background:white;text-decoration:none;font-weight:700;font-variant-numeric:tabular-nums}.explorer .term-nav a:hover,.explorer .term-nav a:focus-visible{background:var(--light)}.explorer .timeline{border-left:2px solid #aacdc7;margin-left:7px;padding-left:22px}.explorer .period{position:relative;margin:0 0 18px;padding:17px 19px;background:white;border:1px solid var(--line);border-radius:14px;scroll-margin-top:15px}.explorer .period::before{content:"";position:absolute;left:-31px;top:24px;width:13px;height:13px;background:var(--ew-accent);border:3px solid var(--bg);border-radius:50%}.explorer .period-head{display:flex;align-items:center;gap:10px;margin-bottom:12px}.explorer .period h3{font-size:clamp(1.2rem,4vw,1.52rem);letter-spacing:-.03em;color:var(--ink)}.explorer .badge{display:inline-block;background:#e8eff6;color:#30485e;border-radius:5px;padding:1px 6px;font-size:.875rem;font-weight:680;line-height:1.55}.explorer .badge.positive{background:#e2f4ee;color:var(--ew-accent)}.explorer .badge.negative{background:#f8e9e9;color:#863c3c}.explorer .contract{background:#eef7f6;border:1px solid #cce4df;border-radius:9px;padding:8px 11px;margin-bottom:6px}.explorer .contract summary{list-style:none;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 11px}.explorer .contract summary::-webkit-details-marker{display:none}.explorer .short-label{font-size:.875rem;color:var(--muted);font-weight:550}.explorer .contract .more-hint{margin-left:auto;color:var(--ew-accent);font-size:.875rem;font-weight:750}.explorer .contract[open] .more-hint{visibility:hidden}.explorer .contract[open] .detail-entry{border-color:#b7d5cf}.explorer .party-row{display:grid;grid-template-columns: minmax(127px,.8fr) minmax(150px,1.02fr) minmax(210px,1.72fr) auto;gap:5px 14px;padding:12px 0;border-bottom:1px solid var(--line);align-items:start}.explorer .party-row h4{margin:0;color:var(--ink);font-size:1rem;line-height:1.35}.explorer .role{display:block;color:var(--muted);font-size:.875rem}.explorer .campaign strong{display:block;font-weight:700}.explorer .unverified{font-weight:500!important;color:var(--muted);font-size:.875rem}.explorer .no-action{align-self:center}.explorer .actions{display:grid;gap:4px;list-style:none;padding:0;margin:0}.explorer .action{display:grid;grid-template-columns:5.25rem 1fr;gap:4px;align-items:baseline}.explorer .action time{font-size:.875rem;color:var(--muted);font-variant-numeric:tabular-nums}.explorer .action-body{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px}.explorer .action-label{font-size:.875rem;font-weight:540}.explorer .action-scope{font-size:.875rem;color:var(--muted)}.explorer .outcome{margin-top:11px;color:var(--ew-accent);font-weight:750}.explorer .more{font-size:.875rem}.explorer .more summary,.explorer .contract summary{cursor:pointer;color:var(--ew-accent);font-weight:700}.explorer .more[open]{grid-column:1/-1}.explorer .party-row .more[open] summary{width:max-content}.explorer .period>.more{margin-top:9px}.explorer .detail-entry{border-left:2px solid #c5dcd7;padding:3px 11px;margin-top:8px;color:#324456}.explorer .detail-entry strong{display:block}.explorer .detail-entry p{margin:2px 0 4px}.explorer .links{display:flex;flex-wrap:wrap;gap:4px 11px;margin:3px 0}.explorer a{color:var(--ew-accent);text-underline-offset:3px;font-size:.875rem}
+@media(max-width:780px){.explorer .party-row{grid-template-columns:minmax(105px,.86fr) minmax(135px,1fr) minmax(185px,1.35fr)}.explorer .party-row .more{grid-column:1/-1}}
+@media(max-width:580px){.explorer .timeline{padding-left:12px;margin-left:5px}.explorer .period::before{left:-21px}.explorer .period{padding:10px 11px}.explorer .party-row{grid-template-columns:minmax(80px,.84fr) minmax(0,1.16fr);gap:5px 9px}.explorer .actions,.explorer .no-action{grid-column:1/-1}.explorer .action{grid-template-columns:5rem minmax(0,1fr)}.explorer .contract summary{column-gap:7px}.explorer .contract summary .short-label{width:100%}.explorer .term-nav a{padding:4px 9px}}
+.explorer .government{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:5px 13px;align-items:start;padding:9px 11px;margin-bottom:8px;border-left:3px solid #087469;background:#eff7f6;border-radius:4px 8px 8px 4px}.explorer .government-label{color:#1b504a;font-size:.875rem;line-height:1.75}.explorer .government-phases{display:grid;gap:4px}.explorer .government-phase,.explorer .government-names{display:flex;flex-wrap:wrap;align-items:center;gap:4px 7px}.explorer .government-party{background:var(--ew-accent);color:#fff;padding:1px 8px;border-radius:4px;font-weight:720;font-size:.875rem;line-height:1.6}.explorer .government-period{font-size:.875rem;color:#355852}.explorer .role.governing{font-weight:730;color:var(--ew-accent)}@media(max-width:580px){.explorer .government{grid-template-columns:minmax(0,1fr);gap:2px}.explorer .government-phase{gap:2px 6px}}
+.explorer .vote-match{color:var(--ew-accent)}.explorer .vote-partial,.explorer .vote-mixed,.explorer .vote-not-equivalent{color:#795019}.explorer .vote-contrary{color:#873434}.explorer .alignment-chip{font-size:.875rem;font-weight:700;grid-column:1/-1}
+
+.explorer{--bg:#fff;--line:var(--fresh-line);--ink:var(--fresh-black);--muted:var(--fresh-muted);color:var(--fresh-charcoal)}
+.explorer .wrap{width:min(980px,100% - 44px)}
+.explorer .hero{padding:18px 0 12px}
+.explorer .hero h1{font-size:clamp(1.33rem,3.8vw,1.9rem);letter-spacing:-.035em}
+.explorer .ex-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;max-width:29rem;gap:4px 10px;padding:0;border:0;border-radius:0;background:transparent}
+.explorer .ex-filters .country-field{grid-column:1/-1;width:calc((100% - 10px)/2)}
+.explorer .ex-filters .search{grid-column:auto}
+.explorer .ex-filters .field label{margin:0 0 1px;color:#5e554d;font-size:.875rem;line-height:1.2;font-weight:650}
+.explorer .ex-filters input,.explorer .ex-filters select{display:block;height:34px;border-color:#becbc9;border-radius:5px;font-size:.9375rem;padding:0 9px}
+.explorer .ex-filters select{appearance:none;padding-right:25px;background:#fff right 8px center/11px 8px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%2353676c' stroke-width='1.5'/%3E%3C/svg%3E")}
+.explorer .presets{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0 0}
+.explorer .presets[hidden]{display:none}
+.explorer .presets button,.explorer .topic-card{font:inherit;cursor:pointer;background:white;color:var(--ew-accent);border:1px solid #d5e0e0;border-radius:6px;text-align:left}
+.explorer .presets button{padding:4px 9px;font-size:.875rem}
+.explorer .presets button:hover,.explorer .topic-card:hover{background:var(--fresh-tint);border-color:var(--fresh-orange)}
+.explorer .result-head{align-items:baseline;margin:20px 0 7px;min-height:0}
+.explorer .result-head h2{font-size:clamp(1.35rem,4vw,1.85rem)}
+.explorer .topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:7px;margin:10px 0 16px}
+.explorer .topic-card{padding:7px 10px;font-weight:680;line-height:1.28;min-height:54px}
+.explorer .topic-card small{display:block;color:var(--muted);font-size:.8125rem;font-weight:500;margin-top:3px}
+.explorer .lens-head{margin:18px 0 0;font-size:1.18rem}
+.explorer button:focus-visible{outline:3px solid #007e70;outline-offset:3px}
+.explorer .country-sections{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin:0 0 20px}
+.explorer .country-panel{min-width:0}
+.explorer .country-panel>h3{margin:0 0 7px;font-size:1.18rem;color:var(--ew-accent)}
+.explorer .country-panel .timeline{border-left:0;margin:0;padding:0}
+.explorer .country-panel .period{margin:0 0 18px;padding:0;background:#fff;border:0;border-top:1px solid var(--line);border-radius:0}
+.explorer .country-panel .period::before{display:none}
+.explorer .country-panel h4{margin:7px 0 2px;font-size:1.08rem;line-height:1.3;color:var(--ink)}
+.explorer .govline{margin:0 0 6px;font-size:.875rem;line-height:1.4;color:var(--ew-accent)}
+.explorer .govline a{margin-left:8px;font-size:.875rem}
+.explorer .govline>span{display:block}
+.explorer .comparison-table{width:100%;table-layout:fixed;border-collapse:collapse;text-align:left;overflow-wrap:anywhere;line-height:1.42}
+.explorer .comparison-table .col-party{width:13%}
+.explorer .comparison-table .col-campaign{width:34%}
+.explorer .comparison-table .col-vote{width:18%}
+.explorer .comparison-table .col-alignment{width:16%}
+.explorer .comparison-table.de-table .col-campaign{width:25%}
+.explorer .comparison-table.de-table .col-coalition{width:15%}
+.explorer .comparison-table.de-table .col-alignment{width:15%}
+.explorer .comparison-table.campaign-table .col-party{width:23%}
+.explorer .comparison-table.campaign-table .col-campaign{width:77%}
+.explorer .comparison-table thead th{padding:6px 10px 6px 0;border-bottom:1px solid #aebfbc;color:#5e554d;font-size:.875rem;font-weight:650;vertical-align:bottom}
+.explorer .comparison-table tbody th,.explorer .comparison-table td{padding:9px 10px 9px 0;border-bottom:1px solid #e8eded;vertical-align:top}
+.explorer .comparison-table td:last-child,.explorer .comparison-table thead th:last-child{padding-right:0}
+.explorer .comparison-table tbody td{font-size:.9375rem}
+.explorer .party-name{margin:0;color:var(--ew-accent);font-size:.9375rem;font-weight:720}
+.explorer .candidate{display:block;margin-top:2px;color:var(--muted);font-size:.875rem;font-weight:500}
+.explorer .candidate.governing{color:var(--ew-accent);font-weight:680}
+.explorer .rhead{margin:0;color:var(--ink);font-size:1rem;font-weight:675;line-height:1.4}
+.explorer .missing{color:#665f58}
+.explorer .mobile-label{display:none}
+.explorer .comparison-table .more{margin-top:3px}
+.explorer .comparison-table .more summary{font-weight:550}
+.explorer .cell-list{padding:0;margin:0;list-style:none}
+.explorer .cell-list li+li{margin-top:5px}
+.explorer .vote-result{font-size:.875rem;font-weight:690}
+.explorer .record-row{padding:8px 0;border-bottom:1px solid #e8eded}
+.explorer .record-row .quick{margin:3px 0 0;color:#43565c}
+.explorer .period-toggle{cursor:pointer;color:var(--ew-accent);font-size:.9rem;font-weight:650;padding:4px 0}
+.explorer .context-mark{color:#5d417e!important}
+.explorer .special-link{margin:0 0 8px;font-size:.875rem}
+.explorer .special-link a{font-weight:650}
+.explorer .empty{padding:10px 0;border:0;color:var(--muted)}
+.explorer footer{font-size:.875rem}
+.explorer footer p{margin-top:6px;max-width:70ch}
+.explorer .country-panel .more .detail-entry{background:#fff8f1;padding:5px 8px}
+@media(max-width:720px){
+ .explorer .wrap{width:calc(100% - 26px)}
+ .explorer .comparison-table,.explorer .comparison-table tbody{display:block}
+ .explorer .comparison-table colgroup{display:none}
+ .explorer .comparison-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .explorer .comparison-table tbody tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px 12px;padding:8px 0;border-bottom:1px solid var(--line)}
+ .explorer .comparison-table tbody th,.explorer .comparison-table tbody td{padding:0;border:0}
+ .explorer .comparison-table .field-party,.explorer .comparison-table .field-campaign{grid-column:1/-1}
+ .explorer .comparison-table .empty-cell{display:none}
+ .explorer .mobile-label{display:block;font-size:.875rem;font-weight:650;color:#5e554d;margin-bottom:1px}
+}
+@media(max-width:390px){.explorer .ex-filters input,.explorer .ex-filters select{padding-inline-start:6px}}
+.explorer .congress-control{margin:5px 0 9px;padding:5px 0;color:var(--ew-accent)}
+.explorer .congress-line{display:flex;flex-wrap:wrap;column-gap:13px;row-gap:2px;align-items:baseline}
+.explorer .congress-line+.congress-line{margin-top:3px}
+.explorer .congress-line>span{display:inline}
+.explorer .congress-shift{margin:2px 0 4px;color:#5e554d}
+.explorer .congress-sources{margin-top:2px}
+.explorer .congress-sources summary{cursor:pointer;color:var(--ew-accent);font-size:.875rem}
+.explorer .congress-sources a:first-of-type{margin-left:0}
+.explorer .comparison-table.action-table .col-party{width:15%}
+.explorer .comparison-table.action-table .col-campaign{width:34%}
+.explorer .comparison-table.action-table .col-actual{width:51%}
+.explorer .comparison-table.action-table tbody td{font-size:1rem}
+.explorer .funding-amount{margin:0 0 4px;color:var(--ink);font-weight:720}
+.explorer .actual-timeline{color:var(--fresh-charcoal)}
+.explorer .action-outcome{margin:5px 0 0;color:#5e554d}
+@media(max-width:720px){
+ .explorer .comparison-table.action-table .field-actual{grid-column:1/-1}
+ .explorer .comparison-table.action-table tbody tr{gap:6px;padding:12px 0}
+ .explorer .comparison-table.action-table .field-actual{margin-top:4px}
+}
+/* Keep the three filter rows visible without crowding the comparison. */
+.explorer .ex-filters{margin-top:10px;grid-template-columns:1.13fr 1fr;gap:7px 12px}
+.explorer .ex-filters .country-field{width:53%}
+.explorer .ex-filters .field label{margin-bottom:3px}
+.explorer.has-results .result-head{margin:clamp(34px, 5vw, 48px) 0 13px}
+.explorer.has-results .result-head h2{font-size:clamp(1.24rem,3vw,1.58rem);line-height:1.25}
+.explorer.has-results .country-panel h4{margin:10px 0 4px}
+.explorer.has-results .congress-control{margin:4px 0 10px;padding:3px 0;line-height:1.45}
+.explorer .congress-line{column-gap:13px;row-gap:4px}
+.explorer .president-name{font-weight:620}
+.explorer .congress-line .congress-sources{margin:0}
+.explorer .congress-sources[open]{flex-basis:100%}
+.explorer .congress-sources summary{font-size:.84rem}
+.explorer .finance-history{margin:3px 0 9px;color:#5e554d;font-size:.875rem}
+.explorer .finance-history a{color:var(--ew-accent);text-underline-offset:2px}
+.explorer .comparison-table.action-table .col-party{width:15%}
+.explorer .comparison-table.action-table .col-campaign{width:32%}
+.explorer .comparison-table.action-table .col-actual{width:53%}
+.explorer .action-table .field-campaign .rhead{font-size:.9375rem;font-weight:550}
+.explorer .action-table .funding-amount{margin:0;font-size:1rem}
+.explorer .action-table .action-outcome{font-size:.9375rem;margin:2px 0 0}
+.explorer .action-table .more{margin-top:2px}
+.explorer .action-table .more summary{font-size:.875rem}
+@media(max-width:720px){
+ .explorer .action-table tbody tr{grid-template-columns:1fr}
+ .explorer .action-table .field-party{padding-bottom:1px}
+ .explorer .action-table .field-campaign .rhead{font-size:.9375rem}
+ .explorer .action-table .field-actual{border:0}
+}
+.explorer .earlier-elections{margin-left:7px;color:var(--ew-accent);font-size:.875rem;font-weight:550;white-space:nowrap}
+
+.explorer .comparison-table.action-table thead th{padding-top:7px;padding-bottom:8px}
+.explorer .comparison-table.action-table tbody th,.explorer .comparison-table.action-table tbody td{padding-top:12px;padding-bottom:12px}
+@media(max-width:720px){
+ .explorer .comparison-table.action-table tbody th,.explorer .comparison-table.action-table tbody td{padding-top:0;padding-bottom:0}
+ .explorer .comparison-table.action-table tbody tr{padding:13px 0}
+ .explorer .congress-line{column-gap:11px}
+}
+.explorer .funding-scope{margin:0 0 7px;padding:5px 0;color:#5e554d;font-size:.875rem;line-height:1.45}
+.explorer .funding-scope strong,.explorer .funding-recipients strong{font-weight:650}
+.explorer .funding-recipients{margin:2px 0 4px;color:#5e554d;font-size:.875rem;line-height:1.5}
+.explorer .funding-recipients .recipient-item{display:inline-block;white-space:nowrap}
+.explorer .funding-recipients abbr{text-decoration:none}
+@media(max-width:720px){.explorer .funding-scope{margin:3px 0 4px}}
+
+.ew-page{background:#fff;min-height:75vh}
+.ew-page .p-nav [aria-current=page]{color:#a13812}
+.explorer.ew-wrap{--ew-accent:#9b3615;--paper:#fff;--light:var(--fresh-tint);--accent:var(--fresh-orange);background:#fff;width:min(980px,100% - 44px);margin-inline:auto;padding:2.5rem 0 2rem;line-height:1.55}
+.explorer .ew-heading h1{font-size:clamp(2rem,4vw,2.9rem);line-height:1.15;letter-spacing:-.05em}
+.explorer .ew-heading p{margin-top:5px}
+.explorer .ew-heading .ew-scope{margin-top:4px;color:var(--fresh-muted);font-size:.875rem}
+.explorer .ex-filters{margin-top:18px}
+.explorer select,.explorer input{border-color:#c9beb5}
+.explorer .ex-filters select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%235e554d' stroke-width='1.5'/%3E%3C/svg%3E")}
+.explorer .ew-about{border-top:1px solid var(--fresh-line);padding:14px 0;color:var(--fresh-muted);font-size:.875rem}
+.explorer .ew-about summary{cursor:pointer;color:var(--ew-accent)}
+.explorer .comparison-table td .cell-list{margin:0}
+@media(max-width:720px){.explorer.ew-wrap{padding-top:1.5rem;width:calc(100% - 28px)}}
