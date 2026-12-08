@@ -2,6 +2,7 @@
   background:var(--p-orange,#d84d20);
   min-height:75vh;
 }
+.ew-page .p-nav { position:relative; }
 .ew-page .p-nav [aria-current="page"] {
   color:#135b58;
 }
@@ -81,7 +82,8 @@
   text-decoration:underline; text-underline-offset:3px;
 }
 .explorer .coverage-note { color:var(--ew-muted); font-size:.875rem; margin:0 0 14px; }
-.explorer .period { padding:17px 0 24px; border-top:1px solid var(--ew-line); }
+.explorer .period { padding:16px 0; border-top:1px solid var(--ew-line); }
+.explorer .period .comparison-table tbody:last-child tr:last-child>* { border-bottom:0; }
 .explorer .period-head { display:flex; align-items:baseline; gap:6px 12px; flex-wrap:wrap; }
 .explorer .period-country {
   border-radius:999px; padding:1px 9px; background:var(--ew-tint);
@@ -89,22 +91,24 @@
 }
 .explorer .period-head h3 { font-size:1.12rem; line-height:1.35; }
 .explorer .earlier-elections { font-size:.875rem; }
-.explorer .govline { margin:8px 0 13px; color:var(--ew-muted); font-size:.875rem; }
+.explorer .govline { margin:6px 0 9px; color:var(--ew-muted); font-size:.875rem; }
 .explorer .govline b { color:var(--ew-ink); font-weight:650; }
-.explorer .president-name { margin-bottom:3px; color:var(--ew-ink); font-weight:650; }
-.explorer .congress-line { display:flex; flex-wrap:wrap; gap:1px 14px; }
-.explorer .congress-line b { min-width:11.5rem; }
-.explorer .congress-sources { margin-top:2px; }
+.explorer .presidency-line { display:flex; flex-wrap:wrap; align-items:baseline; gap:0 12px; margin-bottom:3px; }
+.explorer .president-name { color:var(--ew-ink); font-weight:650; }
+.explorer .congress-terms { display:flex; flex-wrap:wrap; gap:3px 18px; }
+.explorer .congress-line { display:flex; flex-wrap:wrap; gap:0 8px; }
+.explorer .congress-line span+span::before { content:"·"; margin-inline-end:8px; }
+.explorer .congress-sources[open] { flex:1 0 100%; }
 .explorer .congress-sources a { display:inline-block; margin:4px 12px 0 0; }
 .explorer .congress-sources p { margin-top:3px; }
 .explorer .comparison-table {
   width:100%; table-layout:fixed; border-collapse:separate; border-spacing:0;
   background:#fff; text-align:left; overflow-wrap:break-word; font-size:.9375rem; line-height:1.4;
 }
-.explorer .col-party { width:17%; }
-.explorer .col-campaign { width:28%; }
+.explorer .col-party { width:15%; }
+.explorer .col-campaign { width:26%; }
 .explorer .col-vote { width:20%; }
-.explorer .col-alignment { width:17%; }
+.explorer .col-alignment { width:16%; }
 .explorer .de-table .col-party { width:19%; }
 .explorer .de-table .col-campaign { width:23%; }
 .explorer .de-table .col-coalition { width:15%; }
@@ -172,8 +176,7 @@
   .explorer .comparison-table :is(.field-party,.field-campaign,.field-actual) { grid-column:1/-1; }
   .explorer .comparison-table .empty-cell { display:none; }
   .explorer .mobile-label { display:block; color:var(--ew-muted); font-size:.875rem; font-weight:650; }
-  .explorer .congress-line b { flex-basis:100%; }
-  .explorer .congress-line+.congress-line { margin-top:3px; }
+  .explorer .congress-terms { display:grid; }
 }
 
 @media (max-width:720px) {
