@@ -22,9 +22,8 @@ export default function Explorer() {
       <div className="field"><label htmlFor="party">Party</label><select id="party"><option value="">All parties</option></select></div>
       <div className="field"><label htmlFor="term">Year</label><select id="term"><option value="">All years</option></select></div>
     </section>
-    <div id="browseIntro" hidden/>
     <nav id="presets" className="presets" aria-label="Common issues"/>
-    <div className="result-head"><h2 id="resultTitle">Browse topics</h2><p id="actualCount" role="status" className="ew-visually-hidden"/><label id="resultTools" hidden>Order <select id="sortOrder"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label></div>
+    <div className="result-head" id="resultHead" hidden><h2 id="resultTitle">Election records</h2><p id="actualCount" role="status" className="ew-visually-hidden"/><label id="resultTools" hidden>Order <select id="sortOrder"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label></div>
     <div id="results"><noscript>Enable JavaScript to filter ElectionWatch records.</noscript></div>
     <details className="ew-about"><summary>About the data</summary><p>Coverage is limited to selected, source-checked U.S. and German federal records. A missing entry is not evidence that a party had no position. A vote is compared with a promise only where the underlying measure and pledge were checked together.</p></details>
   </section>;
