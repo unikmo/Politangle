@@ -29,7 +29,7 @@
 }
 .explorer .ew-heading p { margin-top:5px; color:#fff; font-size:1.1875rem; font-weight:700; }
 .explorer .ew-search-panel {
-  margin-top:22px; background:#fff; border:1px solid var(--fresh-line,#e5e0da);
+  max-width:48rem; margin-top:22px; background:#fff; border:1px solid var(--fresh-line,#e5e0da);
   border-radius:10px; padding:clamp(14px,2.4vw,25px);
 }
 .explorer .ex-filters {
