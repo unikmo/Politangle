@@ -47,12 +47,20 @@ for(const e of shortcuts.entries){
  if(e.comparison)reviewedUS.push({...e.comparison,country:row.country,year:row.year,party:row.party,
   recordTitle:row.title,sources:[shortcuts.platform,...e.comparison.sources,...e.outcomeSources]});
 }
+const comparisonRows=Object.create(null);
+for(const v of [...reviewedUS,...reviewedDE]){
+ const dateKey=[v.country,v.year,v.party,v.date].join(":");
+ // Several distinct platform promises can be compared with the same omnibus roll call.
+ const key=Object.hasOwn(comparisonRows,dateKey)?dateKey+":"+v.recordTitle:dateKey;
+ assert.ok(!Object.hasOwn(comparisonRows,key));
+ comparisonRows[key]=v;
+}
 const c=(id,obj)=>'const '+id+' = '+JSON.stringify(obj,null,2)+';\n';
 const allowed=new Set(["labor","rights","populism",...shortcuts.entries.map(e=>e.topic)]);
 const data=c("EW_REGISTER",{records,context:[],governments:Object.fromEntries(terms.map(t=>[t.year,t.government])),tax:register.tax.filter(t=>allowed.has(t.id)).map(t=>t.id==="populism"?{...t,en:"Campaign finance",de:"Wahlkampffinanzierung"}:t),aliases:[...register.aliases.filter(a=>a.id==="minimum wage"),...shortcuts.entries.map(e=>({id:e.issue.toLowerCase(),words:[e.issue,...e.aliases]}))]})
 +c("EW_CAMPAIGN_BRIEFS",funding)
 +c("EW_PARTY_ACTIONS",Object.fromEntries(funding.map(r=>{const k=[r.country,r.year,"populism",r.party].join(":");return [k,finance[k]]})))
 +c("ELECTIONWATCH_DATA",{topics:[{terms}]})
-+c("EW_VOTE_COMPARISONS",Object.fromEntries([...reviewedUS,...reviewedDE].map(v=>[[v.country,v.year,v.party,v.date].join(":"),v])));
++c("EW_VOTE_COMPARISONS",comparisonRows);
 const congress=read("us-congress.js").replace(/^if\(typeof module.*$/gm,"");
 fs.writeFileSync("lib/electionwatch/feed.js",data+congress+'\nexport {EW_REGISTER,EW_CAMPAIGN_BRIEFS,EW_PARTY_ACTIONS,ELECTIONWATCH_DATA,EW_VOTE_COMPARISONS,EW_CONGRESS_SOURCES,ewCongressFor,ewCongressPresidents};\n');
