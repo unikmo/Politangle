@@ -4,6 +4,10 @@ import { countryProfiles } from '../lib/countries';
 const origin = 'https://politangle.org';
 const locales = ['en', 'de', 'es', 'fr', 'pt-br'] as const;
 const publicRoutes = ['', '/politparadoxes', '/learn', '/guides', '/political-spectrum', '/left-vs-right-politics', '/political-ideologies', '/political-test', '/political-literacy', '/faq', '/practice', '/populism-quiz', '/method', '/validation', '/question-banks', '/about', '/privacy', '/terms', '/school', '/quizzes', '/quiz', '/deep'];
+const franceAfriqueRoutes = ['en','fr'].map(locale => ({
+  url: `${origin}/${locale}/politparadoxes/france-afrique`,
+  alternates: { languages: { 'en-US': `${origin}/en/politparadoxes/france-afrique`, fr: `${origin}/fr/politparadoxes/france-afrique`, 'x-default': `${origin}/en/politparadoxes/france-afrique` } },
+}));
 const englishOnlyRoutes = ['/middle-class-trap'];
 const languageCode = { en:'en-US', de:'de', es:'es', fr:'fr', 'pt-br':'pt-BR' } as const;
 
@@ -72,5 +76,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }));
   });
 
-  return [...staticPages, ...englishOnlyPages, ...countryHubs, ...countryPages];
+  return [...staticPages, ...franceAfriqueRoutes, ...englishOnlyPages, ...countryHubs, ...countryPages];
 }

@@ -1,0 +1,17 @@
+.fa-guide { max-width: 760px; margin-inline: auto; }
+.fa-guide .paradox-hero { padding-bottom: 20px; }
+.fa-guide .paradox-hero .fa-back { display: inline-block; color: white; font-size: .9rem; text-decoration: underline; text-underline-offset: .2em; margin-bottom: 20px; }
+.fa-guide .paradox-hero .fa-subtitle { color: white; letter-spacing: normal; text-transform: none; font-size: 1.15rem; line-height: 1.45; }
+.fa-panel { padding: clamp(18px, 4vw, 32px); margin-block-end: 14px; }
+.fa-panel h2 { font-size: clamp(1.15rem, 3vw, 1.45rem); line-height: 1.35; margin: 0 0 .85rem; }
+.fa-panel p, .fa-panel dd { font-size: 1rem; line-height: 1.65; }
+.fa-panel .fa-lead { margin: 0 0 1.3rem; }
+.fa-panel dl { margin: 0; display: grid; gap: .9rem; }
+.fa-panel dt { font-weight: 720; margin-block-end: .12rem; }
+.fa-panel dd { margin: 0; }
+.fa-panel .fa-takeaway { margin-block: 1.1rem .75rem; }
+.fa-panel .paradox-details { margin-top: .9rem; }
+.fa-block { scroll-margin-top: 85px; }
+.fa-jump ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; column-gap: 1.4rem; row-gap: .6rem; }
+.fa-jump a, .fa-return { text-decoration: underline; text-underline-offset: .18em; }
+.fa-return { display: inline-block; }

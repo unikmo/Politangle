@@ -3,7 +3,7 @@ import { NextResponse, type NextRequest } from 'next/server';
 const locales = new Set(['en', 'de', 'es', 'fr', 'pt-br']);
 const localizedPaths = new Set([
   '/', '/about', '/account', '/classify', '/contact', '/deep', '/faq', '/imprint', '/learn', '/method',
-  '/electionwatch', '/politparadoxes', '/populism-quiz', '/practice', '/privacy', '/question-banks', '/quiz', '/quizzes', '/results',
+  '/electionwatch', '/politparadoxes', '/politparadoxes/france-afrique', '/populism-quiz', '/practice', '/privacy', '/question-banks', '/quiz', '/quizzes', '/results',
   '/school', '/school/pilot', '/terms', '/understand', '/validation', '/countries',
 ]);
 
@@ -34,8 +34,8 @@ export function middleware(request: NextRequest) {
     url.pathname = '/' + parts.slice(1).join('/');
     return NextResponse.redirect(url);
   }
-  if (pathLocale && ['politparadoxes','electionwatch'].includes(parts[1]) && parts.length === 2) {
-    const url = request.nextUrl.clone(); url.pathname = '/' + parts[1];
+  if (pathLocale && ((['politparadoxes','electionwatch'].includes(parts[1]) && parts.length === 2) || (parts[1] === 'politparadoxes' && parts[2] === 'france-afrique' && parts.length === 3))) {
+    const url = request.nextUrl.clone(); url.pathname = '/' + parts.slice(1).join('/');
     const headers = new Headers(request.headers); headers.set('x-politangle-locale', pathLocale);
     return NextResponse.rewrite(url, {request:{headers}});
   }
