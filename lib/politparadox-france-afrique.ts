@@ -7,7 +7,7 @@ export const franceAfriqueIntro = {
   'pt-br': 'France-Afrique é o nome dado às relações que a França e algumas de suas antigas colônias africanas mantiveram após a independência. Líderes como Félix Houphouët-Boigny, da Côte d’Ivoire, e Charles de Gaulle, da França, defendiam a cooperação em comércio, moeda e defesa. Depois, o termo passou a criticar a influência desigual e as redes opacas. Alguns acordos continuam em vigor ou foram renegociados; o equilíbrio de poder varia por país e por acordo.',
 } as const;
 
-export const franceAfriqueHistory = 'https://www.vie-publique.fr/files/rapport/pdf/134000824.pdf#page=83';
+export const franceAfriqueHistory = '/politparadoxes/france-afrique';
 
 // Public editorial update to this case only; archived investigations stay untouched.
 export const cfaCase = {
